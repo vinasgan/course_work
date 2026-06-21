@@ -1,0 +1,101 @@
+street,city_name,country_name,branch_name,phone
+57 Park Road,Leeds,United Kingdom,EuroDrive Leeds North,+44965330570
+286 King Boulevard,Katowice,Poland,EuroDrive Katowice West,+48630031457
+17 Lake Drive,Krakow,Poland,EuroDrive Krakow West,+48815373707
+154 High Street,Naples,Italy,EuroDrive Naples West,+39638946288
+99 New Street,Bordeaux,France,EuroDrive Bordeaux Airport Updated,+33657464501
+27 Oak Avenue,Manchester,United Kingdom,EuroDrive Manchester Downtown,+44748541566
+72 Harbor Road,Warsaw,Poland,EuroDrive Warsaw Airport,+48963300269
+13 Berliner Strasse,Potsdam,Germany,EuroDrive Potsdam Branch 3,+49649797924
+282 Oak Avenue,Rijeka,Croatia,EuroDrive Rijeka Central,+385950117623
+161 King Boulevard,Zaragoza,Spain,EuroDrive Zaragoza East,+34812485908
+136 Market Square,Liberec,Czech Republic,EuroDrive Liberec Station,+420734819694
+67 Berliner Strasse,Potsdam,Germany,EuroDrive Potsdam Branch 5,+49817255049
+288 Market Square,Dublin,Ireland,EuroDrive Dublin East,+353913847215
+243 Lake Drive,Drogheda,Ireland,EuroDrive Drogheda Downtown,+353702225547
+14 Berliner Strasse,Potsdam,Germany,EuroDrive Potsdam Branch 4,+49839026817
+243 Lake Drive,,Ireland,EuroDrive Drogheda Downtown,+353702225547
+85 Church Street,Paris,France,EuroDrive Paris Central,+33809606084
+77 Market Square,Nyiregyhaza,Hungary,EuroDrive Nyiregyhaza Central,+36798221323
+292 King Boulevard,Milan,Italy,EuroDrive Milan Central,+39932527916
+182 King Boulevard,Stockholm,Sweden,EuroDrive Stockholm East,+46976786911
+83 Harbor Road,Lodz,Poland,EuroDrive Lodz OLA,+48640396236
+99 New Street,Bergen,Norway,EuroDrive Bergen West Updated,+47717746935
+271 Station Road,Copenhagen,Denmark,EuroDrive Copenhagen Central,+45965224372
+186 Bridge Street,Ostrava,Czech Republic,EuroDrive Ostrava South,+420978264126
+59 Victoria Avenue,Siauliai,Lithuania,EuroDrive Siauliai East,+370944113746
+285 Victoria Avenue,Panevezys,Lithuania,EuroDrive Panevezys EHZ,+370910945048
+174 Main Street,Lyon,France,EuroDrive Lyon PAS,+33631607612
+110 Market Square,Salzburg,Austria,EuroDrive Salzburg East,+43671112077
+237 King Boulevard,Amsterdam,Netherlands,EuroDrive Amsterdam Airport,N/A
+211 High Street,Bergen,Norway,EuroDrive Bergen Central,+47961509836
+42 Garden Street,Vienna,Austria,EuroDrive Vienna North,+43636787109
+48 King Boulevard,Frankfurt,Germany,EuroDrive Frankfurt South,+49871310554
+194 Oak Avenue,Milan,Italy,EuroDrive Milan East,+39937498421
+???,Lyon,France,EuroDrive Lyon South,+33755363977
+23 Harbor Road,Lodz,Poland,EuroDrive Lodz Station,+48887885264
+24 Victoria Avenue,Lyon,France,EuroDrive Lyon South,+33755363977
+271 Main Street,Rijeka,Croatia,EuroDrive Rijeka East,+385956154104
+120 Garden Street,Toulouse,France,EuroDrive Toulouse Airport,+33804078714
+74 Station Road,Drammen,Norway,EuroDrive Drammen North,+47732407135
+230 Park Road,Salzburg,Austria,EuroDrive Salzburg Downtown,+43698509390
+280 Oak Avenue,Alytus,Lithuania,EuroDrive Alytus Downtown,+370617063198
+110 Market Square,Aalborg,Denmark,EuroDrive Aalborg SWO,+45730458149
+36 River Road,Bruges,Belgium,EuroDrive Bruges South,+32798388346
+278 Main Street,Alytus,Lithuania,EuroDrive Alytus West,+370630690373
+67 Berliner Strasse,Potsdam,Germany,EuroDrive Potsdam Branch 5,+49817255049
+37 Bridge Street,Gyor,Hungary,EuroDrive Gyor North,+36886764160
+282 Oak Avenue,Rijeka,Croatia,EuroDrive Rijeka Central,+385950117623
+237 King Boulevard,Amsterdam,Netherlands,EuroDrive Amsterdam Airport,+31837904006
+235 Bridge Street,Munich,Germany,EuroDrive Munich Airport,+49639331548
+58 Main Street,Liberec,Czech Republic,EuroDrive Liberec East,+420731475314
+233 Victoria Avenue,Amsterdam,Netherlands,EuroDrive Amsterdam West,+31687324253
+126 Park Road,Panevezys,Lithuania,EuroDrive Panevezys Station,+370803718590
+33 Church Street,Bergen,Norway,EuroDrive Bergen Downtown,+47919915161
+14 Market Square,Prague,Czech Republic,EuroDrive Prague South,+420984410102
+81 High Street,Rotterdam,Netherlands,EuroDrive Rotterdam East,+31928391997
+251 Main Street,Brussels,Belgium,EuroDrive Brussels Airport,+32794873814
+291 Oak Avenue,Edinburgh,United Kingdom,EuroDrive Edinburgh Airport,+44992939897
+217 Central Avenue,Vilnius,Lithuania,EuroDrive Vilnius East,+370683472422
+249 High Street,Linkoping,Sweden,EuroDrive Linkoping South,+46815306864
+69 Station Road,Bordeaux,France,EuroDrive Bordeaux Airport,+33657464501
+260 Bridge Street,Utrecht,Netherlands,EuroDrive Utrecht South,+31682054959
+2 Central Avenue,Stuttgart,Germany,EuroDrive Stuttgart North,+49942047638
+36 Lake Drive,Aalborg,Denmark,EuroDrive Aalborg North,+45668929643
+99 New Street,Stockholm,Sweden,EuroDrive Stockholm East Updated,+46976786911
+37 Bridge Street,Gyor,Hungary,EuroDrive Gyor North,+36886764160
+NULL,Naples,Italy,EuroDrive Naples West,+39638946288
+280 Church Street,Budapest,Hungary,EuroDrive Budapest South,+36841167269
+205 Victoria Avenue,Eindhoven,Netherlands,EuroDrive Eindhoven West,+31835203188
+284 Park Road,Dublin,Ireland,EuroDrive Dublin HFI,+353969097210
+158 King Boulevard,Edinburgh,United Kingdom,EuroDrive Edinburgh Central,+44729316949
+35 Victoria Avenue,Setubal,Portugal,EuroDrive Setubal South,+351816775349
+8 Oak Avenue,Innsbruck,Austria,EuroDrive Innsbruck South,+43689287596
+233 Station Road,Lodz,Poland,EuroDrive Lodz Downtown,+48973979715
+120 Garden Street,Toulouse,France,EuroDrive Toulouse Airport,+33804078714
+251 Main Street,Brussels,Belgium,EuroDrive Brussels Airport,+32794873814
+41 Berliner Strasse,Potsdam,Germany,EuroDrive Potsdam Branch 1,+49813571414
+99 New Street,Paris,France,EuroDrive Paris Central Updated,+33809606084
+264 King Boulevard,Marseille,France,EuroDrive Marseille East,+33959154708
+173 Oak Avenue,Malaga,Spain,EuroDrive Malaga Airport,+34803971919
+62 Berliner Strasse,Potsdam,Germany,EuroDrive Potsdam Branch 2,+49849336500
+232 Oak Avenue,NULL,Austria,EuroDrive Graz South,+43720633465
+244 Market Square,Debrecen,Hungary,EuroDrive Debrecen North,+36742301192
+92 Market Square,Limerick,Ireland,EuroDrive Limerick Airport,+353935705485
+232 Oak Avenue,Graz,Austria,EuroDrive Graz South,+43720633465
+50 Victoria Avenue,Nantes,France,EuroDrive Nantes Downtown,+33790212059
+261 High Street,Turin,Italy,EuroDrive Turin Airport,+39625295410
+143 Lake Drive,Faro,Portugal,EuroDrive Faro Central,+351685716440
+300 High Street,Dresden,Germany,EuroDrive Dresden North,+49630536988
+215 Victoria Avenue,Toulouse,France,EuroDrive Toulouse West,+33739997516
+51 Main Street,Budapest,Hungary,EuroDrive Budapest Downtown,+36990956693
+35 River Road,Krakow,Poland,EuroDrive Krakow Central,+48777397447
+83 Market Square,Stockholm,Sweden,EuroDrive Stockholm Central,+46921555926
+56 King Boulevard,Ghent,Belgium,EuroDrive Ghent South,+32702117629
+217 King Boulevard,Linz,Austria,EuroDrive Linz South,+43982761564
+299 Church Street,Bergen,Norway,EuroDrive Bergen West,+47717746935
+99 New Street,Katowice,Poland,EuroDrive Katowice West Updated,+48630031457
+2 Harbor Road,Drammen,Norway,EuroDrive Drammen East,+47868750123
+58 Station Road,Ghent,Belgium,EuroDrive Ghent Downtown,+32684910297
+34 King Boulevard,Katowice,Poland,EuroDrive Katowice FMX,+48945128470
+184 Garden Street,Nantes,France,EuroDrive Nantes West,+33924122944

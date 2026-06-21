@@ -1,0 +1,879 @@
+record_type,first_name,last_name,email,phone,license_num,expiration_date,issuing_country,license_class,branch_name,role,id_document_number
+staff,Marco,Martin,,+385849453439,,,,,EuroDrive Krakow West,Supervisor,RZ6323376
+customer,Erik,Hansen,erik.hansen7119@gmail.com,+46869414232,LIC3187332,2030-06-28,Sweden,D,,,
+customer,Antonio,Perez,antonio.perez802@gmail.com,+385711474589,LIC4101100,2030-10-16,Croatia,B,,,
+customer,Jakub,Fischer,jakub.fischer4520@gmail.com,+48869107328,LIC2040350,2033-03-30,Poland,D,,,
+staff,Elena,Silva,,+351613785996,,,,,EuroDrive Edinburgh Central,Supervisor,YO7296605
+staff,Marco,Schmidt,,+33857151453,,,,,EuroDrive Brussels Airport,Supervisor,WL2811298
+customer,Rafael,Esposito,rafael.esposito5953@gmail.com,+370952813957,LIC8592234,2030-01-09,Lithuania,B,,,
+customer,Carmen,Martin,carmen.martin1944@gmail.com,+36786707539,LIC3994290,2039-07-08,Hungary,D,,,
+staff,Paul,Nowak,,+351970770791,,,,,EuroDrive Edinburgh Airport,Fleet Coordinator,VG6059717
+customer,Antonio,Rossi,antonio.rossi87@gmail.com,+39808898445,LIC2528212,2030-09-22,Italy,D,,,
+staff,Carmen,Koch,,+31936510244,,,,,EuroDrive Prague South,Customer Service,ST1602286
+customer,Paul,Ferrari,paul.ferrari3533@gmail.com,+39810934699,LIC8667959,2031-09-28,Italy,C,,,
+customer,Jakub,Thomas,jakub.thomas7956@gmail.com,+48805644897,LIC8936405,2028-04-21,Poland,B automatic,,,
+staff,Jan,Hoffmann,,+43752497274,,,,,EuroDrive Aalborg North,Agent,VG5604524
+customer,Carmen,Dubois,carmen.dubois5819@gmail.com,+353752798148,LIC6454109,2038-11-30,Ireland,D,,,
+customer,Michael,##INVALID##,michael.kovacs9922@gmail.com,+32964849873,LIC4337963,2040-05-27,Belgium,A,,,
+staff,Piotr,NULL,,+385811835604,,,,,EuroDrive Krakow West,Mechanic,AN8630043
+customer,Chiara,Robert,chiara.robert4311@gmail.com,+33634402934,LIC4720687,2035-10-13,France,B,,,
+customer,Anna,Silva,anna.silva8565@gmail.com,+49708635050,LIC9461748,2036-11-17,Germany,B automatic,,,
+customer,Laura,Martin,laura.martin643@gmail.com,+420875223018,LIC3463987,2028-09-20,Czech Republic,B automatic,,,
+staff,Chiara,Esposito,,+31617523391,,,,,EuroDrive Panevezys EHZ,Manager,GS8617381
+customer,Piotr,Thomas,piotr.thomas7055@gmail.com,+353939968577,LIC6426605,2041-02-10,Ireland,B automatic,,,
+customer,Elena,Nowak,elena.nowak1592@gmail.com,+34878896534,LIC2698275,2032-08-24,Spain,A,,,
+staff,Emma,Hoffmann,,+353636270760,,,,,EuroDrive Toulouse Airport,Customer Service,IT2739191
+customer,Erik,Koch,erik.koch1999@gmail.com,+385606772890,LIC5176895,2036-02-05,Croatia,D,,,
+customer,Pedro,Petit,pedro.petit3366@gmail.com,+39965230726,LIC9201172,2029-07-03,Italy,A,,,
+customer,Giulia,Sanchez,giulia.sanchez5690@gmail.com,+49869764324,LIC7605473,2031-05-21,Germany,D,,,
+customer,Hannah,Garcia,hannah.garcia1540@gmail.com,+34847408710,???,2032-02-21,Spain,D,,,
+customer,Nikos,Weber,nikos.weber6114@gmail.com,+31963616786,LIC1187069,2039-11-18,Netherlands,A,,,
+customer,N/A,Wagner,rafael.wagner8515@gmail.com,+44748284187,LIC8686601,2027-09-29,United Kingdom,A,,,
+customer,Noah,Hansen,noah.hansen9161@gmail.com,+43752736436,LIC6840069,2035-04-05,Austria,C,,,
+customer,Thomas,Robert,thomas.robert4156@gmail.com,+36914268226,LIC5383935,2039-06-28,Hungary,D,,,
+staff,Anna,Becker,,+385854339455,,,,,EuroDrive Innsbruck South,Agent,ND9648751
+staff,Pedro,Russo,,+49987859076,,,,,EuroDrive Alytus Downtown,Manager,DW3589751
+customer,Stefan,Richter,stefan.richter5346@gmail.com,+370994789567,LIC6336123,2037-08-14,Lithuania,C,,,
+customer,Sophie,Romano,sophie.romano2855@gmail.com,+36770340224,LIC6986539,2032-06-21,Hungary,A,,,
+customer,Chiara,Lopez,chiara.lopez4843@gmail.com,+34810319725,LIC1915518,2032-10-31,Spain,D,,,
+customer,Maria,Bernard,maria.bernard9011@gmail.com,+385696849652,LIC7737011,2038-10-14,Croatia,C,,,
+customer,Marek,Hoffmann,marek.hoffmann9440@gmail.com,+351998032895,LIC2639417,2037-01-03,Portugal,B automatic,,,
+staff,Marek,Andersen,,+34736753105,,,,,EuroDrive Nantes West,Customer Service,BL9722815
+customer,Oliver,Lopez,oliver.lopez880@gmail.com,+353785681904,LIC2638895,2037-04-08,Ireland,B automatic,,,
+customer,Isabella,Andersen,isabella.andersen5543@gmail.com,+48959619948,LIC9709047,2039-03-14,Poland,A,,,
+customer,Marek,Perez,marek.perez2800@gmail.com,+46623571897,LIC6623607,2040-02-24,Sweden,B automatic,,,
+customer,Daniel,Hansen,daniel.hansen2136@gmail.com,+45954008713,LIC1020136,2037-02-21,Denmark,A,,,
+customer,Tomas,Thomas,tomas.thomas9366@gmail.com,+420928731500,LIC7790959,2029-01-24,Czech Republic,B,,,
+customer,Nikos,Thomas,nikos.thomas9168@gmail.com,+46645472705,LIC5072543,2040-04-17,Sweden,A,,,
+staff,Laura,Silva,,+46620790113,,,,,EuroDrive Prague South,Mechanic,WF8722606
+staff,Stefan,Bernard,,+385931853473,,,,,EuroDrive Lodz Downtown,Manager,LR7070880
+staff,Sofia,Nowak,,+36942261937,,,,,EuroDrive Bergen West,Manager,KN3684131
+staff,Isabella,Fischer,,+46894171548,,,,,EuroDrive Lyon South,Supervisor,VH4526280
+customer,Lorenzo,Nowak,lorenzo.nowak7168@gmail.com,+31975098758,LIC5003671,2028-10-06,Netherlands,B automatic,,,
+customer,Erik,Hansen,erik.hansen6334@gmail.com,+31614737368,LIC1833006,2031-02-13,Netherlands,A,,,
+staff,Laura,Wagner,,+351987152879,,,,,EuroDrive Drogheda Downtown,Customer Service,IT9359508
+customer,Updated,Person,updated@test.com,+32718754815,LIC6568081,2034-11-22,Belgium,C,,,
+customer,Paul,Andersen,paul.andersen5697@gmail.com,+34891854059,LIC6430463,2037-12-21,Spain,C,,,
+customer,David,Martin,david@test.com,+353966886195,LIC1290389,2019-01-01,Ireland,B,,,
+staff,Clara,Nowak,,+351673924496,,,,,EuroDrive Bergen Downtown,Agent,NK5675638
+customer,Leon,Garcia,leon.garcia6871@gmail.com,+43983336996,LIC4766741,2034-09-07,Austria,B automatic,,,
+staff,Leon,Schulz,,+43720388801,,,,,EuroDrive Limerick Airport,Agent,DF3329967
+customer,Sophie,Costa,sophie.costa119@gmail.com,+351724132818,LIC7268704,2031-09-11,Portugal,D,,,
+customer,Isabella,Gonzalez,isabella@test.com,+46734045187,LIC6397760,2019-01-01,Sweden,B,,,
+staff,Sofia,Bernard,,+385765147832,,,,,EuroDrive Vienna North,Supervisor,PV5842082
+customer,Thomas,Ionescu,thomas.ionescu3793@gmail.com,+33623568774,LIC9720112,2036-09-23,France,C,,,
+customer,Stefan,Kovacs,stefan.kovacs292@gmail.com,+45950776960,LIC2722069,2036-07-06,Denmark,D,,,
+customer,Ana,Richter,ana.richter501@gmail.com,+420666503733,LIC5059047,2035-10-27,Czech Republic,D,,,
+staff,Tomas,Weber,,+31985668137,,,,,EuroDrive Krakow Central,Supervisor,IZ6794356
+customer,Hannah,Fischer,hannah.fischer7369@gmail.com,+44617303563,LIC5409307,2035-04-14,United Kingdom,B,,,
+customer,Sofia,Lopez,sofia.lopez6204@gmail.com,+48895545056,LIC7765865,2032-09-26,Poland,B,,,
+customer,Anna,Nielsen,anna.nielsen1144@gmail.com,+33753081837,LIC4246367,2034-08-05,France,D,,,
+staff,Maria,Petit,,+45718943616,,,,,EuroDrive Stockholm Central,Mechanic,YB9748499
+customer,Lorenzo,Martinez,lorenzo.martinez1844@gmail.com,+353825267724,LIC7953189,2030-10-27,Ireland,B automatic,,,
+customer,Chiara,Robert,chiara.robert1660@gmail.com,+39628752520,LIC6554845,2032-01-28,Italy,B automatic,,,
+customer,Anna,Becker,anna.becker3088@gmail.com,+45792871348,LIC3766286,2036-07-06,Denmark,B,,,
+customer,Jan,Kowalski,jan.kowalski3461@gmail.com,+370670440566,LIC1367643,2040-09-09,Lithuania,A,,,
+staff,Marek,Andersen,,+49924857813,,,,,EuroDrive Leeds North,Mechanic,DL7223751
+customer,Emma,Nielsen,emma.nielsen1654@gmail.com,+34636126530,LIC1563316,2037-06-24,Spain,A,,,
+customer,Updated,Person,updated@test.com,+45682240874,LIC7268384,2036-10-16,Denmark,A,,,
+staff,Maria,Weber,,+48705909492,,,,,EuroDrive Vienna North,Agent,ED2264218
+staff,Oliver,Hansen,,+33831861940,,,,,EuroDrive Eindhoven West,Customer Service,CT3182975
+customer,Elena,Wagner,elena.wagner1109@gmail.com,+46803441514,LIC8169304,2039-10-24,Sweden,B,,,
+customer,Isabella,Hoffmann,isabella.hoffmann6523@gmail.com,+353978759534,LIC3316405,2030-02-19,Ireland,B automatic,,,
+customer,Elena,Martin,elena.martin2341@gmail.com,+46671482336,LIC2147756,2039-05-13,Sweden,A,,,
+customer,Felix,Petit,felix.petit7892@gmail.com,+420853088171,LIC3861635,2032-05-21,Czech Republic,D,,,
+customer,Elena,Hansen,elena.hansen2546@gmail.com,+43709090821,LIC9999133,2034-10-17,Austria,D,,,
+staff,Ana,Robert,,+33976764956,,,,,EuroDrive Aalborg North,Supervisor,CR4607488
+staff,Oliver,Esposito,,+49889598399,,,,,EuroDrive Limerick Airport,Fleet Coordinator,BY4761823
+customer,Emma,Hansen,emma.hansen1525@gmail.com,+32897544493,LIC6443037,2036-02-08,Belgium,B,,,
+customer,Sophie,Robert,sophie.robert7822@gmail.com,+46830331282,LIC7430982,2027-07-28,Sweden,B,,,
+customer,Hannah,Lopez,hannah.lopez4713@gmail.com,+353973731143,LIC1788191,2036-01-09,Ireland,D,,,
+customer,Erik,Weber,erik.weber2@gmail.com,+31605667113,LIC9779789,2030-07-10,Netherlands,C,,,
+customer,Chiara,Garcia,chiara.garcia6565@gmail.com,+370806333455,LIC9741022,2033-11-21,Lithuania,A,,,
+customer,Piotr,Rossi,piotr.rossi2735@gmail.com,+45904344673,LIC7168777,2030-12-29,Denmark,C,,,
+customer,Daniel,Richter,daniel.richter4454@gmail.com,+46845102343,LIC7471232,2038-03-11,Sweden,D,,,
+customer,Felix,Thomas,felix.thomas8463@gmail.com,+370860092659,LIC7273172,2028-09-22,Lithuania,A,,,
+staff,Clara,Garcia,,+46795581757,,,,,EuroDrive Nyiregyhaza Central,Customer Service,RG8452417
+customer,Michael,Silva,michael.silva9447@gmail.com,+353942858808,LIC7005628,2037-10-02,Ireland,D,,,
+staff,Laura,Russo,,+39934071663,,,,,EuroDrive Siauliai East,Manager,NX1454696
+customer,Lorenzo,Andersen,lorenzo.andersen2142@gmail.com,NULL,LIC4972370,2034-01-03,France,C,,,
+customer,Ingrid,Martin,ingrid.martin4091@gmail.com,+370671237861,LIC3453557,2034-09-09,Lithuania,B automatic,,,
+customer,Clara,Wagner,clara.wagner6829@gmail.com,+48991271205,LIC2497984,2031-09-06,Poland,D,,,
+staff,Clara,Romano,,+39615499162,,,,,EuroDrive Rijeka East,Fleet Coordinator,ZP5014745
+staff,Oliver,Bernard,,+48841226417,,,,,EuroDrive Prague South,Manager,XD8339571
+staff,Changed,Popescu,,+36713176887,,,,,EuroDrive Eindhoven West,Supervisor,TK1508113
+customer,James,Rossi,james.rossi6876@gmail.com,+46835267644,LIC3790695,2036-10-01,Sweden,D,,,
+customer,Oliver,Schulz,oliver.schulz6093@gmail.com,+48644249185,LIC3777050,2028-08-17,Poland,D,,,
+staff,Marco,Romano,,+44765646409,,,,,EuroDrive Nantes Downtown,Customer Service,MC7597509
+customer,Pedro,Nielsen,pedro.nielsen4363@gmail.com,+48638463571,LIC8215305,2034-09-20,Poland,A,,,
+customer,Emma,Ionescu,emma.ionescu9115@gmail.com,+43874486789,LIC3595683,2029-07-31,Austria,B,,,
+staff,Clara,Nielsen,,+39651975362,,,,,EuroDrive Aalborg SWO,Agent,BY8015136
+staff,Jakub,Robert,,+39752066791,,,,,EuroDrive Salzburg Downtown,Fleet Coordinator,RP9840487
+customer,Stefan,Rossi,stefan.rossi4935@gmail.com,+353935741170,LIC9230079,2040-04-23,Ireland,A,,,
+customer,Updated,Person,updated@test.com,+34989547765,LIC9173698,2034-11-20,Spain,C,,,
+customer,Tomas,Russo,tomas.russo1128@gmail.com,+351917073810,LIC4855635,2035-12-13,Portugal,D,,,
+customer,Michael,Petit,michael.petit4287@gmail.com,+49634003280,LIC6272037,2027-09-29,Germany,A,,,
+staff,Leon,Bernard,,+34642395809,,,,,EuroDrive Malaga Airport,Supervisor,PJ5040453
+staff,Antonio,Kovacs,,+39651905477,,,,,EuroDrive Amsterdam Airport,Customer Service,KU6688907
+customer,Daniel,Dubois,daniel.dubois2317@gmail.com,+46972285911,LIC9570219,2036-03-06,Sweden,D,,,
+staff,Emma,Hansen,,+31718968663,,,,,EuroDrive Aalborg SWO,Supervisor,KG7191135
+customer,Nikos,Schmidt,nikos.schmidt7055@gmail.com,+45974660237,LIC4007598,2029-11-12,Denmark,B,,,
+customer,Thomas,Nowak,thomas.nowak4522@gmail.com,+34833365046,LIC8064924,2034-03-10,Spain,D,,,
+staff,Maria,Robert,,+32991134651,,,,,EuroDrive Malaga Airport,Manager,UL9580255
+customer,Oliver,Hoffmann,oliver.hoffmann6783@gmail.com,+385890688222,LIC4817030,2039-11-19,Croatia,B,,,
+customer,Luca,Bernard,luca.bernard6705@gmail.com,+45675403082,LIC2794516,2033-03-03,Denmark,A,,,
+customer,Lorenzo,Nowak,lorenzo.nowak8200@gmail.com,+45704444909,LIC3010177,2036-01-10,Denmark,A,,,
+customer,Sofia,Dubois,sofia.dubois753@gmail.com,+48876904125,LIC7726402,2029-01-04,Poland,D,,,
+customer,Paul,Martinez,paul.martinez8908@gmail.com,+48938633682,LIC1327658,2036-01-17,Poland,C,,,
+customer,Isabella,Sanchez,isabella@test.com,+33788634496,LIC2406722,2019-01-01,France,B,,,
+customer,Felix,Russo,felix.russo890@gmail.com,+32795068005,LIC4739945,2037-08-28,Belgium,C,,,
+customer,Carlos,Ferrari,carlos.ferrari3966@gmail.com,+48994830473,LIC5452763,2032-02-07,Poland,B automatic,,,
+customer,Pedro,Weber,pedro.weber8626@gmail.com,+48703042738,LIC5234874,2035-06-01,Poland,C,,,
+customer,Marek,Robert,marek.robert3518@gmail.com,+34790021839,LIC4139874,2033-08-19,Spain,C,,,
+staff,Jan,Popescu,,+353935575461,,,,,EuroDrive Alytus West,Supervisor,PU4318855
+customer,Maria,Martin,maria.martin4373@gmail.com,+34614065060,LIC4874049,2040-11-03,Spain,B automatic,,,
+customer,Sofia,Muller,sofia.muller1355@gmail.com,+370692010856,LIC9386232,2037-03-13,Lithuania,C,,,
+staff,Laura,Hansen,,+31876731189,,,,,EuroDrive Amsterdam West,Agent,RQ2566777
+customer,Jakub,Lopez,jakub.lopez9147@gmail.com,+31691260894,LIC4038955,2034-01-20,Netherlands,B,,,
+customer,Marco,Costa,marco.costa821@gmail.com,+48849257010,LIC2674515,2031-05-21,Poland,B,,,
+staff,Piotr,Andersen,,+47847862548,,,,,EuroDrive Warsaw Airport,Customer Service,UU9437374
+customer,Antonio,Weber,antonio.weber226@gmail.com,+44754449757,LIC6759137,2029-12-17,United Kingdom,C,,,
+customer,David,Petit,david.petit4094@gmail.com,+351895343905,LIC2589226,2037-10-30,Portugal,B,,,
+customer,Luca,Perez,luca.perez8843@gmail.com,+48891772871,LIC8920589,2030-10-19,Poland,C,,,
+staff,Changed,Garcia,,+44813134837,,,,,EuroDrive Liberec Station,Supervisor,UE5856449
+customer,Felix,Bernard,felix.bernard1566@gmail.com,+46655302706,LIC2070258,2038-01-29,Sweden,A,,,
+customer,Antonio,Rossi,antonio.rossi1772@gmail.com,+351625748528,LIC1331211,2028-07-19,Portugal,B,,,
+customer,Stefan,Petit,stefan.petit7434@gmail.com,+49696034704,LIC4387856,2037-08-30,Germany,B,,,
+customer,Felix,Muller,felix.muller1655@gmail.com,+31825953643,LIC9729340,2033-07-09,Netherlands,A,,,
+staff,Felix,Martin,,+353737180991,,,,,EuroDrive Rijeka Central,Fleet Coordinator,HD9344741
+staff,Erik,Schulz,,+34925286162,,,,,EuroDrive Brussels Airport,Agent,PT2921542
+customer,Felix,Petit,felix.petit7892@gmail.com,+420853088171,LIC3861635,2032-05-21,Czech Republic,D,,,
+customer,Stefan,Thomas,stefan.thomas8777@gmail.com,+32877296091,LIC1163128,2033-05-16,Belgium,B automatic,,,
+customer,Carlos,Perez,carlos.perez9384@gmail.com,+43660779691,LIC2916069,2033-06-22,Austria,A,,,
+staff,Leon,Garcia,,+48979901509,,,,,EuroDrive Salzburg East,Customer Service,LL9770256
+staff,Clara,Koch,,+32700296728,,,,,EuroDrive Krakow West,Mechanic,MM9712003
+customer,Carlos,Ferrari,carlos.ferrari2493@gmail.com,+32610412825,LIC1832687,2039-06-19,Belgium,B,,,
+customer,Chiara,Romano,chiara.romano9648@gmail.com,+48716433259,LIC8981122,2037-08-23,Poland,D,,,
+staff,Erik,Schmidt,,+33722902859,,,,,EuroDrive Toulouse West,Fleet Coordinator,ZV1348050
+staff,Carmen,Martin,,+31624436055,,,,,EuroDrive Ghent South,Fleet Coordinator,ZO3118618
+staff,Felix,Martin,,+353737180991,,,,,EuroDrive Rijeka Central,Fleet Coordinator,HD9344741
+staff,Daniel,Fischer,,+45766045938,,,,,EuroDrive Milan East,Customer Service,RI5960271
+customer,Paul,Nielsen,paul.nielsen5834@gmail.com,+44932106681,LIC3617171,2029-11-09,United Kingdom,B,,,
+staff,Piotr,Fischer,,+370774151736,,,,,EuroDrive Bergen Central,Manager,UO2425342
+customer,Ana,Russo,ana.russo353@gmail.com,+351982503987,LIC1666934,2033-01-05,Portugal,A,,,
+customer,Pedro,Martin,pedro.martin4178@gmail.com,+46730383673,LIC4411424,2034-11-15,Sweden,B,,,
+customer,Pedro,Martinez,pedro.martinez4248@gmail.com,+353986958042,LIC3801173,2035-10-22,Ireland,B automatic,,,
+staff,Rafael,Garcia,,+47906905846,,,,,EuroDrive Naples West,Customer Service,QI8979730
+customer,Clara,Kovacs,clara.kovacs3439@gmail.com,+353727209446,LIC6882609,2041-02-25,Ireland,D,,,
+customer,Anna,Silva,anna.silva9645@gmail.com,+46870226713,LIC6135759,2031-03-19,Sweden,B,,,
+customer,Jakub,Garcia,jakub.garcia9472@gmail.com,+39617411844,LIC6007018,2034-11-22,Italy,B,,,
+customer,Daniel,Martinez,daniel.martinez138@gmail.com,+47769463983,LIC1198306,2032-03-11,Norway,D,,,
+staff,Clara,Esposito,,+32719853720,,,,,EuroDrive Atlantis HQ,Agent,CY6664306
+customer,Leon,Koch,leon.koch4826@gmail.com,+31994060550,LIC3136551,2031-06-14,Netherlands,B,,,
+customer,Stefan,Kovacs,stefan.kovacs9213@gmail.com,+353789106231,LIC9059269,2040-07-15,Ireland,A,,,
+customer,Giulia,Fischer,giulia.fischer854@gmail.com,+34793502586,LIC4653880,2029-12-31,Spain,B automatic,,,
+customer,Luca,Fischer,luca.fischer8525@gmail.com,+31844773572,LIC9793234,2035-01-16,Netherlands,D,,,
+customer,Ingrid,Petit,ingrid.petit5830@gmail.com,+45722480865,LIC7298619,2037-02-24,Denmark,B automatic,,,
+staff,Rafael,Bernard,,+46950519150,,,,,EuroDrive Rijeka East,Fleet Coordinator,YW9010256
+customer,Leon,Perez,leon.perez4733@gmail.com,+34862874563,LIC3353785,2031-08-30,Spain,C,,,
+customer,Piotr,Silva,piotr.silva6333@gmail.com,+49757032367,LIC4878365,2036-01-02,Germany,A,,,
+customer,Laura,Petit,laura.petit4832@gmail.com,+33617938352,LIC1336852,2034-08-12,France,C,,,
+customer,Luca,Hansen,luca.hansen2917@gmail.com,+33629134951,LIC5226314,2039-12-25,France,B,,,
+customer,Tomas,Kovacs,tomas.kovacs7845@gmail.com,+45962511038,LIC9036641,2032-03-11,Denmark,A,,,
+customer,Sofia,Perez,sofia.perez5050@gmail.com,+45961189413,LIC1365247,2036-05-06,Denmark,C,,,
+customer,Clara,Bernard,clara.bernard8329@gmail.com,+33715136336,LIC7720296,2035-01-21,France,A,,,
+customer,Carlos,Ferrari,carlos.ferrari4017@gmail.com,+370893431759,LIC3526084,2027-08-11,Lithuania,D,,,
+customer,Jan,Schmidt,jan.schmidt7809@gmail.com,+32642668044,LIC3249600,2038-09-25,Belgium,A,,,
+customer,Updated,Person,updated@test.com,+44674299950,LIC6514013,2035-06-26,United Kingdom,D,,,
+staff,Ana,Rossi,,+385666658495,,,,,EuroDrive Edinburgh Airport,Mechanic,NH3717354
+staff,Changed,Robert,,+33976764956,,,,,EuroDrive Aalborg North,Supervisor,CR4607488
+staff,Daniel,Costa,,+48761679319,,,,,EuroDrive Nantes West,Manager,DG8669093
+customer,Noah,Schulz,noah.schulz8124@gmail.com,+48732387032,LIC4280754,2035-06-15,Poland,C,,,
+customer,Oliver,Kovacs,oliver.kovacs6940@gmail.com,+36822040174,LIC7128174,2035-04-12,Hungary,B automatic,,,
+staff,Marco,Nielsen,,+34913180485,,,,,EuroDrive Bergen Central,Customer Service,JB9302946
+customer,Ingrid,Richter,ingrid.richter2102@gmail.com,+48909594767,LIC1908455,2039-04-04,Poland,D,,,
+customer,Lorenzo,Esposito,lorenzo.esposito7179@gmail.com,+385905449179,LIC4041047,2041-03-05,Croatia,D,,,
+customer,Giulia,Sanchez,giulia.sanchez5637@gmail.com,+353860210319,LIC9428760,2034-09-05,Ireland,D,,,
+staff,Carmen,Hansen,,+39680976594,,,,,EuroDrive Bergen West,Manager,GS4589533
+customer,Nikos,Becker,nikos.becker2140@gmail.com,+43910275762,LIC9142618,2035-03-05,Austria,B,,,
+customer,Isabella,Weber,isabella.weber3618@gmail.com,+32869724808,LIC3570227,2028-08-06,Belgium,D,,,
+customer,Oliver,Richter,oliver.richter569@gmail.com,+44983489952,LIC9423864,2040-04-11,United Kingdom,A,,,
+customer,Clara,Becker,clara.becker5009@gmail.com,+420954024625,LIC3556763,2040-02-25,Czech Republic,A,,,
+customer,Clara,Hansen,clara.hansen4695@gmail.com,+46929458228,LIC8780468,2030-09-18,Sweden,B automatic,,,
+customer,Laura,Andersen,laura.andersen8022@gmail.com,+353685059206,LIC2477088,2030-05-15,Ireland,A,,,
+customer,Updated,Person,updated@test.com,+49708635050,LIC9461748,2036-11-17,Germany,B automatic,,,
+customer,Chiara,Gonzalez,chiara.gonzalez9046@gmail.com,+46728489829,LIC6395804,2033-10-24,Sweden,D,,,
+customer,Chiara,Garcia,chiara.garcia3083@gmail.com,+44639075791,LIC4640933,2038-03-21,United Kingdom,B automatic,,,
+staff,Daniel,Weber,,+45984723481,,,,,EuroDrive Dublin HFI,Supervisor,HS7970771
+customer,Updated,Person,updated@test.com,+31848757308,LIC3011815,2029-06-29,Netherlands,B automatic,,,
+staff,Daniel,Andersen,,+36891623382,,,,,EuroDrive Naples West,Agent,JZ6790398
+customer,Felix,Martin,felix.martin3315@gmail.com,+351890637122,LIC3317095,2034-05-25,Portugal,A,,,
+customer,Ana,Fischer,ana.fischer4834@gmail.com,+36663037096,LIC7166363,2041-04-02,Hungary,B automatic,,,
+customer,Leon,Schulz,leon.schulz3057@gmail.com,+46798321010,LIC8478868,2028-06-19,Sweden,C,,,
+customer,David,Pedersen,david.pedersen4945@gmail.com,+33780689849,LIC6412383,2030-07-11,France,B automatic,,,
+customer,Daniel,Muller,daniel.muller186@gmail.com,+370673665022,LIC3748655,2038-08-07,Lithuania,C,,,
+customer,Piotr,Hansen,piotr.hansen4241@gmail.com,+351914670110,LIC2258076,2027-12-15,Portugal,B,,,
+staff,Emma,Esposito,,+48951967722,,,,,EuroDrive Panevezys EHZ,Fleet Coordinator,UU4817541
+staff,Ingrid,Ionescu,,+351605449837,,,,,EuroDrive Krakow Central,Fleet Coordinator,NE5049282
+staff,Chiara,Weber,,+32643756044,,,,,EuroDrive Rijeka East,Mechanic,PD6869018
+customer,Marek,Ferrari,marek.ferrari8152@gmail.com,+43966803188,LIC3585897,2041-03-20,Austria,C,,,
+customer,Thomas,Kovacs,thomas.kovacs9384@gmail.com,+49602700373,LIC7611593,2039-07-07,Germany,A,,,
+customer,Antonio,Rossi,antonio.rossi2331@gmail.com,+36877545966,LIC8777564,2037-08-06,Hungary,B,,,
+customer,Marek,Muller,marek.muller3372@gmail.com,+370715317781,LIC5669851,2028-11-13,Lithuania,A,,,
+customer,Rafael,Petit,rafael.petit8836@gmail.com,+39974533430,LIC3970181,2040-09-19,Italy,A,,,
+customer,Anna,Popescu,anna.popescu7169@gmail.com,+49860544599,LIC5944490,2039-08-22,Germany,D,,,
+staff,Maria,Pedersen,,+48730168671,,,,,EuroDrive Bruges South,Fleet Coordinator,BX4786141
+staff,Tomas,Nowak,,+32650737492,,,,,EuroDrive Rotterdam East,Fleet Coordinator,OK5227787
+staff,Tomas,Martin,,+36977329450,,,,,EuroDrive Dublin HFI,Manager,VT9831414
+staff,Maria,Silva,,+47689316412,,,,,EuroDrive Faro Central,Mechanic,SX1771600
+staff,Isabella,Kowalski,,+43996579305,,,,,EuroDrive Dublin HFI,Supervisor,SY3937099
+customer,David,Kowalski,david.kowalski4768@gmail.com,+353916539494,LIC3246154,2037-11-20,Ireland,A,,,
+staff,Sophie,Schulz,,+420846820682,,,,,EuroDrive Linz South,Fleet Coordinator,SL9753457
+customer,Pedro,Gonzalez,pedro.gonzalez954@gmail.com,+370712233390,LIC2833787,2040-04-12,Lithuania,A,,,
+staff,Emma,Hansen,,+353884800724,,,,,EuroDrive Nantes Downtown,Agent,FK6719285
+customer,Carmen,Robert,carmen.robert3763@gmail.com,+43803622503,LIC5152562,2037-10-18,Austria,C,,,
+customer,Rafael,Pedersen,rafael.pedersen6842@gmail.com,+351986553465,LIC5952504,2030-11-19,Portugal,B automatic,,,
+customer,Erik,Pedersen,erik.pedersen1930@gmail.com,+31848979590,LIC8894293,2028-09-01,Netherlands,A,,,
+staff,Piotr,Weber,,+34923444835,,,,,EuroDrive Rijeka Central,Manager,NN1760064
+staff,Ana,Muller,,+36891302717,,,,,EuroDrive Bruges South,Mechanic,MB9697969
+customer,Hannah,Silva,hannah.silva9368@gmail.com,+49810937771,LIC9236745,2030-11-29,Germany,B,,,
+customer,Carmen,Richter,carmen.richter3471@gmail.com,+34830662883,LIC9299939,2033-06-27,Spain,C,,,
+staff,Felix,Romano,,+31857592500,,,,,EuroDrive Zaragoza East,Mechanic,JY5587856
+customer,Chiara,Petit,chiara.petit9616@gmail.com,+34854789424,LIC6867997,2035-03-10,Spain,B automatic,,,
+customer,Thomas,Martin,thomas.martin7797@gmail.com,+32644316070,LIC1827302,2039-10-05,Belgium,D,,,
+customer,Oliver,Romano,oliver.romano8872@gmail.com,+420603556057,LIC1709057,2038-04-13,Czech Republic,C,,,
+staff,Daniel,Schmidt,,+370699883784,,,,,EuroDrive Copenhagen Central,Mechanic,MK2975701
+customer,Jakub,Petit,jakub.petit9206@gmail.com,+33930770909,LIC4763253,2040-01-20,France,D,,,
+staff,Ingrid,Andersen,,+49694054807,,,,,EuroDrive Zaragoza East,Agent,MQ5666692
+customer,Clara,Gonzalez,clara.gonzalez2294@gmail.com,+33653936799,LIC3066235,2040-09-08,France,D,,,
+customer,Nikos,Ferrari,nikos.ferrari8365@gmail.com,+49921862116,LIC9653916,2032-08-29,Germany,A,,,
+staff,Oliver,Martinez,,+32636335059,,,,,EuroDrive Ostrava South,Customer Service,YO9516493
+staff,Pedro,Hoffmann,,+39895978780,,,,,EuroDrive Edinburgh Central,Supervisor,QE3164813
+customer,Luca,Silva,luca.silva267@gmail.com,+420846736080,LIC3084353,2031-01-04,Czech Republic,D,,,
+staff,Erik,Esposito,,+34732348954,,,,,EuroDrive Toulouse West,Mechanic,HH5993143
+customer,Erik,Dubois,erik.dubois9820@gmail.com,+43817677703,LIC1312392,2033-10-28,Austria,B,,,
+customer,Hannah,Bernard,hannah.bernard5545@gmail.com,+45649070834,LIC2007511,2028-10-21,Denmark,C,,,
+customer,Nikos,Popescu,nikos.popescu4836@gmail.com,+39633303619,LIC4422567,2039-08-09,Italy,B,,,
+customer,Elena,Dubois,elena.dubois1479@gmail.com,+45620381630,LIC1942342,2032-09-06,Denmark,A,,,
+staff,Michael,Dubois,,+34670952750,,,,,EuroDrive Gyor North,Customer Service,UW7138070
+staff,Thomas,Bernard,,+353931699349,,,,,EuroDrive Budapest Downtown,Fleet Coordinator,BC8434202
+customer,Ingrid,Martin,ingrid.martin4091@gmail.com,+370671237861,LIC3453557,2035-06-15,Lithuania,C,,,
+customer,Oliver,Becker,oliver.becker7910@gmail.com,+351929448003,LIC1519979,2037-02-20,Portugal,B automatic,,,
+staff,Elena,Kowalski,,+48612704747,,,,,EuroDrive Budapest South,Manager,RK5674183
+customer,Lorenzo,Andersen,lorenzo.andersen2142@gmail.com,+33833529652,LIC4972370,2034-01-03,France,C,,,
+customer,Ingrid,Garcia,ingrid.garcia4594@gmail.com,+33967449881,LIC1552000,2031-06-28,France,C,,,
+customer,Laura,Nowak,laura.nowak8304@gmail.com,+31980947171,LIC7767679,2030-07-05,Netherlands,A,,,
+customer,Maria,Andersen,maria.andersen1890@gmail.com,+36988038686,LIC4831990,2038-11-17,Hungary,B,,,
+customer,Stefan,Thomas,stefan.thomas3626@gmail.com,+49902003162,LIC3448176,2027-10-30,Germany,C,,,
+customer,Paul,Costa,paul.costa3975@gmail.com,+351763160065,LIC8783398,2035-09-22,Portugal,A,,,
+customer,David,Ionescu,david.ionescu9617@gmail.com,+47794972637,LIC9739850,2037-07-25,Norway,D,,,
+customer,Luca,Bernard,luca.bernard6705@gmail.com,+45675403082,LIC2794516,2035-06-15,Denmark,C,,,
+customer,Chiara,Weber,chiara.weber2980@gmail.com,+385912805761,LIC9569884,2033-05-25,Croatia,B automatic,,,
+customer,Nikos,Petit,nikos.petit2151@gmail.com,+420667866770,LIC9837269,2031-04-17,Czech Republic,B,,,
+customer,Tomas,Hoffmann,tomas.hoffmann6825@gmail.com,+44833165399,LIC3022334,2032-07-20,United Kingdom,A,,,
+customer,Antonio,Perez,antonio.perez802@gmail.com,+385711474589,LIC4101100,2030-10-16,Croatia,B,,,
+staff,Sofia,Pedersen,,+351901551469,,,,,EuroDrive Graz South,Fleet Coordinator,ID6932391
+customer,Isabella,Kowalski,isabella.kowalski6358@gmail.com,+48818846181,LIC8568632,2036-07-15,Poland,D,,,
+customer,Carlos,Rossi,carlos.rossi6245@gmail.com,+32945377681,LIC9799030,2034-08-13,Belgium,D,,,
+staff,Chiara,Dubois,,+43655967701,,,,,EuroDrive Atlantis HQ,Agent,KE1679723
+customer,David,Hansen,david.hansen7521@gmail.com,+46817984305,LIC5080351,2032-07-13,Sweden,C,,,
+customer,Piotr,Rossi,piotr.rossi4356@gmail.com,+385931213558,LIC9875496,2028-05-18,Croatia,B,,,
+staff,Sophie,Wagner,,+36736842917,,,,,EuroDrive Linz South,Manager,JD8956894
+staff,Carmen,Costa,,+420762185543,,,,,EuroDrive Graz South,Mechanic,MU7813102
+staff,Maria,Nielsen,,+43672834081,,,,,EuroDrive Bergen West,Customer Service,KJ8031780
+staff,Thomas,Petit,,+49667769228,,,,,EuroDrive Turin Airport,Mechanic,BU7145971
+staff,Piotr,Richter,,+32624289327,,,,,EuroDrive Ghent South,Mechanic,KO4265774
+staff,Daniel,Sanchez,,+48947696244,,,,,EuroDrive Dresden North,Manager,DG3386328
+customer,Leon,Silva,leon.silva2049@gmail.com,+31744523039,LIC8355410,2027-08-26,Netherlands,B automatic,,,
+staff,Paul,Schulz,,+47637566901,,,,,EuroDrive Lodz Station,Fleet Coordinator,YX6266630
+customer,Pedro,Gonzalez,pedro@test.com,+48707392879,LIC5598828,2019-01-01,Poland,B,,,
+staff,Leon,Becker,,+353821036821,,,,,EuroDrive Frankfurt South,Mechanic,UW5163555
+staff,Giulia,Schulz,,+43655077440,,,,,EuroDrive Frankfurt South,Mechanic,SN3091745
+customer,Maria,Nowak,maria.nowak6152@gmail.com,+32691324535,LIC3699529,2029-02-23,Belgium,A,,,
+customer,Erik,Schulz,erik.schulz9134@gmail.com,+32900835633,LIC5323737,2035-03-09,Belgium,B,,,
+customer,Ingrid,Richter,ingrid.richter9973@gmail.com,+39931917483,LIC7739741,2028-05-02,Italy,D,,,
+customer,Clara,Andersen,clara.andersen3639@gmail.com,+45648362918,LIC8246678,2033-12-18,Denmark,D,,,
+customer,Leon,Wagner,leon.wagner78@gmail.com,+420631145810,LIC8584194,2033-08-07,Czech Republic,B automatic,,,
+customer,Tomas,Costa,tomas.costa2264@gmail.com,+47671603456,LIC7924719,2040-12-23,Norway,A,,,
+customer,Isabella,Sanchez,isabella.sanchez9016@gmail.com,+34801360454,LIC5262908,2035-07-17,Spain,D,,,
+customer,Stefan,Nielsen,stefan.nielsen6285@gmail.com,+49740008029,LIC4951390,2037-06-26,Germany,C,,,
+staff,Nikos,Ferrari,,+49707089550,,,,,EuroDrive Gyor North,Customer Service,XI6202210
+customer,Giulia,Schulz,giulia.schulz8052@gmail.com,+34808016157,LIC8949832,2030-07-20,Spain,B automatic,,,
+customer,Lorenzo,Koch,lorenzo.koch4840@gmail.com,+33932116879,LIC5134741,2029-02-11,France,B,,,
+staff,Marek,Thomas,,+43994403658,,,,,EuroDrive Bergen Downtown,Supervisor,OP4700025
+customer,Maria,Muller,maria.muller3638@gmail.com,+33738909107,LIC9567725,2039-02-06,France,A,,,
+customer,Nikos,Gonzalez,nikos.gonzalez8692@gmail.com,+353931936871,LIC8966781,2040-01-21,Ireland,B,,,
+staff,Felix,Nielsen,,+36655186904,,,,,EuroDrive Warsaw Airport,Customer Service,JO7817881
+staff,Sophie,Martin,,+44847872467,,,,,EuroDrive Ghent Downtown,Agent,EG6492066
+staff,Elena,Thomas,,+39675042214,,,,,EuroDrive Dublin East,Manager,BA9264869
+customer,Laura,Sanchez,laura.sanchez5773@gmail.com,+351837840346,LIC6287423,2039-10-21,Portugal,C,,,
+staff,Giulia,Nielsen,,+47895958184,,,,,EuroDrive Liberec Station,Fleet Coordinator,DE9526867
+customer,Chiara,???,chiara.ferrari2911@gmail.com,+45768675864,LIC7681351,2034-08-16,Denmark,C,,,
+staff,Leon,Rossi,,+48856478906,,,,,EuroDrive Amsterdam Airport,Manager,CB9250138
+customer,Oliver,Kovacs,oliver.kovacs2322@gmail.com,+385991996685,LIC6843985,2034-06-18,Croatia,C,,,
+customer,Erik,Silva,erik.silva9513@gmail.com,+34989547765,LIC9173698,2034-11-20,Spain,C,,,
+staff,Marek,Hansen,,+46720548330,,,,,EuroDrive Faro Central,Agent,AY6625238
+customer,Antonio,Petit,antonio.petit7217@gmail.com,+420678285699,LIC1752920,2032-09-13,Czech Republic,B automatic,,,
+customer,Ingrid,Richter,ingrid.richter2102@gmail.com,+48909594767,LIC1908455,2035-06-15,Poland,C,,,
+staff,Stefan,Silva,,+44686342186,,,,,EuroDrive Munich Airport,,IS5835492
+customer,Lorenzo,Lopez,lorenzo.lopez72@gmail.com,+39867806588,LIC9898037,2028-07-21,Italy,A,,,
+customer,Nikos,Fischer,nikos.fischer9062@gmail.com,+32646377872,LIC8662929,2027-08-24,Belgium,C,,,
+customer,Emma,Muller,emma.muller2838@gmail.com,+45671035585,LIC1141997,2032-06-26,Denmark,C,,,
+staff,Daniel,Costa,,+48761679319,,,,,EuroDrive Nantes West,Manager,DG8669093
+staff,Oliver,Robert,,+33831180454,,,,,EuroDrive Katowice FMX,Mechanic,PV5928582
+customer,Stefan,Pedersen,stefan.pedersen1527@gmail.com,+49993378216,LIC8691502,2035-07-02,Germany,B,,,
+customer,Piotr,Pedersen,piotr.pedersen8466@gmail.com,+36641788673,LIC5220919,2035-11-27,Hungary,B automatic,,,
+customer,Chiara,Martin,chiara.martin6932@gmail.com,+351806002719,LIC4116429,2038-05-19,Portugal,A,,,
+customer,Anna,Becker,anna.becker5302@gmail.com,+370695273042,LIC1999183,2027-12-16,Lithuania,B automatic,,,
+customer,Emma,Muller,emma.muller4077@gmail.com,+420993850243,LIC4796108,2035-03-10,Czech Republic,C,,,
+customer,Tomas,Russo,tomas.russo1128@gmail.com,+351917073810,LIC4855635,2035-12-13,Portugal,D,,,
+customer,Updated,Person,updated@test.com,+370909587508,LIC9323974,2037-09-03,Lithuania,A,,,
+staff,Oliver,Nowak,,+31813760508,,,,,EuroDrive Stockholm Central,Supervisor,ZS9819709
+customer,Isabella,Russo,isabella.russo2955@gmail.com,+39769857075,LIC2355791,2038-05-27,Italy,C,,,
+customer,Clara,Kowalski,clara.kowalski6026@gmail.com,+420978294850,LIC4296204,2031-10-22,Czech Republic,C,,,
+staff,Michael,Martinez,,+39634122460,,,,,EuroDrive Utrecht South,Customer Service,MU9610704
+customer,Jan,Nowak,jan.nowak9580@gmail.com,+34673074490,LIC2828260,2030-12-14,Spain,B,,,
+customer,David,Rossi,david@test.com,+36703623160,LIC1448155,2019-01-01,Hungary,B,,,
+customer,Laura,Garcia,laura.garcia5@gmail.com,+32728449923,LIC3641484,2029-05-31,Belgium,C,,,
+customer,Marek,Kovacs,marek.kovacs9731@gmail.com,+48868211333,LIC2191383,2039-04-25,Poland,B,,,
+customer,Laura,Petit,laura.petit6661@gmail.com,+45768595339,LIC3025626,2039-06-27,Denmark,C,,,
+customer,Ana,Lopez,ana.lopez719@gmail.com,+47861351288,LIC5973336,2031-10-14,Norway,C,,,
+customer,Oliver,Fischer,oliver.fischer5634@gmail.com,+34998052459,LIC4552356,2036-09-20,Spain,A,,,
+staff,Noah,Garcia,,+353616659103,,,,,EuroDrive Utrecht South,Customer Service,YF1341919
+staff,Clara,Hoffmann,,+47622739252,,,,,EuroDrive Dublin East,Mechanic,SX8297090
+customer,Ana,Richter,ana.richter501@gmail.com,+420666503733,LIC5059047,2035-10-27,Czech Republic,D,,,
+staff,Carlos,Silva,,+44606584936,,,,,EuroDrive Salzburg Downtown,Mechanic,OM8389840
+staff,Thomas,Thomas,,+36709463512,,,,,EuroDrive Vienna North,Fleet Coordinator,KU8912226
+staff,Elena,Garcia,,+48812205417,,,,,EuroDrive Amsterdam Airport,Mechanic,ZB4429650
+customer,Emma,Schulz,emma.schulz3913@gmail.com,+353932965899,LIC6380354,2028-11-19,Ireland,A,,,
+customer,Emma,Gonzalez,emma.gonzalez4782@gmail.com,+34942626000,LIC2374659,2038-02-01,Spain,B,,,
+customer,Sofia,Perez,sofia.perez9384@gmail.com,+45708532094,LIC3514105,2031-02-26,Denmark,C,,,
+customer,Marco,Muller,marco.muller2162@gmail.com,+47708618757,LIC6064462,2031-01-12,Norway,C,,,
+customer,Sophie,Martinez,sophie@test.com,+33971720606,LIC9762763,2019-01-01,France,B,,,
+customer,Thomas,Bernard,thomas.bernard4141@gmail.com,+34718534639,LIC4260252,2030-01-13,Spain,B automatic,,,
+customer,Jan,Ferrari,jan.ferrari9420@gmail.com,+47816872478,LIC1078038,2033-04-27,Norway,B automatic,,,
+customer,Oliver,Garcia,oliver.garcia6214@gmail.com,+33817582129,LIC7327855,2039-11-11,France,D,,,
+staff,Paul,Costa,,+32753231195,,,,,EuroDrive Bordeaux Airport,Fleet Coordinator,QX2500901
+customer,Lorenzo,Andersen,lorenzo.andersen5623@gmail.com,+385701959927,LIC4730635,2039-06-16,Croatia,D,,,
+staff,Emma,Romano,,+44774490652,,,,,EuroDrive Lyon PAS,Mechanic,EF5334434
+staff,Jan,Rossi,,+33821889481,,,,,EuroDrive Rotterdam East,Manager,IM3306314
+customer,Laura,Weber,laura.weber841@gmail.com,+34982277585,LIC8039412,2034-05-17,Spain,C,,,
+customer,Nikos,Esposito,nikos.esposito8060@gmail.com,+43604465212,LIC9003857,2034-03-09,Austria,B,,,
+staff,Giulia,Koch,,+46956315226,,,,,EuroDrive Liberec East,Supervisor,UQ3551903
+customer,Tomas,Fischer,tomas.fischer9387@gmail.com,+351988094601,LIC1191859,2033-05-01,Portugal,C,,,
+customer,Tomas,Nielsen,tomas.nielsen4401@gmail.com,+49855130823,LIC7248518,2027-12-02,Germany,C,,,
+customer,Laura,Thomas,laura.thomas707@gmail.com,+49730819500,LIC3145556,2040-04-30,Germany,A,,,
+staff,Carlos,Ferrari,,+48673854839,,,,,EuroDrive Manchester Downtown,Customer Service,EH2696860
+customer,Ingrid,Rossi,ingrid.rossi137@gmail.com,+45951520452,LIC2117325,2036-03-07,Denmark,C,,,
+customer,Luca,Hoffmann,luca.hoffmann7802@gmail.com,+44774591126,LIC8838205,2039-08-04,United Kingdom,C,,,
+customer,Hannah,Perez,hannah.perez3213@gmail.com,+47804485211,LIC3446851,2030-10-27,Norway,D,,,
+customer,Carlos,Fischer,carlos.fischer9304@gmail.com,+48901795780,LIC1800429,2036-05-26,Poland,B,,,
+customer,Jan,Hoffmann,jan.hoffmann5032@gmail.com,+48999544660,LIC8054359,2034-11-24,Poland,C,,,
+staff,Paul,Costa,,+32753231195,,,,,EuroDrive Bordeaux Airport,Fleet Coordinator,QX2500901
+staff,Nikos,Petit,,+48886695054,,,,,EuroDrive Liberec East,Agent,GZ8868776
+customer,Thomas,Hansen,thomas.hansen1230@gmail.com,+353874719717,LIC2699372,2033-03-16,Ireland,B automatic,,,
+customer,Anna,Becker,anna.becker5302@gmail.com,+370695273042,LIC1999183,2027-12-16,Lithuania,B automatic,,,
+customer,Jakub,Bernard,jakub.bernard726@gmail.com,+420928928945,LIC7704473,2034-11-26,Czech Republic,D,,,
+customer,Clara,Hoffmann,clara.hoffmann7979@gmail.com,+353763998920,LIC2825908,2031-05-29,Ireland,A,,,
+customer,Anna,Robert,anna.robert9255@gmail.com,+353677928098,LIC3651604,2034-08-02,Ireland,B,,,
+staff,Marek,Weber,,+39697090936,,,,,EuroDrive Lodz OLA,Fleet Coordinator,VU3777286
+staff,Leon,Garcia,,+44813134837,,,,,EuroDrive Liberec Station,Manager,NULL
+customer,Luca,Perez,luca.perez808@gmail.com,+46877093403,LIC4185160,2033-12-30,Sweden,D,,,
+customer,Elena,Martin,elena.martin2341@gmail.com,+46671482336,LIC2147756,2035-06-15,Sweden,C,,,
+staff,Jakub,Nielsen,,+351773823483,,,,,EuroDrive Limerick Airport,Fleet Coordinator,AG3126655
+customer,Erik,Esposito,erik.esposito1374@gmail.com,+353724829404,LIC5752426,2040-11-19,Ireland,A,,,
+staff,Tomas,Kowalski,,+32690265563,,,,,EuroDrive Alytus West,Customer Service,BQ9902071
+customer,Maria,Thomas,maria.thomas9648@gmail.com,+49939968384,LIC3067274,2037-07-27,Germany,D,,,
+staff,Lorenzo,Schmidt,,+44909071403,,,,,EuroDrive Leeds North,Mechanic,JA6901533
+customer,Marco,Hoffmann,marco.hoffmann4342@gmail.com,+39674307334,LIC7158628,2040-07-10,Italy,B automatic,,,
+customer,Oliver,Robert,oliver.robert9976@gmail.com,+39843402155,LIC1923227,2034-05-27,Italy,B automatic,,,
+customer,Sophie,Pedersen,sophie.pedersen2904@gmail.com,+45872909146,LIC3913368,2030-05-06,Denmark,B,,,
+staff,Anna,Ferrari,,+47956981268,,,,,EuroDrive Ostrava South,Customer Service,YR3919694
+customer,Rafael,Sanchez,rafael.sanchez3017@gmail.com,+370663558694,LIC6328403,2030-09-24,Lithuania,B,,,
+staff,Thomas,Thomas,,+36653161835,,,,,EuroDrive Turin Airport,Manager,VQ5693260
+staff,Hannah,Hansen,,+31842022481,,,,,EuroDrive Graz South,Mechanic,GM7358385
+staff,Isabella,Kowalski,,+385830377969,,,,,EuroDrive Marseille East,Customer Service,VZ1440466
+staff,Noah,Nielsen,,+420967434220,,,,,EuroDrive Budapest South,Supervisor,XZ2516313
+staff,Sofia,Becker,,+48666827009,,,,,EuroDrive Katowice West,Fleet Coordinator,UL7711251
+customer,James,Dubois,james.dubois2204@gmail.com,+47868219542,LIC9673937,2039-06-11,Norway,C,,,
+staff,Nikos,Silva,,+385704216083,,,,,EuroDrive Budapest Downtown,Manager,HJ6071208
+staff,Rafael,Martinez,,+32828440619,,,,,EuroDrive Drogheda Downtown,Fleet Coordinator,ZO6902401
+staff,Marek,Wagner,,+34846779977,,,,,EuroDrive Milan Central,Fleet Coordinator,XI6943949
+customer,Isabella,Pedersen,isabella.pedersen1731@gmail.com,+351653796609,LIC2694338,2033-11-18,Portugal,A,,,
+customer,Maria,Wagner,maria.wagner8710@gmail.com,+45920569062,LIC2476741,2031-08-25,Denmark,B automatic,,,
+customer,Anna,Costa,anna.costa7461@gmail.com,+39941929171,LIC8596173,2033-07-27,Italy,A,,,
+customer,Pedro,Garcia,pedro.garcia985@gmail.com,+48691439665,LIC5764956,2031-12-20,Poland,A,,,
+customer,Clara,Rossi,clara.rossi8410@gmail.com,+47670837076,LIC7969667,2037-09-17,Norway,A,,,
+staff,Michael,Romano,,+351729022929,,,,,EuroDrive Marseille East,Supervisor,RQ9234615
+staff,Tomas,Bernard,,+370846377829,,,,,EuroDrive Lodz OLA,Fleet Coordinator,QS1236293
+customer,David,Lopez,david.lopez4897@gmail.com,+49963560057,LIC5364874,2031-05-14,Germany,B,,,
+customer,Hannah,Rossi,hannah.rossi7626@gmail.com,+36663471482,LIC6147356,2031-01-18,Hungary,D,,,
+staff,Daniel,Martin,,+44639756387,,,,,EuroDrive Ghent Downtown,Manager,LX8467726
+customer,Piotr,Kovacs,piotr.kovacs9704@gmail.com,+351707266832,LIC4018677,2039-10-21,Portugal,B,,,
+customer,Laura,Rossi,laura.rossi7808@gmail.com,+34736520734,LIC2615677,2037-07-22,Spain,C,,,
+customer,Noah,Pedersen,noah.pedersen1190@gmail.com,+49976283172,LIC7001212,2038-09-29,Germany,B,,,
+staff,Carmen,Popescu,,+385693682428,,,,,EuroDrive Drammen East,Manager,CW3211291
+staff,Carlos,Russo,,+353902653181,,,,,EuroDrive Setubal South,Fleet Coordinator,TL6422534
+customer,Emma,Romano,emma.romano6858@gmail.com,+31739278417,LIC7788043,2036-03-04,Netherlands,B,,,
+customer,Antonio,Wagner,antonio.wagner4502@gmail.com,+45908442740,LIC9234347,2031-07-27,Denmark,A,,,
+customer,Pedro,Martin,pedro.martin4921@gmail.com,+31603526614,LIC4722641,2032-04-13,Netherlands,C,,,
+customer,Luca,Perez,luca.perez1490@gmail.com,+43600091115,LIC6110305,2038-11-13,Austria,A,,,
+customer,Luca,Schulz,luca.schulz9730@gmail.com,+370888249207,LIC2425760,2029-12-01,Lithuania,B automatic,,,
+customer,Tomas,Perez,tomas.perez3799@gmail.com,+47848063436,LIC7795568,2031-08-09,Norway,B automatic,,,
+customer,Paul,Petit,paul.petit1507@gmail.com,+385669144436,LIC6562484,2030-03-19,Croatia,B,,,
+customer,Sofia,Silva,sofia.silva2644@gmail.com,+47695696379,LIC5771113,2041-03-04,Norway,A,,,
+customer,Sophie,Gonzalez,sophie.gonzalez6100@gmail.com,+47976192225,LIC7124992,2036-06-13,Norway,C,,,
+customer,Giulia,Nowak,giulia.nowak5328@gmail.com,+32748435814,LIC5645358,2033-04-28,Belgium,C,,,
+staff,Jan,Dubois,,+385973614789,,,,,EuroDrive Katowice West,Manager,NB5180853
+customer,Michael,Petit,michael.petit8967@gmail.com,+46666354595,LIC5240244,2038-02-08,Sweden,B automatic,,,
+staff,Isabella,Rossi,,+39680099841,,,,,EuroDrive Rijeka Central,Agent,VY2429098
+staff,Anna,Andersen,,+34636834794,,,,,EuroDrive Siauliai East,Agent,VO4623062
+customer,Elena,Ionescu,elena.ionescu9694@gmail.com,+33898885761,LIC3938247,2037-01-17,France,A,,,
+staff,Isabella,Popescu,,+36713176887,,,,,EuroDrive Eindhoven West,Supervisor,TK1508113
+staff,Oliver,Bernard,,+48693315439,,,,,EuroDrive Lodz Downtown,Supervisor,OE7853787
+customer,David,Fischer,david.fischer7559@gmail.com,+353753499226,LIC3793181,2036-12-09,Ireland,C,,,
+customer,Maria,Sanchez,maria.sanchez5341@gmail.com,+34796383639,LIC4306357,2037-09-23,Spain,B,,,
+customer,Laura,Kovacs,laura.kovacs613@gmail.com,+32981774320,LIC7294684,2033-03-15,Belgium,A,,,
+staff,Lorenzo,Perez,,+370774582606,,,,,EuroDrive Edinburgh Airport,Supervisor,JP5947563
+customer,Lorenzo,Popescu,lorenzo.popescu7641@gmail.com,+49777469545,LIC3597208,2028-05-12,Germany,B automatic,,,
+staff,Piotr,Sanchez,,+420792561555,,,,,EuroDrive Bergen Downtown,Supervisor,BH3049499
+customer,Emma,Gonzalez,emma.gonzalez6526@gmail.com,+351677412255,LIC2290796,2034-03-06,Portugal,B automatic,,,
+customer,Clara,Schulz,clara.schulz6293@gmail.com,+33881222273,LIC9584338,2041-03-12,France,B automatic,,,
+staff,Lorenzo,Weber,,+48847577975,,,,,EuroDrive Nantes West,Supervisor,QL1157662
+customer,Lorenzo,Silva,lorenzo.silva4255@gmail.com,+32794133768,LIC4139896,2039-10-08,Belgium,C,,,
+staff,Sophie,Romano,,+420837320664,,,,,EuroDrive Ghent South,Manager,KF9595744
+customer,Ana,Hansen,ana.hansen8228@gmail.com,+46795348835,LIC1177698,2032-10-27,Sweden,A,,,
+customer,Michael,Perez,michael.perez8850@gmail.com,+370991901810,LIC5450404,2033-10-12,Lithuania,C,,,
+staff,Sophie,Lopez,,+32609787446,,,,,EuroDrive Liberec Station,Mechanic,JE4593556
+customer,Isabella,Esposito,isabella.esposito5566@gmail.com,+353730606335,NULL,2037-10-19,Ireland,A,,,
+staff,Jan,Petit,,+32614318450,,,,,EuroDrive Budapest South,Agent,KK7274032
+customer,Nikos,Sanchez,nikos.sanchez6766@gmail.com,+385744322724,LIC4154127,2028-12-31,Croatia,B automatic,,,
+customer,Antonio,Costa,antonio.costa2174@gmail.com,+36785378076,LIC3983202,2038-10-07,Hungary,A,,,
+staff,Carlos,Schmidt,,+32897437995,,,,,EuroDrive Utrecht South,Customer Service,OM3177199
+customer,Jan,Nowak,jan.nowak150@gmail.com,+370681083424,LIC4669507,2038-10-22,Lithuania,D,,,
+customer,Sophie,Nowak,sophie.nowak2520@gmail.com,+353968316823,LIC1398508,2037-10-06,Ireland,C,,,
+staff,James,Dubois,,+44676907558,,,,,EuroDrive Drogheda Downtown,Fleet Coordinator,OK3380261
+customer,Marco,Sanchez,marco.sanchez5054@gmail.com,+36792876007,LIC5388275,2035-07-14,Hungary,A,,,
+customer,Emma,Muller,emma.muller2838@gmail.com,+45671035585,LIC1141997,2035-06-15,Denmark,C,,,
+staff,Elena,Sanchez,,+33869816903,,,,,EuroDrive Debrecen North,Agent,QP3586950
+customer,James,Koch,james.koch5176@gmail.com,+36710283322,LIC7859282,2035-08-04,Hungary,B,,,
+staff,Nikos,Garcia,,+31983401687,,,,,EuroDrive Munich Airport,Fleet Coordinator,CY5302415
+staff,Thomas,Rossi,,+47655567147,,,,,EuroDrive Munich Airport,Customer Service,VV2414808
+staff,Nikos,Sanchez,,+39639654306,,,,,EuroDrive Lodz Station,Fleet Coordinator,LI6018975
+staff,Elena,Kowalski,,+385706907069,,,,,EuroDrive Stockholm East,Customer Service,DB8971465
+customer,Noah,Schmidt,noah.schmidt512@gmail.com,+44872289283,LIC7797028,2040-09-12,United Kingdom,B automatic,,,
+customer,James,Gonzalez,james.gonzalez743@gmail.com,+351639207429,LIC8108462,2035-03-12,Portugal,B,,,
+staff,David,Sanchez,,+45735996793,,,,,EuroDrive Panevezys Station,Mechanic,AQ5800144
+customer,Clara,Esposito,clara.esposito8756@gmail.com,+351815180599,LIC9499549,2036-11-05,Portugal,A,,,
+customer,Marco,Petit,marco.petit7342@gmail.com,+385907645785,LIC2476728,2038-08-24,Croatia,D,,,
+staff,Erik,Petit,,+34928499062,,,,,EuroDrive Siauliai East,Agent,HX9240971
+staff,Daniel,Perez,,+353823431725,,,,,EuroDrive Innsbruck South,Customer Service,PU4786401
+customer,Thomas,Ionescu,thomas.ionescu1849@gmail.com,+34989244267,LIC1540516,2036-11-13,Spain,A,,,
+customer,James,Becker,james.becker6920@gmail.com,+385664743295,LIC3217531,2038-03-07,Croatia,B,,,
+customer,Marco,NULL,marco.hansen8281@gmail.com,+351651312512,LIC3239990,2036-04-23,Portugal,B,,,
+staff,Carmen,Martinez,,+49955370555,,,,,EuroDrive Stuttgart North,Customer Service,IT3198638
+customer,Giulia,Russo,giulia.russo654@gmail.com,+44624930921,LIC6437011,2029-10-12,United Kingdom,A,,,
+customer,Emma,Kowalski,emma.kowalski158@gmail.com,+43785984807,LIC6620658,2027-07-01,Austria,D,,,
+customer,Piotr,Weber,piotr.weber1406@gmail.com,+353991103344,LIC2885284,2035-06-15,Ireland,C,,,
+customer,Felix,Kowalski,felix.kowalski3388@gmail.com,+420720856104,LIC5514473,2036-08-25,Czech Republic,A,,,
+staff,Luca,Pedersen,,+32993182656,,,,,EuroDrive Stockholm East,Fleet Coordinator,DX6481437
+customer,Michael,Popescu,michael.popescu117@gmail.com,+34602936388,LIC9766777,2030-02-09,Spain,A,,,
+staff,Thomas,Costa,,+47600839847,,,,,EuroDrive Milan East,Agent,PG7988844
+customer,Chiara,Fischer,chiara.fischer4512@gmail.com,+370980839151,LIC8110298,2035-11-29,Lithuania,C,,,
+staff,Michael,Andersen,,+33667284302,,,,,EuroDrive Brussels Airport,Supervisor,ZQ8549319
+staff,Paul,Hoffmann,,+32990508681,,,,,EuroDrive Dresden North,Agent,YQ3477824
+customer,Marco,Andersen,marco.andersen8746@gmail.com,+47881030342,LIC6195254,2035-04-03,Norway,D,,,
+customer,Rafael,Esposito,rafael.esposito4584@gmail.com,+33647095148,LIC7425930,2030-07-18,France,D,,,
+customer,Lorenzo,Hansen,lorenzo.hansen5132@gmail.com,+36671912660,LIC2977390,2032-10-25,Hungary,C,,,
+customer,Carlos,Schulz,carlos.schulz520@gmail.com,+45974164020,LIC6540652,2029-04-07,Denmark,B automatic,,,
+staff,Daniel,Sanchez,,+48947696244,,,,,EuroDrive Dresden North,Manager,DG3386328
+customer,Daniel,Koch,daniel.koch4634@gmail.com,+48890037699,LIC1414493,2039-01-22,Poland,C,,,
+customer,Ana,Kovacs,ana.kovacs8953@gmail.com,+34914309849,LIC3270069,2036-04-13,Spain,D,,,
+customer,Lorenzo,Kovacs,lorenzo.kovacs7502@gmail.com,+32788970465,LIC3894531,2034-02-19,Belgium,A,,,
+customer,Jan,Muller,jan.muller4784@gmail.com,+32790663786,LIC9757456,2035-11-07,Belgium,B,,,
+customer,Luca,Martin,luca.martin3311@gmail.com,+34616789968,LIC2796087,2038-05-09,Spain,B automatic,,,
+staff,Ingrid,Hoffmann,,+420873485089,,,,,EuroDrive Faro Central,Mechanic,KZ9996207
+customer,Piotr,Rossi,piotr.rossi7917@gmail.com,+420942377930,LIC9184838,2027-10-26,Czech Republic,B,,,
+staff,Tomas,Lopez,,+385873650673,,,,,EuroDrive Paris Central,Supervisor,NS6029651
+customer,Maria,Bernard,maria.bernard8455@gmail.com,+370730949766,LIC3926839,2039-11-05,Lithuania,B automatic,,,
+customer,Maria,Robert,maria.robert4073@gmail.com,+36990118305,LIC9085438,2035-03-22,Hungary,D,,,
+customer,Marek,Fischer,marek.fischer692@gmail.com,+32685153866,LIC9739692,2030-03-16,Belgium,C,,,
+staff,Sofia,Costa,,+32801241277,,,,,EuroDrive Vilnius East,Customer Service,LG7913081
+staff,Changed,Thomas,,+36653161835,,,,,EuroDrive Turin Airport,Supervisor,VQ5693260
+staff,Antonio,Muller,,+33610202634,,,,,EuroDrive Malaga Airport,Supervisor,GV9854536
+customer,Piotr,Weber,piotr.weber1406@gmail.com,+353991103344,LIC2885284,2028-09-08,Ireland,B automatic,,,
+customer,Marco,Rossi,marco.rossi7097@gmail.com,+34908101732,LIC7626978,2038-08-05,Spain,B,,,
+customer,Nikos,Schulz,nikos.schulz5124@gmail.com,+385963336264,LIC8147013,2030-01-24,Croatia,B,,,
+staff,Sophie,Rossi,,+31922342714,,,,,EuroDrive Lyon PAS,Agent,IC9512969
+customer,Piotr,Hoffmann,piotr@test.com,+36967608914,LIC4857718,2019-01-01,Hungary,B,,,
+staff,Michael,Bernard,,+385707211903,,,,,EuroDrive Alytus Downtown,Manager,UD5194357
+staff,Changed,Silva,,+385704216083,,,,,EuroDrive Budapest Downtown,Supervisor,HJ6071208
+customer,Isabella,Silva,isabella.silva3765@gmail.com,+43622844802,LIC4546989,2040-03-06,Austria,D,,,
+staff,Anna,Garcia,,+31853647309,,,,,EuroDrive Vilnius East,Supervisor,SD8870361
+customer,David,Romano,david.romano4403@gmail.com,+39910002970,LIC7949543,2035-11-18,Italy,D,,,
+customer,Carmen,Rossi,carmen.rossi520@gmail.com,+33853441297,LIC5816582,2036-08-20,France,B automatic,,,
+staff,Maria,Hansen,,+32954828306,,,,,EuroDrive Drammen North,Agent,HL8149041
+customer,Isabella,Nielsen,isabella.nielsen8857@gmail.com,+351808926862,LIC6565503,2036-01-28,Portugal,B automatic,,,
+staff,Erik,Pedersen,,+46942818526,,,,,EuroDrive Katowice FMX,Supervisor,YC4922880
+customer,Ana,Weber,ana.weber7910@gmail.com,+32613186974,LIC2754047,2034-02-03,Belgium,D,,,
+customer,Jan,Koch,jan.koch1679@gmail.com,+33992325600,LIC2731434,2034-06-29,France,C,,,
+customer,Lorenzo,Weber,lorenzo.weber8623@gmail.com,+353659550036,LIC7121835,2029-02-03,Ireland,C,,,
+staff,Rafael,Costa,,+33807419444,,,,,EuroDrive Salzburg Downtown,Customer Service,NT5692934
+customer,Michael,Weber,michael.weber3013@gmail.com,+31802110525,LIC8944327,2032-11-14,Netherlands,B automatic,,,
+customer,Chiara,Fischer,chiara.fischer9442@gmail.com,+49992339549,LIC7401281,2029-03-23,Germany,B,,,
+customer,Laura,Martin,laura.martin3391@gmail.com,+353710928083,LIC1995859,2040-04-02,Ireland,C,,,
+staff,Sofia,Martin,,+43711315730,,,,,EuroDrive Setubal South,Customer Service,OZ9025733
+customer,Sofia,Ionescu,sofia.ionescu1170@gmail.com,+353810679837,LIC8887754,2031-07-16,Ireland,B automatic,,,
+staff,Emma,Koch,,+44852401850,,,,,EuroDrive Lyon South,Mechanic,BK7262974
+staff,Paul,Nielsen,,+351805605909,,,,,EuroDrive Nyiregyhaza Central,Mechanic,GU1732280
+customer,Clara,Richter,clara.richter568@gmail.com,+49989936474,LIC5772818,2040-10-29,Germany,B,,,
+staff,Marco,Nowak,,+36632165567,,,,,EuroDrive Lyon PAS,Agent,EK8792046
+customer,Michael,Wagner,michael.wagner9365@gmail.com,+48641815300,LIC7254683,2030-02-22,Poland,A,,,
+staff,Ingrid,Schmidt,,+34746710922,,,,,EuroDrive Aalborg SWO,Mechanic,SI6701311
+staff,Carmen,Martinez,,+45672048045,,,,,EuroDrive Stuttgart North,Manager,WM4234838
+staff,Carmen,Martin,,+31624436055,,,,,EuroDrive Ghent South,Fleet Coordinator,ZO3118618
+customer,Antonio,Ionescu,antonio.ionescu1523@gmail.com,+44993562857,LIC7251562,2035-02-25,United Kingdom,B automatic,,,
+customer,Giulia,Martin,giulia.martin9160@gmail.com,+370738862654,LIC4071377,2034-12-29,Lithuania,B,,,
+customer,Maria,Hansen,maria.hansen7287@gmail.com,+49765499831,LIC7038413,2033-07-07,Germany,B,,,
+customer,Updated,Person,updated@test.com,+46961688812,LIC2275551,2039-11-26,Sweden,B automatic,,,
+customer,Clara,Costa,clara.costa1927@gmail.com,+420697010440,LIC3207395,2032-01-06,Czech Republic,B,,,
+customer,Marco,Rossi,marco.rossi3263@gmail.com,+32978297469,LIC5596579,2035-09-23,Belgium,D,,,
+customer,Oliver,Koch,oliver.koch3727@gmail.com,+43963995736,LIC8001691,2032-11-09,Austria,A,,,
+staff,Hannah,Garcia,,+351976089300,,,,,EuroDrive Dresden North,Supervisor,CA6262886
+customer,James,Garcia,james.garcia7787@gmail.com,+351970844341,LIC3600333,2035-10-18,Portugal,B,,,
+staff,Nikos,Fischer,,+44915109789,,,,,EuroDrive Stuttgart North,Supervisor,PR3493017
+customer,Sophie,Richter,sophie.richter3233@gmail.com,+49995882364,LIC8542617,2040-09-30,Germany,D,,,
+customer,Marco,Hansen,marco.hansen8281@gmail.com,+351651312512,LIC3239990,2036-04-23,Portugal,B,,,
+customer,Stefan,Kovacs,stefan.kovacs9213@gmail.com,+353789106231,LIC9059269,2040-07-15,Ireland,A,,,
+customer,Emma,Hoffmann,emma.hoffmann2329@gmail.com,+351902583928,LIC4158036,2038-07-04,Portugal,A,,,
+customer,Isabella,Weber,isabella.weber2833@gmail.com,+39841076373,LIC3804559,2032-03-20,Italy,B automatic,,,
+staff,Pedro,Silva,,+48959920397,,,,,EuroDrive Atlantis HQ,Agent,TV8800812
+customer,Carmen,Ferrari,carmen.ferrari231@gmail.com,+370800307290,LIC6405839,2039-05-18,Lithuania,B automatic,,,
+customer,Noah,Hansen,noah.hansen4559@gmail.com,+46876817874,LIC7191986,2037-08-30,Sweden,D,,,
+customer,Clara,Rossi,clara.rossi158@gmail.com,+44792757686,LIC9130388,2030-07-12,United Kingdom,B automatic,,,
+customer,Laura,Martin,laura.martin8001@gmail.com,+370893424824,LIC4087809,2039-08-17,Lithuania,B,,,
+customer,Thomas,Perez,thomas.perez191@gmail.com,+420629294961,LIC3632804,2038-10-21,Czech Republic,D,,,
+customer,Pedro,Martin,pedro.martin57@gmail.com,+370719555899,LIC1381435,2034-02-27,Lithuania,D,,,
+customer,Sofia,Dubois,sofia.dubois7193@gmail.com,+420865412002,LIC1179690,2031-12-28,Czech Republic,A,,,
+customer,Marek,Hoffmann,marek.hoffmann1662@gmail.com,+43801513192,LIC9044494,2040-06-06,Austria,B automatic,,,
+staff,Stefan,Wagner,,+39810965885,,,,,EuroDrive Linkoping South,Customer Service,ZT6020319
+customer,Carlos,Hansen,carlos.hansen995@gmail.com,+45943015800,LIC7055334,2039-12-25,Denmark,D,,,
+staff,Stefan,Silva,,+44686342186,,,,,EuroDrive Munich Airport,Fleet Coordinator,IS5835492
+customer,Felix,Gonzalez,felix.gonzalez6951@gmail.com,+44967974104,LIC2743602,2032-01-29,United Kingdom,A,,,
+customer,Stefan,Thomas,stefan.thomas1810@gmail.com,+420772885349,LIC2614912,2039-03-15,Czech Republic,B,,,
+customer,Marco,Gonzalez,marco.gonzalez5707@gmail.com,+43859268922,LIC8988681,2029-08-27,Austria,D,,,
+staff,Antonio,Becker,,+44902590128,,,,,EuroDrive Linz South,Manager,BW2362693
+customer,Ana,Wagner,ana.wagner1563@gmail.com,+33815195711,LIC4100114,2030-08-14,France,D,,,
+customer,Elena,Kowalski,elena.kowalski1495@gmail.com,+47951910952,LIC2596917,2027-06-28,Norway,B automatic,,,
+customer,Hannah,Ionescu,hannah.ionescu5622@gmail.com,+45929146991,LIC7139188,2031-08-04,Denmark,D,,,
+customer,Isabella,Esposito,isabella.esposito5566@gmail.com,+353730606335,LIC8698199,2037-10-19,Ireland,A,,,
+staff,Daniel,Romano,,+351887791686,,,,,EuroDrive Lodz Station,Fleet Coordinator,AN5059048
+customer,Jakub,Robert,jakub.robert4060@gmail.com,+31675070760,LIC5646746,2029-05-10,Netherlands,B automatic,,,
+staff,Sofia,Pedersen,,+45691542966,,,,,EuroDrive Alytus West,Agent,NS7378535
+customer,Stefan,Schmidt,stefan.schmidt1939@gmail.com,+46961474506,LIC9973031,2027-08-07,Sweden,A,,,
+customer,Laura,Becker,laura.becker5192@gmail.com,+48768299400,LIC5888148,2033-06-19,Poland,A,,,
+customer,Chiara,Perez,chiara.perez8703@gmail.com,+39636977834,LIC3600895,2037-07-18,Italy,C,,,
+customer,Felix,Rossi,felix.rossi4740@gmail.com,+39870527022,LIC4928578,2040-05-21,Italy,C,,,
+customer,Tomas,Robert,tomas.robert9739@gmail.com,+385949522748,LIC3283789,2034-03-16,Croatia,C,,,
+customer,Clara,Dubois,clara.dubois3064@gmail.com,+36639980236,LIC3915798,2038-12-28,Hungary,B,,,
+staff,Clara,Kowalski,,+46781962524,,,,,EuroDrive Debrecen North,Mechanic,VK2595275
+customer,Isabella,Richter,isabella.richter531@gmail.com,+44904664987,LIC4054824,2040-12-22,United Kingdom,C,,,
+customer,Antonio,Andersen,antonio.andersen8606@gmail.com,+351887848378,LIC1646123,2039-02-22,Portugal,B,,,
+staff,Piotr,Nowak,,+45947647137,,,,,EuroDrive Debrecen North,Manager,IW9224219
+customer,Marek,Martinez,marek.martinez7780@gmail.com,+47887502109,LIC4953417,2038-02-23,Norway,C,,,
+customer,Chiara,Martin,chiara.martin8382@gmail.com,+47656325401,LIC2975258,2033-10-21,Norway,B,,,
+customer,Erik,Romano,erik.romano8038@gmail.com,+370944507084,LIC8731427,2031-03-29,Lithuania,C,,,
+customer,Clara,Schulz,clara.schulz3121@gmail.com,+33887567138,LIC1864641,2033-06-27,France,D,,,
+customer,Emma,Esposito,emma.esposito3603@gmail.com,+39886403327,LIC3288101,2036-03-27,Italy,A,,,
+customer,Anna,Kovacs,anna.kovacs3642@gmail.com,+49633108389,LIC3193037,2031-11-29,Germany,D,,,
+customer,Elena,Richter,elena.richter4342@gmail.com,+45862581849,LIC2529023,2039-09-02,Denmark,D,,,
+customer,Clara,Rossi,clara.rossi8410@gmail.com,+47670837076,???,2037-09-17,Norway,A,,,
+customer,Noah,Schulz,noah.schulz8124@gmail.com,+48732387032,LIC4280754,2037-09-25,Poland,B,,,
+staff,Tomas,Weber,,+31985668137,,,,,EuroDrive Krakow Central,Supervisor,
+customer,Piotr,Wagner,piotr.wagner9313@gmail.com,+39807682202,LIC8060918,2035-08-30,Italy,A,,,
+customer,David,Hoffmann,david.hoffmann6643@gmail.com,+36812140846,LIC4360650,2039-01-29,Hungary,B,,,
+customer,Lorenzo,Andersen,lorenzo.andersen6130@gmail.com,+48839325539,LIC7562142,2037-11-07,Poland,A,,,
+customer,Clara,Weber,clara.weber4027@gmail.com,+49929695956,LIC5951043,2038-08-27,Germany,D,,,
+staff,David,Garcia,,+47610061787,,,,,EuroDrive Linkoping South,Customer Service,LC6252285
+customer,Daniel,Hoffmann,daniel.hoffmann3995@gmail.com,+47729035782,LIC1669029,2034-08-31,Norway,D,,,
+customer,Thomas,Sanchez,thomas.sanchez2062@gmail.com,+385657655456,LIC9184645,2032-09-07,Croatia,C,,,
+staff,Tomas,Kovacs,,+45640426037,,,,,EuroDrive Katowice West,Customer Service,DZ7667458
+staff,Antonio,Lopez,,+47894136515,,,,,EuroDrive Katowice FMX,Supervisor,LE8963715
+customer,Ingrid,Weber,ingrid.weber2528@gmail.com,+46982078761,LIC7536772,2034-07-27,Sweden,C,,,
+staff,Anna,Nowak,,+31822770516,,,,,EuroDrive Manchester Downtown,Manager,IU5482413
+staff,Sofia,Hoffmann,,+45639830807,,,,,EuroDrive Toulouse West,Mechanic,IL1954456
+customer,Daniel,Hoffmann,daniel.hoffmann3995@gmail.com,+47729035782,LIC1669029,2034-08-31,Norway,D,,,
+customer,Laura,Koch,laura.koch4406@gmail.com,+34674539190,LIC6052144,2033-06-26,Spain,D,,,
+customer,Giulia,Nowak,giulia.nowak3706@gmail.com,+39918729255,LIC9714828,2037-06-12,Italy,B,,,
+customer,Michael,NULL,michael.petit4287@gmail.com,+49634003280,LIC6272037,2027-09-29,Germany,A,,,
+customer,Stefan,Thomas,stefan.thomas7259@gmail.com,+46762858774,LIC5593537,2030-11-15,Sweden,B automatic,,,
+customer,Daniel,Lopez,daniel.lopez9420@gmail.com,+48888784681,LIC5196677,2037-05-25,Poland,D,,,
+staff,Sophie,Popescu,,+47762200336,,,,,EuroDrive Milan East,Manager,FK9106886
+customer,Carmen,Perez,carmen.perez275@gmail.com,+46606362443,LIC9882154,2033-08-17,Sweden,A,,,
+customer,Jan,Schmidt,jan.schmidt12@gmail.com,+43856618384,LIC6565572,2041-03-28,Austria,B automatic,,,
+staff,Lorenzo,Perez,,+39830739986,,,,,EuroDrive Liberec East,Mechanic,DI1669324
+customer,Anna,Fischer,anna.fischer5444@gmail.com,+49812435515,LIC7373495,2034-11-09,Germany,D,,,
+customer,Chiara,Ferrari,chiara.ferrari2911@gmail.com,+45768675864,LIC7681351,2034-08-16,Denmark,C,,,
+customer,Clara,Wagner,clara.wagner733@gmail.com,+33761203053,LIC2930810,2027-12-22,France,C,,,
+customer,Rafael,Hoffmann,rafael.hoffmann3162@gmail.com,+385835535413,LIC1358241,2035-12-09,Croatia,C,,,
+customer,Anna,Thomas,anna.thomas7349@gmail.com,+46805342182,LIC7333337,2035-11-22,Sweden,B,,,
+customer,Michael,Wagner,michael.wagner213@gmail.com,+43628884832,LIC5216804,2032-01-08,Austria,A,,,
+customer,Carmen,Richter,carmen.richter3471@gmail.com,+34830662883,LIC9299939,2035-06-15,Spain,C,,,
+customer,Sophie,Richter,sophie.richter8792@gmail.com,+33943885837,LIC3561552,2033-09-09,France,B,,,
+staff,Noah,Russo,,+47938102715,,,,,EuroDrive Gyor North,Supervisor,OS7442089
+customer,Pedro,Richter,pedro.richter7977@gmail.com,+32785237819,LIC9088465,2041-01-06,Belgium,B,,,
+staff,David,Perez,,+49844182802,,,,,EuroDrive Salzburg East,Supervisor,CG2944841
+customer,Marek,Weber,marek.weber928@gmail.com,+49959839973,LIC4353806,2033-06-15,Germany,B automatic,,,
+customer,Carmen,Kowalski,carmen.kowalski7240@gmail.com,+385648078950,LIC6165171,2035-09-02,Croatia,D,,,
+customer,Marek,Garcia,marek.garcia9120@gmail.com,+47749847245,LIC5433204,2030-05-20,Norway,B automatic,,,
+customer,Thomas,Esposito,thomas.esposito3586@gmail.com,+32621700231,LIC9181277,2032-08-30,Belgium,B,,,
+staff,Rafael,Fischer,,+351742170492,,,,,EuroDrive Atlantis HQ,Agent,NE3346389
+customer,Luca,Muller,luca.muller7730@gmail.com,+48624686144,LIC7106512,2036-01-21,Poland,B automatic,,,
+staff,Anna,Schulz,,+43901534200,,,,,EuroDrive Marseille East,Mechanic,CG3055576
+customer,Nikos,Esposito,nikos.esposito4497@gmail.com,+39665510723,LIC6523202,2039-04-15,Italy,D,,,
+customer,Giulia,Sanchez,giulia.sanchez3579@gmail.com,+385956532986,LIC5151780,2040-10-29,Croatia,B,,,
+customer,Jan,Martin,jan.martin7455@gmail.com,+45682240874,LIC7268384,2036-10-16,Denmark,A,,,
+staff,Giulia,Costa,,+43604390209,,,,,EuroDrive Budapest Downtown,Fleet Coordinator,WL5437118
+customer,Piotr,Sanchez,piotr.sanchez7232@gmail.com,+385622339479,LIC4666525,2036-12-31,Croatia,B,,,
+customer,Elena,Becker,elena.becker2573@gmail.com,+45811204916,LIC1308234,2035-03-30,Denmark,C,,,
+customer,Jan,Popescu,jan.popescu1506@gmail.com,+385761223641,LIC7707501,2040-03-24,Croatia,B automatic,,,
+customer,Nikos,Hansen,nikos.hansen5604@gmail.com,+46961688812,LIC2275551,2039-11-26,Sweden,B automatic,,,
+customer,Noah,Nielsen,noah.nielsen2751@gmail.com,+32771540284,LIC2488575,2034-12-30,Belgium,D,,,
+staff,Thomas,Nielsen,,+44687242470,,,,,EuroDrive Alytus Downtown,Manager,ZV7917152
+customer,Elena,Silva,elena.silva3903@gmail.com,+34884441984,LIC8043341,2038-07-02,Spain,B,,,
+customer,Updated,Person,updated@test.com,+46830331282,LIC7430982,2027-07-28,Sweden,B,,,
+staff,David,Nielsen,,+39952218461,,,,,EuroDrive Panevezys Station,Supervisor,RX2788238
+staff,Leon,Garcia,,+44813134837,,,,,EuroDrive Liberec Station,Manager,UE5856449
+customer,David,Hansen,david.hansen3496@gmail.com,+32718754815,LIC6568081,2034-11-22,Belgium,C,,,
+staff,David,Ionescu,,+49903830827,,,,,EuroDrive Lyon South,Customer Service,WU1822825
+customer,Isabella,Wagner,isabella.wagner2348@gmail.com,+48762008547,LIC9745141,2032-06-03,Poland,D,,,
+staff,Tomas,Weber,,+353919965205,,,,,EuroDrive Ghent Downtown,Agent,AW3427461
+customer,Antonio,Kowalski,antonio.kowalski1706@gmail.com,+420903627477,LIC9324603,2030-08-15,Czech Republic,C,,,
+customer,Oliver,Weber,oliver.weber3559@gmail.com,+49864988505,LIC6736345,2036-11-21,Germany,C,,,
+staff,Tomas,Martin,,+49789139109,,,,,EuroDrive Amsterdam West,Fleet Coordinator,OV3937508
+customer,Felix,Weber,felix.weber5935@gmail.com,+34684480584,LIC2985251,2032-08-18,Spain,D,,,
+customer,Ana,Hansen,ana.hansen8815@gmail.com,+33689869401,LIC9945709,2027-08-19,France,B,,,
+customer,Elena,Garcia,elena.garcia2431@gmail.com,+34775982883,LIC2530298,2033-01-12,Spain,C,,,
+customer,Paul,Weber,paul.weber931@gmail.com,+43729011193,LIC7779646,2034-08-20,Austria,B automatic,,,
+staff,Emma,Kovacs,,+44740238841,,,,,EuroDrive Vilnius East,Manager,EZ5453786
+customer,Luca,Ionescu,luca.ionescu4730@gmail.com,+48888626429,LIC3822078,2037-09-21,Poland,A,,,
+staff,Sophie,Andersen,,+46980909353,,,,,EuroDrive Paris Central,Manager,QH7795314
+staff,Ana,Ionescu,,+385688339115,,,,,EuroDrive Panevezys Station,Mechanic,GV9084065
+customer,Antonio,Weber,antonio.weber6388@gmail.com,+33951560612,LIC6190378,2032-08-10,France,B automatic,,,
+customer,Emma,Perez,emma.perez2486@gmail.com,+31721108790,LIC6734220,2036-04-11,Netherlands,B automatic,,,
+staff,James,Fischer,,+351923616641,,,,,EuroDrive Manchester Downtown,Supervisor,CZ5774152
+customer,Rafael,Costa,rafael.costa440@gmail.com,+353970696523,LIC6060836,2032-01-28,Ireland,A,,,
+staff,Emma,Perez,,+32927535387,,,,,EuroDrive Drammen North,Fleet Coordinator,FB8789116
+customer,James,Koch,james.koch8592@gmail.com,+49763629338,LIC1690923,2034-08-17,Germany,A,,,
+customer,Noah,Wagner,noah.wagner2833@gmail.com,+385859058025,LIC9191918,2040-05-22,Croatia,B,,,
+customer,Emma,Esposito,emma.esposito1107@gmail.com,+39738415934,LIC7420191,2032-05-29,Italy,B automatic,,,
+customer,Oliver,Wagner,oliver@test.com,+370973442380,LIC7855673,2019-01-01,Lithuania,B,,,
+customer,Carlos,Andersen,carlos.andersen5340@gmail.com,+353730150553,LIC7309161,2033-10-02,Ireland,D,,,
+customer,Elena,Thomas,elena.thomas2251@gmail.com,+49680948565,LIC4360419,2035-02-25,Germany,D,,,
+customer,Marek,Perez,marek.perez8110@gmail.com,+45950614159,LIC7864135,2038-06-30,Denmark,D,,,
+customer,Laura,Dubois,laura.dubois2049@gmail.com,+44612402304,LIC4936391,2033-02-09,United Kingdom,B,,,
+customer,Michael,Schulz,michael.schulz8681@gmail.com,+44623320751,LIC8196691,2032-08-11,United Kingdom,D,,,
+staff,Marco,Ionescu,,+31734971321,,,,,EuroDrive Nantes Downtown,Manager,FS6294016
+customer,Erik,Hansen,erik.hansen3925@gmail.com,+47935717739,LIC9667278,2041-03-21,Norway,C,,,
+staff,Piotr,Hansen,,+385811835604,,,,,EuroDrive Krakow West,Mechanic,AN8630043
+customer,Isabella,Ionescu,isabella.ionescu1561@gmail.com,+44876174443,LIC3274804,2036-09-11,United Kingdom,B,,,
+customer,Nikos,Fischer,nikos.fischer4613@gmail.com,+420646442137,LIC8342987,2036-01-08,Czech Republic,D,,,
+customer,Giulia,Wagner,giulia.wagner9400@gmail.com,+32717341797,LIC5514342,2031-07-26,Belgium,B automatic,,,
+customer,Maria,Romano,maria.romano3273@gmail.com,+34926955357,LIC5412305,2039-03-14,Spain,B automatic,,,
+customer,Tomas,Fischer,tomas.fischer3114@gmail.com,+49713713431,LIC2968239,2038-03-17,Germany,B automatic,,,
+staff,Sophie,Dubois,,+39804122316,,,,,EuroDrive Innsbruck South,Manager,NF6941939
+staff,Marco,Wagner,,+32803541836,,,,,EuroDrive Drammen East,Mechanic,HY8072684
+customer,Luca,Muller,luca.muller2794@gmail.com,+44674299950,LIC6514013,2035-06-26,United Kingdom,D,,,
+customer,James,Bernard,james.bernard3491@gmail.com,+47788542471,LIC3539636,2036-09-12,Norway,A,,,
+customer,Jakub,Schmidt,jakub.schmidt2141@gmail.com,+44967468883,LIC9104731,2038-05-31,United Kingdom,B,,,
+customer,Noah,Hansen,noah.hansen4559@gmail.com,+46876817874,LIC7191986,2037-08-30,Sweden,D,,,
+staff,Stefan,Weber,,+47636660907,,,,,EuroDrive Milan Central,Customer Service,MQ5608259
+staff,Stefan,Hoffmann,,+370634863901,,,,,EuroDrive Drammen East,Agent,OH6032437
+customer,Hannah,Robert,hannah.robert9961@gmail.com,+46622455311,LIC7381619,2034-06-26,Sweden,D,,,
+customer,Sofia,Esposito,sofia.esposito9569@gmail.com,+43791895322,LIC4905100,2031-01-17,Austria,B,,,
+customer,Rafael,Robert,rafael.robert2676@gmail.com,+46734161958,LIC7538471,2035-12-14,Sweden,B automatic,,,
+staff,Emma,Schulz,,+32961747055,,,,,EuroDrive Lodz Downtown,Fleet Coordinator,CK6161977
+customer,Anna,Hansen,anna.hansen7354@gmail.com,+34831380365,LIC9597330,2036-08-13,Spain,B,,,
+customer,Elena,Nielsen,elena.nielsen2526@gmail.com,+48953616990,LIC8098909,2035-12-03,Poland,B,,,
+customer,Jakub,Thomas,jakub.thomas646@gmail.com,+31686099921,LIC9327450,2032-02-15,Netherlands,D,,,
+staff,Piotr,Gonzalez,,+47838744268,,,,,EuroDrive Leeds North,Fleet Coordinator,YW2666893
+customer,Rafael,Esposito,rafael.esposito9161@gmail.com,+34798756573,LIC9116148,2033-02-26,Spain,C,,,
+customer,Michael,Lopez,michael.lopez1186@gmail.com,+33899912581,LIC9441777,2034-01-24,France,C,,,
+customer,Michael,Kovacs,michael.kovacs9922@gmail.com,+32964849873,LIC4337963,2040-05-27,Belgium,A,,,
+customer,Chiara,Silva,chiara.silva9828@gmail.com,+34855480320,LIC1654924,2039-05-21,Spain,A,,,
+staff,Lorenzo,Robert,,+420863993279,,,,,EuroDrive Naples West,Mechanic,ZM7850944
+staff,Daniel,Russo,,+36763257712,,,,,EuroDrive Setubal South,Customer Service,SY9396529
+customer,Erik,Wagner,erik.wagner2687@gmail.com,+36948201818,LIC3072728,2029-07-06,Hungary,B,,,
+staff,Clara,Nowak,,+33772932466,,,,,EuroDrive Edinburgh Central,Customer Service,PB5614002
+customer,Piotr,Muller,piotr.muller4826@gmail.com,+47647045116,LIC9058573,2031-12-11,Norway,B,,,
+customer,Carmen,Ionescu,carmen.ionescu2759@gmail.com,+351889249162,LIC6430006,2034-01-11,Portugal,C,,,
+staff,Thomas,Nielsen,,+39854241158,,,,,EuroDrive Stockholm Central,Supervisor,RO4656838
+customer,Hannah,Nielsen,hannah.nielsen917@gmail.com,+48886522400,LIC4681115,2040-05-18,Poland,D,,,
+customer,Carlos,Bernard,carlos.bernard5254@gmail.com,+33863951490,LIC5041494,2034-11-20,France,C,,,
+staff,Nikos,Nowak,,+420648477567,,,,,EuroDrive Zaragoza East,Customer Service,PN8763013
+customer,Laura,Lopez,laura.lopez2609@gmail.com,+39839562778,LIC4005557,2040-03-02,Italy,A,,,
+customer,Jan,Lopez,jan@test.com,+353756342877,LIC2537230,2019-01-01,Ireland,B,,,
+customer,Felix,Petit,felix.petit4342@gmail.com,+31848757308,LIC3011815,2029-06-29,Netherlands,B automatic,,,
+customer,Stefan,Hoffmann,stefan.hoffmann397@gmail.com,+351951870488,LIC6114011,2031-04-06,Portugal,C,,,
+staff,Luca,Martin,,+45916850705,,,,,EuroDrive Warsaw Airport,Manager,IC8387112
+staff,Jan,Ionescu,,+47860727063,,,,,EuroDrive Copenhagen Central,Fleet Coordinator,AI7783308
+customer,Sofia,Nielsen,sofia.nielsen6591@gmail.com,+370623749414,LIC8364573,2032-09-20,Lithuania,A,,,
+customer,Lorenzo,Silva,lorenzo.silva6132@gmail.com,+49874616832,LIC5742531,2034-02-28,Germany,B,,,
+customer,Laura,Kovacs,laura.kovacs961@gmail.com,+39973753354,LIC3674211,2029-10-16,Italy,D,,,
+staff,Carlos,Costa,,+353723543871,,,,,EuroDrive Toulouse Airport,Customer Service,PJ4189885
+customer,Lorenzo,Popescu,lorenzo.popescu3617@gmail.com,+49796684818,LIC2189067,2027-10-05,Germany,B automatic,,,
+staff,Marco,Esposito,,+420697859752,,,,,EuroDrive Stockholm East,Manager,VB8678589
+staff,Tomas,Costa,,+351962066354,,,,,EuroDrive Nyiregyhaza Central,Supervisor,TE7802999
+staff,Laura,Fischer,,+43607341422,,,,,EuroDrive Bordeaux Airport,Supervisor,OC2903561
+customer,Marco,Gonzalez,marco.gonzalez1134@gmail.com,+47756407251,LIC7864256,2038-08-31,Norway,B automatic,,,
+customer,Paul,Kowalski,paul.kowalski246@gmail.com,+49819359632,LIC5527477,2036-09-23,Germany,B automatic,,,
+customer,Hannah,Garcia,hannah.garcia1540@gmail.com,+34847408710,LIC9743263,2032-02-21,Spain,D,,,
+staff,Ingrid,Sanchez,,+353859575747,,,,,EuroDrive Eindhoven West,Mechanic,MV5502929
+customer,Giulia,Sanchez,giulia.sanchez5690@gmail.com,+49869764324,LIC7605473,2031-05-21,Germany,D,,,
+customer,Pedro,Popescu,pedro.popescu2316@gmail.com,+43859322784,LIC1308508,2035-11-30,Austria,A,,,
+staff,Oliver,Gonzalez,,+420943325145,,,,,EuroDrive Copenhagen Central,Agent,PA6595355
+customer,Clara,Dubois,clara.dubois9436@gmail.com,+351670404802,LIC4834713,2029-09-15,Portugal,C,,,
+customer,Pedro,Nowak,pedro.nowak2612@gmail.com,+353871195161,LIC7978168,2039-08-24,Ireland,A,,,
+staff,Thomas,Esposito,,+48658099302,,,,,EuroDrive Krakow Central,Mechanic,JO2927455
+customer,Erik,Romano,erik.romano5135@gmail.com,+43943118808,LIC7520284,2041-03-05,Austria,D,,,
+staff,Hannah,Ionescu,,+47641598558,,,,,EuroDrive Dublin East,Mechanic,SG6634586
+customer,Ingrid,Popescu,ingrid.popescu9342@gmail.com,+351892245712,LIC3916715,2035-11-30,Portugal,D,,,
+customer,Tomas,Nielsen,tomas.nielsen1459@gmail.com,+49606844780,LIC2852723,2040-05-05,Germany,D,,,
+customer,Jakub,Dubois,jakub.dubois9708@gmail.com,+34726997423,LIC6335227,2035-07-07,Spain,A,,,
+staff,Carlos,Petit,,+33921068488,,,,,EuroDrive Milan Central,Customer Service,BL6407658
+customer,Thomas,Robert,thomas.robert5396@gmail.com,+31925004946,LIC8535808,2039-08-17,Netherlands,B automatic,,,
+customer,Oliver,Ionescu,oliver.ionescu8825@gmail.com,+44675162823,LIC4295580,2033-05-15,United Kingdom,B,,,
+customer,Carlos,Russo,carlos.russo7693@gmail.com,+33987842833,LIC6372622,2032-01-09,France,C,,,
+customer,Maria,Garcia,maria.garcia6367@gmail.com,+351944537801,LIC9219319,2039-04-05,Portugal,A,,,
+customer,Marek,Wagner,marek.wagner6860@gmail.com,+45806514183,LIC5164755,2033-08-08,Denmark,D,,,
+customer,Rafael,Ferrari,rafael.ferrari9361@gmail.com,+45812235166,LIC4290000,2040-01-20,Denmark,A,,,
+customer,Jakub,Nowak,jakub.nowak5208@gmail.com,+353979933645,LIC9814666,2032-05-25,Ireland,B automatic,,,
+customer,Piotr,Wagner,piotr.wagner80@gmail.com,+47690537649,LIC6254872,2032-12-26,Norway,B automatic,,,
+customer,Noah,Becker,noah.becker9759@gmail.com,+420929566387,LIC7655572,2034-10-14,Czech Republic,B,,,
+customer,Paul,Gonzalez,paul.gonzalez7198@gmail.com,+33695068133,LIC9219877,2034-10-02,France,D,,,
+customer,Sofia,Schmidt,sofia.schmidt8585@gmail.com,+353813144473,LIC2396723,2029-10-18,Ireland,C,,,
+customer,Isabella,Schulz,isabella.schulz6512@gmail.com,+420747940437,LIC4417412,2036-09-25,Czech Republic,A,,,
+customer,Updated,Person,updated@test.com,+385912805761,LIC9569884,2033-05-25,Croatia,B automatic,,,
+staff,David,Martin,,+351980552363,,,,,EuroDrive Bordeaux Airport,Fleet Coordinator,YI7319630
+customer,Elena,Weber,elena.weber945@gmail.com,+385848584739,LIC7923579,2036-10-22,Croatia,A,,,
+staff,Giulia,Gonzalez,,+34889146820,,,,,EuroDrive Salzburg East,Agent,HO5557052
+customer,Clara,Hansen,clara.hansen108@gmail.com,+351922177367,LIC5105605,2039-09-28,Portugal,C,,,
+customer,Elena,Perez,elena.perez9070@gmail.com,+44768529572,LIC4646403,2031-12-21,United Kingdom,B automatic,,,
+customer,James,Popescu,james.popescu1111@gmail.com,+34733971230,LIC6880098,2033-03-22,Spain,B,,,
+staff,Lorenzo,Wagner,,+45837182060,,,,,EuroDrive Toulouse Airport,Fleet Coordinator,LF8938746
+customer,Clara,Esposito,clara.esposito3425@gmail.com,+49778174958,LIC4554677,2032-01-14,Germany,A,,,
+customer,Rafael,Wagner,rafael.wagner8515@gmail.com,+44748284187,LIC8686601,2027-09-29,United Kingdom,A,,,
+customer,Felix,Garcia,felix.garcia8301@gmail.com,+33813661214,LIC5806467,2038-09-14,France,D,,,
+staff,Chiara,Kovacs,,+385903832724,,,,,EuroDrive Aalborg North,Fleet Coordinator,UJ8186990
+staff,Giulia,Popescu,,+32934609842,,,,,EuroDrive Frankfurt South,Fleet Coordinator,SQ6512415
+customer,Marco,Popescu,marco.popescu4951@gmail.com,+34850556591,LIC9734854,2041-06-14,Spain,D,,,
+customer,Michael,Sanchez,michael.sanchez210@gmail.com,+31826766955,LIC9769953,2029-11-08,Netherlands,B,,,
+staff,Erik,Nielsen,,+44942341877,,,,,EuroDrive Drammen North,Fleet Coordinator,HU9130188
+customer,Isabella,Perez,isabella.perez9486@gmail.com,+34844457633,LIC7042962,2028-04-08,Spain,B,,,
+customer,Pedro,Petit,pedro.petit5928@gmail.com,+43977831562,LIC2310346,2040-02-13,Austria,B,,,
+customer,##INVALID##,Petit,felix.petit4342@gmail.com,+31848757308,LIC3011815,2029-06-29,Netherlands,B automatic,,,
+customer,Sophie,Ionescu,sophie.ionescu2201@gmail.com,+44792997578,LIC6562703,2038-03-25,United Kingdom,D,,,
+customer,Clara,Russo,clara.russo4401@gmail.com,+48721462897,LIC2034137,2030-11-09,Poland,B,,,
+staff,Antonio,Romano,,+420837318929,,,,,EuroDrive Rotterdam East,Mechanic,TF3198037
+customer,Ana,Martin,ana.martin3769@gmail.com,+47688908949,LIC2293325,2039-01-03,Norway,C,,,
+customer,Sophie,Wagner,sophie.wagner4524@gmail.com,+49689850905,LIC3007387,2036-05-05,Germany,B automatic,,,
+customer,Erik,Sanchez,erik.sanchez12@gmail.com,+32843781798,LIC9488562,2035-12-20,Belgium,B automatic,,,
+staff,Carmen,Dubois,,+34716170619,,,,,EuroDrive Bergen Central,Customer Service,TH9801946
+customer,Noah,Popescu,noah.popescu1263@gmail.com,+370909587508,LIC9323974,2037-09-03,Lithuania,A,,,
+customer,Clara,Russo,clara.russo4026@gmail.com,+385622771871,LIC9702386,2039-07-13,Croatia,D,,,
+staff,Anna,Richter,,+385726839447,,,,,EuroDrive Atlantis HQ,Agent,SN1405689
+customer,Tomas,Kowalski,tomas.kowalski4027@gmail.com,+46905903415,LIC9376888,2039-10-25,Sweden,C,,,
+customer,Antonio,Popescu,antonio.popescu8154@gmail.com,+49846231901,LIC9365828,2039-08-28,Germany,B,,,
+customer,Marek,Ferrari,marek.ferrari4076@gmail.com,+34882497189,LIC4001408,2039-12-28,Spain,A,,,
+staff,Marek,Petit,,+47759640245,,,,,EuroDrive Linkoping South,Customer Service,WZ6123430
+customer,Sophie,Dubois,sophie@test.com,+43994659349,LIC9537175,2019-01-01,Austria,B,,,
+customer,Isabella,Rossi,isabella.rossi7558@gmail.com,+44894662198,LIC2227162,2033-12-26,United Kingdom,B,,,
+customer,Thomas,Ionescu,thomas.ionescu1849@gmail.com,+34989244267,LIC1540516,2036-11-13,Spain,A,,,
+staff,Hannah,Koch,,+351792714730,,,,,EuroDrive Ostrava South,Manager,OZ5953150
+staff,Michael,Thomas,,+32891312139,,,,,EuroDrive Turin Airport,Supervisor,MB8048838
+staff,Laura,Schulz,,+46751877335,,,,,EuroDrive Bruges South,Fleet Coordinator,KU1878547
+customer,Elena,Fischer,elena.fischer1610@gmail.com,+31863936054,LIC4824490,2030-06-24,Netherlands,C,,,
+staff,Sophie,Silva,,+48833902053,,,,,EuroDrive Panevezys EHZ,Mechanic,PN7639863
+staff,Hannah,Garcia,,+351976089300,,,,,EuroDrive Dresden North,##INVALID##,CA6262886
+staff,Antonio,Rossi,,+420997332422,,,,,EuroDrive Paris Central,Mechanic,CT4540415
+staff,Carmen,Esposito,,+32778477341,,,,,EuroDrive Lodz OLA,Mechanic,OO8639414
+customer,Clara,Romano,clara.romano9264@gmail.com,+34644383454,LIC1517756,2032-05-30,Spain,C,,,
+customer,Ingrid,Dubois,ingrid.dubois9784@gmail.com,+49771196091,LIC4674549,2028-02-15,Germany,C,,,
+customer,Erik,Schulz,erik.schulz3388@gmail.com,+48622982604,LIC9688672,2035-07-27,Poland,D,,,
+customer,Erik,Wagner,erik.wagner1426@gmail.com,+370635976768,LIC7511223,2039-12-11,Lithuania,D,,,
+customer,Leon,Esposito,leon.esposito274@gmail.com,+353639187196,LIC2133008,2027-10-10,Ireland,C,,,
+customer,Anna,Garcia,anna.garcia7134@gmail.com,+47642073777,LIC4387643,2030-10-13,Norway,A,,,
+staff,Erik,Martin,,+420652164487,,,,,EuroDrive Amsterdam West,Supervisor,XQ6183033
+customer,Pedro,Garcia,pedro.garcia795@gmail.com,+44639905834,LIC1107102,2036-09-18,United Kingdom,B automatic,,,
+customer,Isabella,Schmidt,isabella.schmidt3289@gmail.com,+34703489087,LIC1966829,2033-01-22,Spain,B,,,
+customer,Ingrid,Kovacs,ingrid.kovacs5489@gmail.com,+353615760519,LIC8202871,2033-07-26,Ireland,A,,,
+customer,Marek,Weber,marek.weber928@gmail.com,+370621135441,EXP9870385,2025-06-20,Germany,B automatic,,,
+customer,Piotr,Wagner,piotr.wagner9313@gmail.com,+370672953355,EXP6307954,2022-06-21,Italy,A,,,
+customer,Laura,Sanchez,laura.sanchez5773@gmail.com,+370615724583,EXP5519768,2021-06-21,Portugal,C,,,
+customer,Chiara,Weber,chiara.weber2980@gmail.com,+370611022711,EXP8133772,2024-06-20,Croatia,B automatic,,,
+customer,Oliver,Garcia,oliver.garcia6214@gmail.com,+370658658147,EXP9964234,2025-06-20,France,D,,,
+customer,Erik,Esposito,erik.esposito1374@gmail.com,+370672020224,EXP9701586,2024-06-20,Ireland,A,,,
+customer,Clara,Becker,clara.becker5009@gmail.com,+370691270059,EXP8762825,2025-06-20,Czech Republic,A,,,
+customer,Marek,Robert,marek.robert3518@gmail.com,+370657986183,EXP3166605,2024-06-20,Spain,C,,,
+customer,Oliver,Robert,oliver.robert9976@gmail.com,+370631583815,EXP8410741,2021-06-21,Italy,B automatic,,,
+customer,Clara,Weber,clara.weber4027@gmail.com,+370633840482,EXP9442218,2024-06-20,Germany,D,,,
+customer,Jakub,Lopez,jakub.lopez9147@gmail.com,+370614974400,EXP2842011,2025-06-20,Netherlands,B,,,
+customer,Sofia,Schmidt,sofia.schmidt8585@gmail.com,+370632976360,EXP8947818,2022-06-21,Ireland,C,,,
+customer,Oliver,Weber,oliver.weber3559@gmail.com,+370620893130,EXP8137367,2025-06-20,Germany,C,,,
+customer,Clara,Kowalski,clara.kowalski6026@gmail.com,+370629181264,EXP6197697,2021-06-21,Czech Republic,C,,,
+customer,Erik,Romano,erik.romano8038@gmail.com,+370610760738,EXP7393151,2023-06-21,Lithuania,C,,,
+customer,Laura,Koch,laura.koch4406@gmail.com,+370628228930,EXP9781229,2022-06-21,Spain,D,,,
+customer,Emma,Muller,emma.muller4077@gmail.com,+370636950169,EXP1929456,2024-06-20,Czech Republic,C,,,
+customer,David,Kowalski,david.kowalski4768@gmail.com,+370669454799,EXP5321417,2021-06-21,Ireland,A,,,
+customer,Carlos,Bernard,carlos.bernard5254@gmail.com,+370664233043,EXP3119816,2023-06-21,France,C,,,
+customer,Clara,Costa,clara.costa1927@gmail.com,+370673906881,EXP1936465,2024-06-20,Czech Republic,B,,,
+customer,Marek,Weber,marek.weber928@gmail.com,+370621135441,LIC5240080,2033-06-18,Germany,B automatic,,,
+customer,Piotr,Wagner,piotr.wagner9313@gmail.com,+370672953355,LIC4310385,2032-06-18,Italy,A,,,
+customer,Laura,Sanchez,laura.sanchez5773@gmail.com,+370615724583,LIC4240186,2031-06-19,Portugal,C,,,
+customer,Chiara,Weber,chiara.weber2980@gmail.com,+370611022711,LIC5904399,2034-06-18,Croatia,B automatic,,,
+customer,Oliver,Garcia,oliver.garcia6214@gmail.com,+370658658147,LIC4989798,2032-06-18,France,D,,,
+customer,Erik,Esposito,erik.esposito1374@gmail.com,+370672020224,LIC9399006,2031-06-19,Ireland,A,,,
+customer,Clara,Becker,clara.becker5009@gmail.com,+370691270059,LIC5696621,2031-06-19,Czech Republic,A,,,
+customer,Marek,Robert,marek.robert3518@gmail.com,+370657986183,LIC9340794,2032-06-18,Spain,C,,,
+customer,Oliver,Robert,oliver.robert9976@gmail.com,+370631583815,LIC4208319,2035-06-18,Italy,B automatic,,,
+customer,Clara,Weber,clara.weber4027@gmail.com,+370633840482,LIC7518841,2032-06-18,Germany,D,,,
+customer,Jakub,Lopez,jakub.lopez9147@gmail.com,+370614974400,LIC6561463,2033-06-18,Netherlands,B,,,
+customer,Sofia,Schmidt,sofia.schmidt8585@gmail.com,+370632976360,LIC2968106,2031-06-19,Ireland,C,,,
+customer,Oliver,Weber,oliver.weber3559@gmail.com,+370620893130,LIC5368015,2035-06-18,Germany,C,,,
+customer,Clara,Kowalski,clara.kowalski6026@gmail.com,+370629181264,LIC8879658,2032-06-18,Czech Republic,C,,,
+customer,Erik,Romano,erik.romano8038@gmail.com,+370610760738,LIC4784912,2032-06-18,Lithuania,C,,,
+customer,Laura,Koch,laura.koch4406@gmail.com,+370628228930,LIC2205999,2031-06-19,Spain,D,,,
+customer,Emma,Muller,emma.muller4077@gmail.com,+370636950169,LIC4357657,2036-06-17,Czech Republic,C,,,
+customer,David,Kowalski,david.kowalski4768@gmail.com,+370669454799,LIC8342397,2035-06-18,Ireland,A,,,
+customer,Carlos,Bernard,carlos.bernard5254@gmail.com,+370664233043,LIC2280081,2031-06-19,France,C,,,
+customer,Clara,Costa,clara.costa1927@gmail.com,+370673906881,LIC4557389,2036-06-17,Czech Republic,B,,,
+customer,David,Martin,david@test.com,+353966886195,LIC2515651,2032-06-18,Ireland,B,,,
+customer,Isabella,Gonzalez,isabella@test.com,+46734045187,LIC3516096,2036-06-17,Sweden,B,,,
+customer,Isabella,Sanchez,isabella@test.com,+33788634496,LIC6078263,2031-06-19,France,B,,,
+customer,Pedro,Gonzalez,pedro@test.com,+48707392879,LIC4083137,2033-06-18,Poland,B,,,
+customer,David,Rossi,david@test.com,+36703623160,LIC2484939,2033-06-18,Hungary,B,,,
+customer,Sophie,Martinez,sophie@test.com,+33971720606,LIC8918214,2035-06-18,France,B,,,
+customer,Piotr,Hoffmann,piotr@test.com,+36967608914,LIC7464927,2034-06-18,Hungary,B,,,
+customer,Oliver,Wagner,oliver@test.com,+370973442380,LIC9447378,2034-06-18,Lithuania,B,,,
+customer,Jan,Lopez,jan@test.com,+353756342877,LIC6339113,2036-06-17,Ireland,B,,,
+customer,Sophie,Dubois,sophie@test.com,+43994659349,LIC8195600,2035-06-18,Austria,B,,,
+customer,Marek,Weber,marek.weber928@gmail.com,+370621135441,LIC1680605,2036-06-17,Germany,B automatic,,,
+customer,Piotr,Wagner,piotr.wagner9313@gmail.com,+370672953355,LIC5315878,2031-06-19,Italy,A,,,
+customer,Laura,Sanchez,laura.sanchez5773@gmail.com,+370615724583,LIC4869020,2035-06-18,Portugal,C,,,
+customer,Chiara,Weber,chiara.weber2980@gmail.com,+370611022711,LIC1244072,2035-06-18,Croatia,B automatic,,,
+customer,Oliver,Garcia,oliver.garcia6214@gmail.com,+370658658147,LIC8793359,2032-06-18,France,D,,,
+customer,Erik,Esposito,erik.esposito1374@gmail.com,+370672020224,LIC1880573,2034-06-18,Ireland,A,,,
+customer,Clara,Becker,clara.becker5009@gmail.com,+370691270059,LIC4887781,2031-06-19,Czech Republic,A,,,
+customer,Marek,Robert,marek.robert3518@gmail.com,+370657986183,LIC9421669,2036-06-17,Spain,C,,,
+customer,Oliver,Robert,oliver.robert9976@gmail.com,+370631583815,LIC8184277,2032-06-18,Italy,B automatic,,,
+customer,Clara,Weber,clara.weber4027@gmail.com,+370633840482,LIC4802420,2032-06-18,Germany,D,,,
+customer,Jakub,Lopez,jakub.lopez9147@gmail.com,+370614974400,LIC7885374,2032-06-18,Netherlands,B,,,
+customer,Sofia,Schmidt,sofia.schmidt8585@gmail.com,+370632976360,LIC6128186,2033-06-18,Ireland,C,,,
+customer,Oliver,Weber,oliver.weber3559@gmail.com,+370620893130,LIC1139508,2031-06-19,Germany,C,,,
+customer,Clara,Kowalski,clara.kowalski6026@gmail.com,+370629181264,LIC7881400,2033-06-18,Czech Republic,C,,,
+customer,Erik,Romano,erik.romano8038@gmail.com,+370610760738,LIC6448885,2033-06-18,Lithuania,C,,,
+customer,Laura,Koch,laura.koch4406@gmail.com,+370628228930,LIC4407074,2032-06-18,Spain,D,,,
+customer,Emma,Muller,emma.muller4077@gmail.com,+370636950169,LIC8851507,2032-06-18,Czech Republic,C,,,
+customer,David,Kowalski,david.kowalski4768@gmail.com,+370669454799,LIC3753087,2032-06-18,Ireland,A,,,
+customer,Carlos,Bernard,carlos.bernard5254@gmail.com,+370664233043,LIC6185389,2035-06-18,France,C,,,
+customer,Clara,Costa,clara.costa1927@gmail.com,+370673906881,LIC3718796,2034-06-18,Czech Republic,B,,,

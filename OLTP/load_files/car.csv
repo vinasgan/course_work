@@ -1,0 +1,626 @@
+record_type,category_name,description,brand,model_name,daily_rate,is_automatic,engine_power,seat_count,fuel_type,policy_number,provider,expiry_date,coverage_type,insurance_price,license_plate,color,year,mileage,status,branch_name
+car,,,Mercedes,G-Class,,,,,,POL21079489,Zurich,7/17/2030,Comprehensive with CDW and theft,624.41,AGS1644,Blue,2018,44718,rented,EuroDrive Budapest Downtown
+car,,,Mercedes,A-Class,,,,,,POL94600705,Groupama,7/16/2030,Full coverage with zero excess,1572.87,TQY9959,Beige,2016,123818,rented,EuroDrive Nantes Downtown
+car,,,Peugeot,208,,,,,,POL87595788,Allianz,9/30/2031,Full coverage with zero excess,747.2,JEN7250,Grey,2020,45029,rented,EuroDrive Dublin HFI
+car,,,Volvo,XC40 Recharge,,,,,,POL75705089,Groupama,7/27/2031,Third Party Fire and Theft,630.95,KOU8569,Silver,2023,119986,available,EuroDrive Naples West
+car,,,Porsche,Taycan,,,,,,POL57347151,Mapfre,10/6/2031,Comprehensive with CDW,498.28,MWN3496,Orange,2016,33606,rented,EuroDrive Alytus West
+car,,,Kia,Sportage,,,,,,POL94410590,Generali,1/9/2031,Third Party Fire and Theft,592.74,MUC7618,Green,2016,71791,maintenance,EuroDrive Turin Airport
+car,,,Mazda,MX-5,,,,,,POL39438509,AXA,5/29/2031,Third Party Fire and Theft,978.74,MNF0757,Grey,2016,95000,available,EuroDrive Munich Airport
+car,,,Audi,TT,,,,,,POL25364411,AXA,9/4/2027,Comprehensive with CDW and theft,1621.36,XEX7406,Orange,2016,45630,available,EuroDrive Lyon South
+car,,,Peugeot,208,,,,,,POL52648731,HDI,11/6/2030,Full coverage with zero excess,1909.44,ANL6051,Red,2022,38783,rented,EuroDrive Turin Airport
+car,,,Mercedes,E-Class,,,,,,POL24243111,Mapfre,10/6/2028,Third Party Fire and Theft,553.56,HMF1926,Beige,2024,44263,available,EuroDrive Amsterdam West
+model,Van,,Volkswagen,Transporter,95,TRUE,150,8,Diesel,,,,,,,,,,,
+car,,,Porsche,Taycan,,,,,,POL99129018,Vienna Insurance,1/31/2032,Third Party Liability only,640.81,VOX1751,Brown,2018,130926,rented,EuroDrive Bergen Central
+category,Minivan,Updated description for this category,,,,,,,,,,,,,,,,,,
+car,,,Renault,Koleos,,,,,,POL41124196,Mapfre,5/16/2032,Comprehensive with CDW and theft,1184.36,JPQ4613,Green,2021,142452,available,EuroDrive Lodz OLA
+car,,,Mazda,3,,,,,,POL65304811,AXA,12/4/2027,Third Party Liability only,1079.82,CNF7414,Silver,2023,56304,available,EuroDrive Drammen East
+car,,,Trabant,601 Deluxe,,,,,,POL33684129,Allianz,1/14/2031,Comprehensive with CDW,800,DLB5232,Grey,2020,50000,available,EuroDrive Stockholm East
+car,,,Ford,Mustang Mach-E,,,,,,POL23766187,Groupama,5/2/2030,Third Party Fire and Theft,401.94,GOG5005,Grey,2016,59421,available,EuroDrive Katowice West
+category,Van,Large vehicles for groups or families,,,,,,,,,,,,,,,,,,
+car,,,Renault,Koleos,,,,,,POL30585690,Vienna Insurance,11/24/2031,Full coverage with zero excess,1712.06,VUK2940,Orange,2021,87841,available,EuroDrive Debrecen North
+car,,,Skoda,Octavia,,,,,,POL96635285,AXA,3/23/2030,Third Party Fire and Theft,1265.01,GVE0923,Green,2019,27852,rented,EuroDrive Vilnius East
+model,Compact,,Opel,Astra,47,TRUE,130,5,Petrol,,,,,,,,,,,
+car,,,Toyota,Hilux,,,,,,POL26809078,Groupama,11/16/2029,Full coverage with zero excess,620.43,NWR7507,Brown,2017,96392,available,EuroDrive Turin Airport
+car,,,Mercedes,E-Class,,,,,,POL64042937,HDI,2/20/2030,Third Party Fire and Theft,814.5,YKI7955,Beige,2018,33126,available,EuroDrive Linz South
+model,Compact,,Mazda,3,51,TRUE,120,5,Petrol,,,,,,,,,,,
+car,,,Ford,Fiesta,,,,,,POL59317149,Allianz,6/21/2028,Comprehensive with CDW and theft,1475.35,OHW1084,Green,2023,137012,rented,EuroDrive Copenhagen Central
+category,Minivan,Spacious family vehicles with flexible seating,,,,,,,,,,,,,,,,,,
+car,,,Kia,EV6,,,,,,POL90473708,HDI,11/18/2031,Third Party Liability only,1125.46,CBB8464,Brown,2022,26549,available,EuroDrive Malaga Airport
+model,Compact,,Ford,Focus,49,TRUE,125,5,Petrol,,,,,,,,,,,
+car,,,Nissan,Micra,,,,,,POL82848400,Groupama,11/28/2029,Comprehensive with CDW,1752.15,NTC1415,Green,2020,26011,maintenance,EuroDrive Rijeka Central
+car,,,BMW,M4,,,,,,POL66641896,Ergo,11/19/2027,Comprehensive with CDW,817.08,WFD5527,Silver,2022,119555,available,EuroDrive Aalborg North
+car,,,Volvo,XC40 Recharge,,,,,,POL61471888,Groupama,6/9/2031,Full coverage with zero excess,809.96,RLA1366,White,2024,15401,available,EuroDrive Dublin HFI
+car,,,Volkswagen,Transporter,,,,,,POL43939802,Mapfre,5/6/2031,Full coverage with zero excess,1948.29,KPX5148,Green,2020,##,rented,EuroDrive Bergen Central
+car,,,Renault,Clio,,,,,,POL91260195,Generali,1/7/2030,Comprehensive with CDW,795.86,MXJ7061,Orange,2018,8234,available,EuroDrive Drammen East
+model,Sports Car,,Audi,TT,155,TRUE,245,4,Petrol,,,,,,,,,,,
+car,,,MINI,Cooper,,,,,,POL32921098,Ergo,5/2/2030,Third Party Fire and Theft,1161.85,WQL6186,Blue,2020,26219,maintenance,EuroDrive Linkoping South
+category,Convertible,Open-top vehicles for leisure driving,,,,,,,,,,,,,,,,,,
+car,,,Mercedes,G-Class,,,,,,POL63974248,Vienna Insurance,2/18/2031,Third Party Liability only,1022.7,FOY1231,Brown,2019,17305,rented,EuroDrive Nyiregyhaza Central
+model,Electric,,Toyota,bZ4X,95,TRUE,218,5,Electric,,,,,,,,,,,
+car,,,Toyota,Hilux,,,,,,POL32532859,Generali,7/11/2031,Third Party Liability only,1065.09,IER2878,White,2021,89588,available,EuroDrive Warsaw Airport
+car,,,Porsche,911,,,,,,POL70749138,Vienna Insurance,3/20/2030,Full coverage with zero excess,811.74,VNE1037,Brown,2020,95496,available,EuroDrive Edinburgh Airport
+car,,,Volkswagen,Amarok,,,,,,POL53272417,AXA,8/10/2028,Third Party Liability only,441.02,NQU8625,Black,2018,7292,rented,EuroDrive Stockholm East
+car,,,Toyota,Land Cruiser,,,,,,POL26320018,HDI,7/18/2028,Third Party Liability only,1257.53,ZZM6517,Beige,2024,39936,available,EuroDrive Amsterdam West
+car,,,Jeep,Wrangler,,,,,,POL78338099,PZU,7/25/2029,Full coverage with zero excess,1142.83,SUU6138,Red,##,137750,rented,EuroDrive Leeds North
+car,,,Nissan,Micra,,,,,,POL97580116,Mapfre,9/16/2028,Third Party Fire and Theft,1256.67,OAT9671,Grey,2022,68283,rented,EuroDrive Lodz Station
+car,,,Opel,Corsa-e,,,,,,POL11189346,Ergo,5/24/2032,Comprehensive with CDW and theft,1206.11,OKP2055,Beige,2020,79537,rented,EuroDrive Bergen Central
+category,Electric,Updated description for this category,,,,,,,,,,,,,,,,,,
+car,,,BMW,3 Series,,,,,,POL12738346,PZU,5/15/2031,Full coverage with zero excess,435.58,ENA6454,Red,2022,149514,available,EuroDrive Lyon PAS
+model,Electric,,Tesla,Model Y,165,TRUE,450,5,Electric,,,,,,,,,,,
+car,,,Toyota,Yaris,,,,,,POL59765936,Vienna Insurance,4/16/2031,Comprehensive with CDW,1706.96,PZT9434,Red,2022,99204,rented,EuroDrive Nantes Downtown
+model,Electric,,Dacia,Spring,38,FALSE,65,5,Electric,,,,,,,,,,,
+car,,,Ford,Fiesta,,,,,,POL68260195,Groupama,10/23/2027,Third Party Liability only,1456.28,USN0347,Silver,2016,136256,maintenance,EuroDrive Panevezys Station
+car,,,BMW,5 Series,,,,,,POL24995099,Allianz,11/26/2027,Comprehensive with CDW and theft,1611.73,DSR3294,Black,2019,28263,available,EuroDrive Copenhagen Central
+car,,,Volkswagen,Tiguan,,,,,,POL36720922,Zurich,5/13/2029,Full coverage with zero excess,1750.45,DKP1990,Green,2017,61045,rented,EuroDrive Amsterdam West
+model,Minivan,,Peugeot,Traveller,100,TRUE,150,8,Diesel,,,,,,,,,,,
+model,Sedan,,Toyota,Corolla,55,TRUE,132,5,Hybrid,,,,,,,,,,,
+category,Convertible,Open-top vehicles for leisure driving,,,,,,,,,,,,,,,,,,
+car,,,Renault,Clio,,,,,,POL33463164,Vienna Insurance,11/20/2027,Third Party Fire and Theft,1221.9,RBL1979,Black,2022,129894,available,EuroDrive Naples West
+car,,,Volkswagen,Amarok,,,,,,POL76252048,Groupama,5/17/2030,Third Party Liability only,1489.86,QTK2455,Grey,2017,57561,available,EuroDrive Faro Central
+car,,,Land Rover,Defender,,,,,,POL34227374,Allianz,10/16/2029,Full coverage with zero excess,907.81,CNI5493,Blue,2017,30053,maintenance,EuroDrive Linkoping South
+car,,,Skoda,Octavia,,,,,,POL49000479,Zurich,12/7/2029,Full coverage with zero excess,1860.33,FEZ3001,Red,2016,7781,available,EuroDrive Nantes Downtown
+car,,,Fiat,Doblo,,,,,,POL27689263,PZU,12/27/2027,Third Party Liability only,1128.93,VSR5974,Brown,2023,60737,rented,EuroDrive Graz South
+car,,,Toyota,Land Cruiser,,,,,,POL49650049,AXA,1/1/2020,Third Party Liability only,500,QWG0635,Black,2019,80000,available,EuroDrive Katowice West
+car,,,Jeep,Wrangler,,,,,,POL58504268,HDI,8/19/2031,Full coverage with zero excess,1367.54,ICR6713,Grey,2020,55058,available,EuroDrive Aalborg SWO
+car,,,Mercedes,G-Class,,,,,,POL16442905,AXA,3/4/2029,Comprehensive with CDW,926.93,VNA6080,Orange,2022,70755,rented,EuroDrive Drogheda Downtown
+car,,,MINI,Cooper,,,,,,POL68477341,PZU,2/1/2029,Third Party Fire and Theft,1573.51,ZBT3444,Orange,2024,21964,available,EuroDrive Lyon South
+model,Luxury,,Volvo,XC90,170,TRUE,390,7,Hybrid,,,,,,,,,,,
+model,Economy,,Peugeot,208,36,FALSE,100,5,Petrol,,,,,,,,,,,
+car,,,Dacia,Sandero,,,,,,POL69595320,Zurich,9/18/2027,Third Party Fire and Theft,1006.92,HZB8303,Green,2024,13699,rented,EuroDrive Bergen Central
+car,,,Toyota,Sienna,,,,,,POL57260360,Ergo,11/12/2030,Full coverage with zero excess,735.74,XHN1439,White,2016,62154,available,EuroDrive Zaragoza East
+car,,,Fiat,500e,,,,,,POL42514108,Ergo,8/14/2028,Third Party Liability only,1850.61,NZQ2083,Grey,2019,100004,available,EuroDrive Budapest South
+car,,,MINI,Cooper SE,,,,,,POL31197304,Ergo,12/31/2028,Comprehensive with CDW,1466.65,LXE5392,White,2019,129364,available,EuroDrive Innsbruck South
+car,,,Toyota,Yaris,,,,,,POL43209344,AXA,1/1/2020,Third Party Liability only,500,PAW8750,Black,2019,80000,available,EuroDrive Liberec East
+car,,,Skoda,Fabia,,,,,,POL13082993,HDI,8/6/2030,Third Party Fire and Theft,1850.95,FKE8982,Brown,2019,68624,rented,EuroDrive Edinburgh Central
+model,SUV,,Audi,Q5,135,TRUE,265,5,Diesel,,,,,,,,,,,
+car,,,Nissan,Qashqai,,,,,,POL28658140,PZU,1/18/2032,Full coverage with zero excess,1236.99,KXD1036,Red,2018,79871,available,EuroDrive Toulouse Airport
+car,,,BMW,i4,,,,,,POL28320921,PZU,2/2/2028,Comprehensive with CDW and theft,1069.16,SQZ2160,Red,2019,82374,rented,EuroDrive Lodz Downtown
+car,,,Renault,Zoe,,,,,,POL32447787,Allianz,6/14/2032,Full coverage with zero excess,804.9,QPL5360,Green,2020,139066,available,EuroDrive Linz South
+car,,,Volkswagen,Transporter,,,,,,POL29482265,Zurich,2/9/2031,Comprehensive with CDW and theft,1747.34,DEV6104,Beige,-1,22568,available,EuroDrive Stockholm East
+car,,,Skoda,Enyaq,,,,,,POL92190565,Groupama,2/26/2028,Comprehensive with CDW and theft,1306.66,KKZ3053,Red,2020,28885,maintenance,EuroDrive Graz South
+car,,,Tesla,Model 3,,,,,,POL28050706,Groupama,3/20/2029,Comprehensive with CDW and theft,1622.42,LAO8374,Orange,2023,145171,rented,EuroDrive Linkoping South
+car,,,Dacia,Spring,,,,,,POL60435319,Allianz,12/18/2027,Comprehensive with CDW and theft,1422.09,DHZ5395,Blue,2022,45847,available,EuroDrive Milan East
+car,,,Ford,Transit,,,,,,POL27030684,AXA,1/1/2020,Third Party Liability only,500,WSZ9007,Black,2019,80000,available,EuroDrive Gyor North
+model,Jeep,,Mercedes,G-Class,280,TRUE,585,5,Petrol,,,,,,,,,,,
+car,,,Opel,Corsa,,,,,,POL18730772,Mapfre,3/6/2028,Full coverage with zero excess,1968.77,ORO6501,Beige,2020,50292,rented,EuroDrive Katowice FMX
+model,SUV,,Skoda,Kodiaq,82,TRUE,190,7,Diesel,,,,,,,,,,,
+car,,,Audi,A3,,,,,,POL52088657,PZU,1/7/2031,Third Party Fire and Theft,687.69,CUK4624,Black,2018,148712,rented,EuroDrive Budapest Downtown
+car,,,Peugeot,308,,,,,,POL38531115,Zurich,7/4/2028,Third Party Liability only,1599.87,EJS1194,Grey,2020,107162,available,EuroDrive Innsbruck South
+car,,,Mercedes,GLC,,,,,,POL97787024,AXA,4/30/2028,Comprehensive with CDW,1185.35,ZWC8172,Green,2020,34416,available,EuroDrive Ghent Downtown
+car,,,Toyota,Hilux,,,,,,POL32532859,Generali,7/11/2031,Third Party Liability only,1065.09,IER2878,White,2021,84588,available,EuroDrive Warsaw Airport
+model,Electric,,Tesla,Model S,220,TRUE,670,5,Electric,,,,,,,,,,,
+car,,,Jeep,Wrangler,,,,,,POL52974720,Allianz,8/26/2030,Full coverage with zero excess,1638.73,SMH0146,Black,2021,112750,maintenance,EuroDrive Bergen Downtown
+category,Sports Car,High-performance vehicles for speed and handling,,,,,,,,,,,,,,,,,,
+car,,,Mercedes,G-Class,,,,,,POL63974248,Vienna Insurance,2/18/2031,Third Party Liability only,1022.7,FOY1231,Brown,2019,17305,rented,EuroDrive Nyiregyhaza Central
+car,,,Ford,Focus,,,,,,POL26739248,Mapfre,4/21/2030,Comprehensive with CDW,1946.04,DDF1580,Silver,2022,22,available,EuroDrive Linz South
+car,,,MINI,Cooper SE,,,,,,POL18727939,Generali,11/8/2031,Third Party Liability only,1870.59,TQP0003,Brown,2016,79028,rented,EuroDrive Linkoping South
+car,,,Toyota,Yaris,,,,,,POL85262472,AXA,5/2/2028,Comprehensive with CDW,628.23,JVB1875,Grey,2022,21159,available,EuroDrive Innsbruck South
+car,,,Mercedes,Sprinter,,,,,,POL26852512,Generali,12/24/2027,Full coverage with zero excess,1278.16,QBM9099,Grey,2019,133018,available,EuroDrive Linkoping South
+model,Economy,,Nissan,Micra,31,FALSE,92,5,Petrol,,,,,,,,,,,
+car,,,Kia,Sportage,,,,,,POL73596407,Allianz,9/26/2030,Comprehensive with CDW and theft,1797.15,AZW1703,Brown,2017,11842,rented,EuroDrive Graz South
+model,Sports Car,,BMW,M4,220,TRUE,510,4,Petrol,,,,,,,,,,,
+car,,,Ford,Mustang Mach-E,,,,,,POL16104857,Ergo,5/15/2028,Full coverage with zero excess,511.9,PVJ3655,White,2022,32237,rented,EuroDrive Stockholm Central
+model,Sedan,,Mercedes,C-Class,110,TRUE,204,5,Petrol,,,,,,,,,,,
+car,,,Toyota,Hilux,,,,,,POL97449682,Generali,11/14/2031,Comprehensive with CDW,1309.19,QXA5517,Brown,2017,131185,available,EuroDrive Salzburg Downtown
+car,,,BMW,5 Series,,,,,,POL50958413,Mapfre,6/13/2032,Third Party Fire and Theft,692.92,HJH0174,Brown,2016,32067,available,EuroDrive Drogheda Downtown
+car,,,Fiat,Doblo,,,,,,POL80477785,Generali,2/28/2029,Third Party Liability only,998.75,SHC8383,Black,2019,24275,available,EuroDrive Linz South
+model,Electric,,MINI,Cooper SE,62,TRUE,184,4,Electric,,,,,,,,,,,
+model,Economy,,Renault,Clio,33,FALSE,90,5,Petrol,,,,,,,,,,,
+car,,,Nissan,Leaf,,,,,,POL70762792,Zurich,12/30/2028,Comprehensive with CDW,946.61,WFN8896,Brown,2021,4161,rented,EuroDrive Brussels Airport
+car,,,Volkswagen,Polo,,,,,,POL73562365,Vienna Insurance,10/20/2028,Third Party Liability only,1714.61,ALA7982,Beige,2019,19113,rented,EuroDrive Ostrava South
+car,,,Trabant,601 Deluxe,,,,,,POL83232423,Allianz,3/15/2031,Comprehensive with CDW,800,SYM4551,Grey,2020,50000,available,EuroDrive Drammen East
+car,,,Nissan,Qashqai,,,,,,POL96551565,Groupama,5/31/2031,Third Party Liability only,1903.39,CWY3749,Grey,2024,74345,available,EuroDrive Nantes Downtown
+car,,,Land Rover,Defender,,,,,,POL20316277,Mapfre,3/28/2032,Comprehensive with CDW,612.06,ORH7041,Blue,2020,67359,available,EuroDrive Katowice FMX
+car,,,Renault,Clio,,,,,,POL91260195,Generali,1/7/2030,Comprehensive with CDW,795.86,MXJ7061,Orange,2018,3234,available,EuroDrive Drammen East
+car,,,BMW,i4,,,,,,POL88522325,Groupama,12/25/2029,Full coverage with zero excess,1424.95,ETR9600,Grey,2024,3484,available,EuroDrive Graz South
+car,,,Hyundai,Tucson,,,,,,POL25568500,Generali,10/5/2027,Comprehensive with CDW and theft,1037.99,GLQ2736,Blue,2023,139597,available,EuroDrive Bergen Central
+car,,,Skoda,Enyaq,,,,,,POL63277039,Groupama,10/10/2031,Third Party Fire and Theft,1042.43,MNV1119,White,2021,89764,maintenance,EuroDrive Panevezys EHZ
+car,,,Mercedes,GLC,,,,,,POL80703020,Allianz,3/27/2028,Full coverage with zero excess,559.57,RED4464,Green,2016,28845,rented,EuroDrive Budapest Downtown
+car,,,Volkswagen,Polo,,,,,,POL91296981,Generali,3/17/2028,Full coverage with zero excess,1418.34,KOO9747,Brown,2023,39054,rented,EuroDrive Budapest South
+car,,,Toyota,Land Cruiser,,,,,,POL50536794,Mapfre,10/24/2030,Third Party Fire and Theft,1302.25,YGR3398,Red,2018,52299,available,EuroDrive Alytus West
+car,,,Renault,Koleos,,,,,,POL10116452,Groupama,9/5/2027,Comprehensive with CDW,642.57,ABS7046,Red,2022,970,available,EuroDrive Lyon South
+car,,,Renault,Koleos,,,,,,POL29614192,PZU,4/4/2029,Third Party Fire and Theft,971.82,ZVJ7025,Black,2020,94676,available,EuroDrive Alytus West
+car,,,Hyundai,i20,,,,,,POL50399304,Vienna Insurance,1/2/2029,Comprehensive with CDW,1040.55,XXB6008,Beige,2021,129451,rented,EuroDrive Prague South
+car,,,Toyota,Corolla,,,,,,POL41369795,HDI,5/11/2030,Full coverage with zero excess,1612.19,RZY8272,Brown,2021,22511,available,EuroDrive Alytus West
+model,SUV,,Renault,Koleos,75,TRUE,160,5,Diesel,,,,,,,,,,,
+car,,,Tesla,Model Y,,,,,,POL65144861,Generali,8/28/2029,Third Party Liability only,606.62,FHN4303,Green,2023,18025,available,EuroDrive Edinburgh Central
+car,,,Ford,Ranger,,,,,,POL80097837,Vienna Insurance,8/3/2028,Comprehensive with CDW and theft,636.39,YNP7456,Silver,2020,114134,available,EuroDrive Stockholm Central
+model,Electric,,Fiat,500e,52,TRUE,118,4,Electric,,,,,,,,,,,
+car,,,Toyota,Hilux,,,,,,POL46238606,AXA,4/19/2032,Third Party Liability only,518.22,QRA7834,Green,2016,3864,rented,EuroDrive Siauliai East
+car,,,Skoda,Octavia,,,,,,POL13875470,PZU,12/3/2027,Comprehensive with CDW and theft,1126.49,HZD3913,Blue,2016,86357,maintenance,EuroDrive Frankfurt South
+car,,,Opel,Corsa,,,,,,POL12854636,Allianz,1/23/2029,Full coverage with zero excess,1980.73,BHD4652,Brown,2020,39356,rented,EuroDrive Setubal South
+category,Station Wagon,Practical estate cars with extended boot space,,,,,,,,,,,,,,,,,,
+car,,,Audi,Q5,,,,,,POL59356828,Vienna Insurance,3/6/2028,Comprehensive with CDW and theft,1323.07,DCC7971,Black,2020,16222,available,EuroDrive Utrecht South
+car,,,Peugeot,208,,,,,,POL32143753,PZU,3/27/2029,Third Party Fire and Theft,1289.08,YHW6723,Brown,2016,49524,available,EuroDrive Aalborg SWO
+car,,,BMW,5 Series,,,,,,POL70944129,Generali,7/21/2027,Third Party Liability only,1069.8,KND4811,Beige,2023,26475,available,EuroDrive Lodz Station
+car,,,Volkswagen,ID.4,,,,,,POL69606543,HDI,4/15/2030,Third Party Liability only,1468.34,QQK4790,Green,2019,58426,rented,EuroDrive Milan East
+car,,,Porsche,911,,,,,,POL55276604,Allianz,12/15/2029,Comprehensive with CDW,578.03,DET7624,Black,2016,50503,available,EuroDrive Amsterdam Airport
+car,,,BMW,i4,,,,,,POL70987778,Groupama,4/28/2030,Full coverage with zero excess,1712.11,DUW8696,Green,2021,59176,available,EuroDrive Lodz Station
+car,,,Fiat,Doblo,,,,,,POL10561104,Ergo,7/16/2027,Comprehensive with CDW,1186.33,HOM3719,Green,2022,97817,available,EuroDrive Lodz Downtown
+car,,,BMW,5 Series,,,,,,POL23417457,HDI,11/26/2031,Comprehensive with CDW and theft,1644.26,DKS5490,Black,2023,21160,available,EuroDrive Brussels Airport
+car,,,BMW,i4,,,,,,POL84021128,Zurich,10/29/2029,Third Party Fire and Theft,1724.51,BJW8821,Black,2018,30732,maintenance,EuroDrive Toulouse Airport
+car,,,Cupra,Formentor,,,,,,POL31508744,AXA,1/1/2020,Third Party Liability only,500,IFN5354,Black,2019,80000,available,EuroDrive Katowice West
+model,Electric,,Nissan,Leaf,62,TRUE,150,5,Electric,,,,,,,,,,,
+car,,,Toyota,Land Cruiser,,,,,,POL27106450,Ergo,9/20/2029,Third Party Fire and Theft,1539.17,AEB5534,White,2021,88248,available,EuroDrive Innsbruck South
+car,,,Opel,Astra,,,,,,POL62394739,Vienna Insurance,10/20/2029,Comprehensive with CDW and theft,1679.61,PRX8748,Silver,2019,74044,rented,EuroDrive Copenhagen Central
+car,,,BMW,i4,,,,,,POL69965761,AXA,3/19/2031,Full coverage with zero excess,1244.14,LDW7894,Orange,2023,128477,maintenance,EuroDrive Dublin HFI
+car,,,Audi,A3,,,,,,POL14814077,PZU,10/13/2028,Comprehensive with CDW and theft,1924.87,VNH5177,Black,2023,8848,available,EuroDrive Gyor North
+car,,,Mazda,CX-5,,,,,,POL20479977,Ergo,4/20/2031,Full coverage with zero excess,900,MCX0479,Black,2021,140255,rented,EuroDrive Brussels Airport
+model,Jeep,,Ford,Bronco,130,TRUE,300,5,Petrol,,,,,,,,,,,
+car,,,Land Rover,Defender,,,,,,POL57423826,Allianz,6/30/2030,Full coverage with zero excess,775.51,BSB7226,White,2017,132890,available,EuroDrive Linz South
+model,Compact,,Audi,A3,68,TRUE,150,5,Petrol,,,,,,,,,,,
+car,,,Peugeot,Traveller,,,,,,POL90380354,Mapfre,4/5/2029,Full coverage with zero excess,1984.54,MLP1687,White,2020,125378,rented,EuroDrive Copenhagen Central
+model,Small Truck,,Ford,Ranger,98,TRUE,213,5,Diesel,,,,,,,,,,,
+car,,,Volvo,XC40 Recharge,,,,,,POL45534249,Allianz,8/29/2028,Full coverage with zero excess,1029.79,IRV8824,Blue,2024,9287,rented,EuroDrive Toulouse Airport
+car,,,Tesla,Model 3,,,,,,POL69670203,Zurich,7/9/2027,Third Party Liability only,1613.47,JET6049,Red,2019,23584,rented,EuroDrive Manchester Downtown
+car,,,Porsche,911,,,,,,POL34575873,Vienna Insurance,12/4/2029,Comprehensive with CDW and theft,1203.57,BSZ7267,Blue,2022,136470,rented,EuroDrive Stockholm Central
+car,,,Subaru,Forester,,,,,,POL61534222,Groupama,3/7/2030,Comprehensive with CDW,1314.28,FPZ4605,White,2021,16645,rented,EuroDrive Toulouse West
+car,,,Volkswagen,Transporter,,,,,,POL66756516,Generali,9/8/2028,Third Party Liability only,680.25,PUI8787,Blue,2023,107053,available,EuroDrive Ghent Downtown
+car,,,Opel,Corsa,,,,,,POL18730772,Mapfre,3/6/2028,Full coverage with zero excess,1768.77,ORO6501,Beige,2020,50292,rented,EuroDrive Katowice FMX
+car,,,Ford,Fiesta,,,,,,POL85493830,Ergo,9/13/2027,Third Party Liability only,667.27,ZTZ7681,White,2019,94801,available,EuroDrive Lodz Downtown
+model,Electric,,Kia,EV6,115,TRUE,325,5,Electric,,,,,,,,,,,
+car,,,Volkswagen,Transporter,,,,,,POL51352528,Generali,7/3/2027,Comprehensive with CDW and theft,402.53,QUI1793,White,2022,137615,available,EuroDrive Lyon South
+car,,,Toyota,Land Cruiser,,,,,,POL89317124,Allianz,9/5/2028,Comprehensive with CDW,1561.26,TYX7382,Orange,2022,112079,rented,EuroDrive Salzburg East
+car,,,Peugeot,308,,,,,,POL52293683,AXA,4/15/2031,Third Party Fire and Theft,699.75,CNS4392,Brown,2018,3338,rented,EuroDrive Liberec East
+car,,,Ford,Bronco,,,,,,POL14741407,HDI,5/13/2031,Comprehensive with CDW,1563.15,NMT4972,Orange,2020,16100,rented,EuroDrive Lodz Downtown
+model,Van,,Mercedes,Sprinter,110,FALSE,143,9,Diesel,,,,,,,,,,,
+model,Electric,,Hyundai,IONIQ 5,120,TRUE,325,5,Electric,,,,,,,,,,,
+car,,,MINI,Cooper SE,,,,,,POL96388439,Vienna Insurance,1/19/2029,Third Party Liability only,1590.08,ITT9520,Beige,2022,24261,available,EuroDrive Paris Central
+model,Sports Car,,Toyota,GR86,120,TRUE,234,4,Petrol,,,,,,,,,,,
+car,,,Audi,A6,,,,,,POL25278911,Vienna Insurance,4/24/2031,Comprehensive with CDW,1033.68,QRG0357,Orange,2016,46040,available,EuroDrive Warsaw Airport
+car,,,Mercedes,E-Class,,,,,,POL80576741,PZU,11/27/2029,Comprehensive with CDW and theft,589.62,KLG0391,Grey,2019,69783,available,EuroDrive Faro Central
+car,,,Mazda,3,,,,,,POL79870757,Mapfre,10/6/2031,Third Party Liability only,1324.1,AYR5040,Blue,2019,84116,available,EuroDrive Toulouse Airport
+car,,,Nissan,Qashqai,,,,,,POL36184828,Ergo,5/25/2031,Comprehensive with CDW and theft,555.71,IRZ7352,Red,2016,79711,available,EuroDrive Budapest Downtown
+car,,,Mercedes,Sprinter,,,,,,POL26852512,Generali,12/24/2027,Full coverage with zero excess,1278.16,##,Grey,2019,133018,available,EuroDrive Linkoping South
+car,,,Dacia,Spring,,,,,,POL50526300,Ergo,3/9/2029,Third Party Liability only,1518.91,FFE6933,Brown,2022,107580,available,EuroDrive Nantes Downtown
+car,,,Peugeot,Traveller,,,,,,POL14185545,Groupama,10/13/2028,Full coverage with zero excess,1030.83,JOB7838,Red,2022,106439,available,EuroDrive Vilnius East
+car,,,Skoda,Kodiaq,,,,,,POL87758465,AXA,10/9/2028,Third Party Liability only,1576.74,KFR5985,Brown,2016,123527,rented,EuroDrive Budapest South
+car,,,Skoda,Kodiaq,,,,,,POL81969904,Allianz,8/26/2030,Third Party Liability only,1797.21,XGC0478,Grey,2016,20083,available,EuroDrive Innsbruck South
+car,,,Trabant,601 Deluxe,,,,,,POL12075795,Allianz,3/9/2031,Comprehensive with CDW,800,XJH9753,Grey,2020,50000,available,EuroDrive Bergen West
+model,Economy,,Skoda,Fabia,34,FALSE,95,5,Petrol,,,,,,,,,,,
+category,Small Truck,Light pickup trucks for cargo needs,,,,,,,,,,,,,,,,,,
+model,Minivan,,Fiat,Doblo,75,FALSE,130,7,Diesel,,,,,,,,,,,
+car,,,Fiat,Doblo,,,,,,POL44260204,Vienna Insurance,10/16/2031,Full coverage with zero excess,1534.61,BXZ1917,Red,2016,101012,rented,EuroDrive Liberec Station
+model,SUV,,Hyundai,Tucson,78,TRUE,180,5,Hybrid,,,,,,,,,,,
+car,,,MINI,Cooper SE,,,,,,POL92037350,HDI,6/3/2028,Third Party Liability only,1708.48,GQA6980,White,2017,130323,available,EuroDrive Budapest South
+car,,,Ford,Ranger,,,,,,POL20627779,PZU,12/17/2031,Comprehensive with CDW,637.77,QSY5604,Silver,2020,65183,available,EuroDrive Copenhagen Central
+model,SUV,,Kia,Sportage,76,TRUE,180,5,Hybrid,,,,,,,,,,,
+car,,,Subaru,Forester,,,,,,POL24272571,Vienna Insurance,7/4/2030,Third Party Liability only,723.71,DUG9570,Brown,2023,42767,available,EuroDrive Budapest South
+model,Luxury,,Mercedes,E-Class,145,TRUE,333,5,Petrol,,,,,,,,,,,
+car,,,Peugeot,Traveller,,,,,,POL37097261,Groupama,12/5/2029,Third Party Liability only,792.51,TMW1381,Brown,2021,75171,available,EuroDrive Linkoping South
+car,,,Skoda,Enyaq,,,,,,POL98750131,Zurich,11/1/2028,Third Party Fire and Theft,1436.93,AXI0333,Orange,2017,17170,rented,EuroDrive Dublin HFI
+model,Electric,,Cupra,Born,82,TRUE,231,5,Electric,,,,,,,,,,,
+car,,,Mazda,MX-5,,,,,,POL69010948,AXA,3/30/2031,Third Party Fire and Theft,1735.59,ZCF5735,Green,2022,56170,available,EuroDrive Liberec East
+car,,,Ford,Fiesta,,,,,,POL21171324,Mapfre,9/21/2031,Full coverage with zero excess,1259.52,NTT8703,Beige,2018,67447,available,EuroDrive Rijeka Central
+car,,,Hyundai,i20,,,,,,POL86261289,HDI,12/30/2030,Full coverage with zero excess,1318.21,HPO0199,Green,2022,53531,rented,EuroDrive Munich Airport
+car,,,Opel,Corsa-e,,,,,,POL90745413,Groupama,3/30/2032,Third Party Liability only,593.39,DFM7939,Orange,2020,10559,available,EuroDrive Naples West
+car,,,Hyundai,IONIQ 5,,,,,,POL68638761,Generali,1/2/2028,Full coverage with zero excess,1107.04,FHH9417,Red,2024,93731,available,EuroDrive Bruges South
+car,,,Fiat,500e,,,,,,POL29940314,Zurich,4/21/2029,Third Party Liability only,1407.13,LQX7582,Blue,2018,133239,maintenance,EuroDrive Manchester Downtown
+car,,,Toyota,Sienna,,,,,,POL13405363,Zurich,8/8/2031,Comprehensive with CDW and theft,1932.44,BXN3338,Grey,2019,43117,available,EuroDrive Copenhagen Central
+car,,,Volkswagen,Polo,,,,,,POL84209891,Allianz,6/17/2028,Full coverage with zero excess,1181.78,KMI9631,Silver,2019,18216,rented,EuroDrive Munich Airport
+car,,,Nissan,Micra,,,,,,POL67063030,Allianz,5/4/2030,Comprehensive with CDW,838.48,XCP3887,Grey,2017,69276,maintenance,EuroDrive Stuttgart North
+car,,,Renault,Megane,,,,,,POL59948088,Ergo,8/17/2030,Full coverage with zero excess,662.47,YDF6266,Silver,2021,113672,available,EuroDrive Rijeka Central
+car,,,Opel,Corsa,,,,,,POL71348545,HDI,2/21/2028,Comprehensive with CDW and theft,417.63,RKS1440,Blue,2016,116517,available,EuroDrive Drogheda Downtown
+model,Economy,,Volkswagen,Polo,38,FALSE,80,5,Petrol,,,,,,,,,,,
+car,,,Hyundai,i20,,,,,,POL88863503,Generali,3/19/2029,Third Party Fire and Theft,1926.02,GFV7917,Brown,2022,116957,available,EuroDrive Bergen West
+category,Electric,Fully electric zero-emission vehicles,,,,,,,,,,,,,,,,,,
+car,,,Volkswagen,Transporter,,,,,,POL43939802,Mapfre,5/6/2031,Full coverage with zero excess,1948.29,KPX5148,Green,2020,107900,rented,EuroDrive Bergen Central
+model,SUV,,Toyota,RAV4,80,TRUE,203,5,Hybrid,,,,,,,,,,,
+car,,,Audi,A3,,,,,,POL14814077,PZU,10/13/2028,Comprehensive with CDW and theft,1924.87,VNH5177,Black,2023,8848,available,EuroDrive Gyor North
+car,,,Toyota,Yaris,,,,,,POL17469640,Mapfre,2/24/2028,Comprehensive with CDW and theft,1173.95,PDC2484,Silver,2019,143319,available,EuroDrive Katowice West
+car,,,Mercedes,C-Class,,,,,,POL11225745,HDI,6/30/2029,Third Party Liability only,1485.31,DSH1277,Silver,2022,111964,rented,EuroDrive Bordeaux Airport
+car,,,Cupra,Formentor,,,,,,POL84420438,Groupama,9/8/2027,Third Party Fire and Theft,878.19,JWI8722,Green,2017,94178,available,EuroDrive Milan East
+car,,,Trabant,601 Deluxe,,,,,,POL85169096,Allianz,6/13/2031,Comprehensive with CDW,800,QVN6932,Grey,2020,50000,available,EuroDrive Warsaw Airport
+car,,,Toyota,GR86,,,,,,POL55209639,AXA,12/30/2028,Full coverage with zero excess,1681.9,ZKF7080,Brown,2022,54981,available,EuroDrive Aalborg North
+car,,,Toyota,Corolla,,,,,,POL26735821,Allianz,9/27/2029,Full coverage with zero excess,704.29,RYD4665,Black,2022,140070,rented,EuroDrive Rijeka Central
+model,Economy,,MINI,Cooper,45,TRUE,136,4,Petrol,,,,,,,,,,,
+category,Minivan,Spacious family vehicles with flexible seating,,,,,,,,,,,,,,,,,,
+model,Compact,,Volkswagen,Golf,52,TRUE,150,5,Petrol,,,,,,,,,,,
+car,,,BMW,5 Series,,,,,,POL40003511,Generali,4/3/2031,Comprehensive with CDW,1405.18,RTB2174,Black,2023,52612,available,EuroDrive Dublin HFI
+car,,,Ford,Ranger,,,,,,POL99960756,HDI,12/27/2029,Comprehensive with CDW,946.14,UVB4737,Silver,2019,48519,available,EuroDrive Drammen North
+car,,,Audi,A3,,,,,,POL52088657,PZU,1/7/2031,Third Party Fire and Theft,887.69,CUK4624,Black,2018,148712,rented,EuroDrive Budapest Downtown
+car,,,Audi,TT,,,,,,POL14547522,AXA,1/1/2029,Comprehensive with CDW and theft,1153.75,FXX6874,Green,2021,110720,rented,EuroDrive Aalborg North
+car,,,Trabant,601 Deluxe,,,,,,POL25411407,Allianz,10/11/2029,Comprehensive with CDW,800,IET3847,Grey,2020,50000,available,EuroDrive Liberec Station
+model,Economy,,Dacia,Sandero,28,FALSE,90,5,Petrol,,,,,,,,,,,
+model,Sedan,,Audi,A6,115,TRUE,245,5,Diesel,,,,,,,,,,,
+model,Sedan,,Skoda,Octavia,54,TRUE,150,5,Petrol,,,,,,,,,,,
+car,,,Opel,Corsa-e,,,,,,POL29203803,Vienna Insurance,8/9/2027,Full coverage with zero excess,1661.06,GIJ8468,Red,2022,98229,available,EuroDrive Nantes West
+model,Jeep,,Land Rover,Defender,180,TRUE,300,5,Diesel,,,,,,,,,,,
+car,,,Audi,e-tron,,,,,,POL42217185,Generali,12/28/2027,Full coverage with zero excess,491.86,QCH7860,Blue,2024,129197,rented,EuroDrive Debrecen North
+car,,,Dacia,Sandero,,,,,,POL29449696,PZU,7/2/2029,Comprehensive with CDW,1714.18,MJY3469,Black,2016,14332,rented,EuroDrive Vilnius East
+car,,,Volkswagen,Tiguan,,,,,,POL40626070,Groupama,3/28/2028,Comprehensive with CDW and theft,1868.83,JTJ6174,Brown,2024,94836,rented,EuroDrive Stockholm Central
+model,Economy,,Opel,Corsa,33,FALSE,100,5,Petrol,,,,,,,,,,,
+car,,,Ford,Fiesta,,,,,,POL39576862,Vienna Insurance,12/19/2029,Third Party Liability only,922.19,RTX1534,Orange,2019,138001,available,EuroDrive Lyon PAS
+car,,,Opel,Astra,,,,,,POL57679636,Allianz,10/12/2031,Full coverage with zero excess,827.99,UIC2549,Silver,2024,27300,rented,EuroDrive Prague South
+model,Compact,,Renault,Megane,48,TRUE,115,5,Petrol,,,,,,,,,,,
+car,,,Porsche,Taycan,,,,,,POL77993829,Groupama,11/1/2028,Third Party Liability only,1989.05,JLF4227,Green,2021,143283,rented,EuroDrive Alytus West
+car,,,Toyota,Hilux,,,,,,POL52205153,Allianz,2/25/2028,Comprehensive with CDW,1501.27,EIU3063,Red,2019,121995,available,EuroDrive Toulouse Airport
+car,,,BMW,i4,,,,,,POL54681905,Allianz,6/11/2030,Comprehensive with CDW,1081.44,EWQ7063,Blue,2024,54302,rented,EuroDrive Ghent South
+model,Sedan,,BMW,3 Series,90,TRUE,255,5,Petrol,,,,,,,,,,,
+car,,,Trabant,601 Deluxe,,,,,,POL86258818,Allianz,1/22/2031,Comprehensive with CDW,800,QPC6278,Grey,2020,50000,available,EuroDrive Lodz Station
+car,,,Audi,A6,,,,,,POL46762949,AXA,9/26/2029,Comprehensive with CDW,1798.04,FAT4211,Brown,2022,137567,available,EuroDrive Faro Central
+car,,,MINI,Cooper,,,,,,POL30356881,Zurich,7/28/2029,Third Party Liability only,780.9,ITT6032,Orange,2023,86164,available,EuroDrive Amsterdam West
+car,,,Volkswagen,Transporter,,,,,,POL87194344,Vienna Insurance,12/17/2030,Third Party Fire and Theft,1382.86,SPU7482,Brown,2024,130479,available,EuroDrive Dresden North
+car,,,Tesla,Model S,,,,,,POL13930993,Allianz,9/20/2028,Third Party Liability only,621.98,SLW9136,Red,2022,59334,available,EuroDrive Aalborg North
+car,,,Skoda,Fabia,,,,,,POL22957438,AXA,3/13/2031,Comprehensive with CDW and theft,1894.77,YJQ4081,Brown,2021,60695,maintenance,EuroDrive Liberec Station
+car,,,Opel,Corsa-e,,,,,,POL84916347,Allianz,3/4/2031,Third Party Liability only,793.46,SIY4973,Orange,2022,57726,rented,EuroDrive Nantes West
+car,,,Kia,Sportage,,,,,,POL56541891,Groupama,12/24/2029,Third Party Liability only,658.13,IBX4449,Grey,2023,90137,available,EuroDrive Bordeaux Airport
+car,,,Volkswagen,Tiguan,,,,,,POL59068774,HDI,1/28/2030,Third Party Liability only,984.91,WTB9681,Silver,2024,17565,available,EuroDrive Nyiregyhaza Central
+car,,,Opel,Corsa,,,,,,POL41458567,Zurich,9/7/2029,Comprehensive with CDW,1280.04,GKX5022,Green,2018,98069,available,EuroDrive Alytus West
+car,,,BMW,5 Series,,,,,,POL24995099,Allianz,11/26/2027,Comprehensive with CDW and theft,1611.73,DSR3294,Black,2019,28263,available,EuroDrive Copenhagen Central
+model,SUV,,Mazda,CX-5,82,TRUE,194,5,Petrol,,,,,,,,,,,
+car,,,Opel,Corsa,,,,,,POL64831176,Generali,11/28/2031,Third Party Liability only,864.31,DWP9264,Blue,2019,118220,rented,EuroDrive Nantes Downtown
+car,,,Cupra,Born,,,,,,POL60653170,Zurich,10/8/2031,Third Party Fire and Theft,999.43,QSX3300,Grey,2019,23956,available,EuroDrive Zaragoza East
+car,,,Skoda,Enyaq,,,,,,POL49580182,Allianz,4/14/2029,Third Party Liability only,1718.29,ZIY8218,Grey,2020,46330,available,EuroDrive Stuttgart North
+car,,,Audi,A3,,,,,,POL37242553,PZU,4/14/2030,Comprehensive with CDW,722.72,WIV6153,Silver,2023,16769,rented,EuroDrive Stockholm East
+car,,,Volkswagen,Amarok,,,,,,POL88699665,Allianz,5/3/2032,Comprehensive with CDW,657.96,KTC8153,Brown,2017,24455,maintenance,EuroDrive Graz South
+car,,,Cupra,Formentor,,,,,,POL75243366,HDI,5/6/2030,Full coverage with zero excess,1896.45,ZWT5524,Brown,2019,15913,available,EuroDrive Innsbruck South
+car,,,Peugeot,308,,,,,,POL85111698,AXA,5/7/2030,Third Party Fire and Theft,1268.05,NUR2119,Beige,2021,71054,available,EuroDrive Brussels Airport
+car,,,MINI,Cooper SE,,,,,,POL63964665,Allianz,6/15/2029,Third Party Liability only,1089.29,BAL2137,Grey,2017,138699,available,EuroDrive Vienna North
+car,,,Volvo,XC90,,,,,,POL53169737,Mapfre,8/27/2028,Comprehensive with CDW and theft,848.25,YSG8106,Orange,2017,112959,available,EuroDrive Brussels Airport
+model,Electric,,Audi,e-tron,160,TRUE,408,5,Electric,,,,,,,,,,,
+model,Economy,,Toyota,Yaris,35,FALSE,72,5,Petrol,,,,,,,,,,,
+car,,,Volkswagen,Polo,,,,,,POL46119868,AXA,1/1/2020,Third Party Liability only,500,YFS4931,Black,2019,80000,available,EuroDrive Krakow Central
+car,,,Hyundai,Tucson,,,,,,POL15450389,Vienna Insurance,12/5/2027,Comprehensive with CDW and theft,585.16,TIM5432,Blue,2023,81790,rented,EuroDrive Toulouse Airport
+car,,,Porsche,Taycan,,,,,,POL66921978,AXA,1/1/2020,Third Party Liability only,500,BTE4080,Black,2019,80000,available,EuroDrive Katowice FMX
+car,,,Mercedes,GLC,,,,,,POL29204927,Mapfre,1/20/2031,Full coverage with zero excess,1120.67,SPH6741,Grey,2018,9862,available,EuroDrive Milan East
+model,Compact,,Mercedes,A-Class,70,TRUE,163,5,Petrol,,,,,,,,,,,
+car,,,Ford,Fiesta,,,,,,POL56008827,Vienna Insurance,2/21/2031,Comprehensive with CDW and theft,1349.37,HBW2964,Beige,2024,116721,available,EuroDrive Alytus Downtown
+model,SUV,,Nissan,Qashqai,77,TRUE,158,5,Petrol,,,,,,,,,,,
+car,,,BMW,i4,,,,,,POL70987778,Groupama,4/28/2030,Full coverage with zero excess,1712.11,DUW8696,Green,2021,59176,available,EuroDrive Lodz Station
+car,,,Ford,Transit,,,,,,POL41581408,PZU,7/6/2031,Full coverage with zero excess,1327.62,CBN1050,Green,2019,85376,available,EuroDrive Budapest South
+car,,,MINI,Cooper,,,,,,POL30356881,Zurich,7/28/2029,Third Party Liability only,780.9,ITT6032,Orange,2023,86164,available,EuroDrive Amsterdam West
+car,,,Volkswagen,Transporter,,,,,,POL38109613,Allianz,8/3/2030,Third Party Liability only,974.06,DFP1493,Blue,2021,41577,available,EuroDrive Dresden North
+car,,,Opel,Astra,,,,,,POL35526992,Groupama,8/14/2031,Comprehensive with CDW and theft,1495.51,EHZ2909,Beige,2017,43389,available,EuroDrive Alytus Downtown
+car,,,Hyundai,i20,,,,,,POL74077726,Groupama,3/22/2029,Comprehensive with CDW and theft,663.72,BKV9606,Red,2022,51047,available,EuroDrive Nyiregyhaza Central
+car,,,Renault,Zoe,,,,,,POL79786819,Generali,5/11/2029,Comprehensive with CDW,1276.18,GPL6267,Black,2017,3135,available,EuroDrive Ostrava South
+car,,,Trabant,601 Deluxe,,,,,,POL45171445,Allianz,1/8/2028,Comprehensive with CDW,800,WUI4734,Grey,2020,50000,available,EuroDrive Lyon South
+car,,,Land Rover,Defender,,,,,,POL73169926,Ergo,7/31/2031,Third Party Liability only,1081.12,XPD5090,Green,2023,25689,available,EuroDrive Copenhagen Central
+car,,,Toyota,Corolla,,,,,,POL92617353,Vienna Insurance,1/1/2029,Comprehensive with CDW,1454.77,UYC2533,Orange,2016,32586,available,EuroDrive Brussels Airport
+car,,,BMW,3 Series,,,,,,POL12738346,PZU,5/15/2031,Full coverage with zero excess,435.58,ENA6454,Red,2022,149514,##,EuroDrive Lyon PAS
+car,,,Toyota,GR86,,,,,,POL46262253,AXA,2/13/2032,Comprehensive with CDW,1350.94,DRM7580,Blue,2023,86850,rented,EuroDrive Budapest Downtown
+car,,,Porsche,911,,,,,,POL76317044,PZU,8/8/2030,Third Party Fire and Theft,442.94,FVH4835,Black,2018,68859,available,EuroDrive Gyor North
+car,,,Trabant,601 Deluxe,,,,,,POL44871960,Allianz,4/18/2031,Comprehensive with CDW,800,QAQ3638,Grey,2020,50000,available,EuroDrive Graz South
+model,Jeep,,Jeep,Wrangler,120,TRUE,272,5,Petrol,,,,,,,,,,,
+car,,,BMW,M4,,,,,,POL32757831,Zurich,1/31/2028,Third Party Liability only,1930.35,RFW3881,Blue,2021,19998,rented,EuroDrive Marseille East
+car,,,Mazda,3,,,,,,POL40989625,Vienna Insurance,1/8/2030,Third Party Liability only,1508.92,IFO9379,Brown,2022,94864,available,EuroDrive Linkoping South
+category,Jeep,Off-road capable vehicles for adventure,,,,,,,,,,,,,,,,,,
+car,,,Fiat,Doblo,,,,,,POL89727494,Groupama,4/24/2031,Comprehensive with CDW,1122.38,OCG7761,Silver,2020,45476,rented,EuroDrive Linz South
+car,,,Tesla,Model Y,,,,,,POL87476147,AXA,2/6/2031,Third Party Fire and Theft,1137.53,WNU1213,White,2017,63062,available,EuroDrive Paris Central
+car,,,Porsche,911,,,,,,POL47903378,Ergo,9/12/2029,Third Party Fire and Theft,903.16,BZM0039,Green,2021,33952,rented,EuroDrive Rijeka East
+car,,,Toyota,Sienna,,,,,,POL29545414,PZU,4/16/2028,Comprehensive with CDW,1365.33,DPN6355,Blue,2021,2118,available,EuroDrive Vilnius East
+car,,,BMW,5 Series,,,,,,POL67075357,Mapfre,4/22/2028,Full coverage with zero excess,1708.1,YXX6155,Red,2017,71065,rented,EuroDrive Aalborg SWO
+car,,,Volkswagen,Amarok,,,,,,POL59423803,Generali,11/28/2030,Comprehensive with CDW and theft,1409.1,NMX4547,White,2016,134569,available,EuroDrive Drogheda Downtown
+car,,,Cupra,Formentor,,,,,,POL99945021,Allianz,9/16/2027,Comprehensive with CDW,856.1,HFU6941,Green,2020,87633,rented,EuroDrive Leeds North
+car,,,Volvo,XC90,,,,,,POL36741208,Vienna Insurance,12/25/2027,Full coverage with zero excess,1443.08,XAD0612,Brown,2023,114311,available,EuroDrive Toulouse Airport
+model,Sedan,,Mercedes,C-Class,100,TRUE,204,5,Petrol,,,,,,,,,,,
+car,,,BMW,3 Series,,,,,,POL87628449,Allianz,1/5/2028,Third Party Fire and Theft,1593.13,GSZ9866,Grey,2022,143153,rented,EuroDrive Salzburg Downtown
+model,Jeep,,Land Rover,Defender,190,TRUE,300,5,Diesel,,,,,,,,,,,
+car,,,Mercedes,A-Class,,,,,,POL56619122,PZU,7/8/2029,Third Party Liability only,1857.36,DKS8785,White,2023,109839,available,EuroDrive Budapest South
+car,,,Volvo,XC40,,,,,,POL52796523,Ergo,5/19/2031,Full coverage with zero excess,567.01,LHJ5828,Red,2022,abc,available,EuroDrive Copenhagen Central
+car,,,Volvo,XC40,,,,,,POL26494625,Ergo,5/3/2032,Comprehensive with CDW,1921.7,UAW4890,Grey,2021,118467,rented,EuroDrive Graz South
+model,Electric,,Volvo,XC40 Recharge,118,TRUE,408,5,Electric,,,,,,,,,,,
+car,,,Volkswagen,Polo,,,,,,POL86634749,Ergo,8/2/2031,Third Party Liability only,1235.13,XRX3882,Orange,2024,66009,available,EuroDrive Salzburg Downtown
+model,SUV,,Skoda,Kodiaq,92,TRUE,190,7,Diesel,,,,,,,,,,,
+model,Small Truck,,Toyota,Hilux,90,TRUE,204,5,Diesel,,,,,,,,,,,
+car,,,Mazda,3,,,,,,POL83366099,Allianz,7/26/2027,Comprehensive with CDW and theft,1808.2,UFR4238,White,2022,117995,available,EuroDrive Setubal South
+car,,,BMW,M4,,,,,,POL75432046,AXA,8/20/2027,Comprehensive with CDW and theft,580.62,GJE9383,Brown,2023,44774,available,EuroDrive Lodz OLA
+car,,,Mercedes,A-Class,,,,,,POL67491018,Generali,6/20/2032,Full coverage with zero excess,1698.47,DME6232,White,2023,115174,available,EuroDrive Salzburg Downtown
+car,,,BMW,i4,,,,,,POL28320921,PZU,2/2/2028,Comprehensive with CDW and theft,1069.16,SQZ2160,Red,2019,77374,rented,EuroDrive Lodz Downtown
+car,,,Audi,TT,,,,,,POL69378298,Allianz,8/23/2029,Comprehensive with CDW and theft,1884.01,OIY3818,Blue,2020,23658,rented,EuroDrive Limerick Airport
+car,,,Porsche,911,,,,,,POL55276604,Allianz,12/15/2029,Comprehensive with CDW,578.03,DET7624,Black,2016,45503,available,EuroDrive Amsterdam Airport
+car,,,Jeep,Wrangler,,,,,,POL78338099,PZU,7/25/2029,Full coverage with zero excess,1142.83,SUU6138,Red,2021,137750,rented,EuroDrive Leeds North
+car,,,Porsche,911,,,,,,POL29909634,Mapfre,6/12/2029,Comprehensive with CDW and theft,1929.94,XHU2328,Orange,2018,140330,available,EuroDrive Stockholm East
+car,,,Opel,Corsa,,,,,,POL81162107,HDI,1/1/2028,Comprehensive with CDW,1780.37,YQU3021,Beige,2024,57481,available,EuroDrive Lodz OLA
+car,,,Peugeot,Traveller,,,,,,POL27847118,Allianz,12/24/2028,Third Party Fire and Theft,1983.26,OEB2018,Grey,2024,30457,available,EuroDrive Stockholm Central
+category,Luxury,Premium vehicles with high-end features,,,,,,,,,,,,,,,,,,
+model,Sports Car,,Mazda,MX-5,110,TRUE,184,2,Petrol,,,,,,,,,,,
+car,,,Renault,Koleos,,,,,,POL54239393,Allianz,9/18/2031,Third Party Fire and Theft,1189.69,AKF8028,Orange,2016,90661,maintenance,EuroDrive Frankfurt South
+car,,,Skoda,Fabia,,,,,,POL20042733,Groupama,9/7/2030,Comprehensive with CDW and theft,908.45,OKP5126,Red,2019,51674,available,EuroDrive Siauliai East
+car,,,Kia,EV6,,,,,,POL33620336,Allianz,1/29/2031,Comprehensive with CDW and theft,1651.57,QAE1286,Black,2017,87288,rented,EuroDrive Rijeka Central
+car,,,Peugeot,208,,,,,,POL81965066,HDI,11/26/2031,Third Party Fire and Theft,803.1,JBF3591,White,2021,101860,rented,EuroDrive Nyiregyhaza Central
+car,,,Audi,A6,,,,,,POL40208616,Allianz,5/24/2031,Third Party Fire and Theft,1770.85,HZB8178,Green,2020,41731,maintenance,EuroDrive Setubal South
+car,,,Nissan,Leaf,,,,,,POL70762792,Zurich,12/30/2028,Comprehensive with CDW,946.61,WFN8896,Brown,2021,4161,rented,EuroDrive Brussels Airport
+car,,,Toyota,Hilux,,,,,,POL23187101,Ergo,1/28/2032,Third Party Fire and Theft,728.3,XEI4833,Black,2023,101603,rented,EuroDrive Dresden North
+car,,,Subaru,Forester,,,,,,POL77463037,AXA,7/28/2027,Full coverage with zero excess,687.59,CYO7957,Black,2020,53950,available,EuroDrive Rotterdam East
+car,,,Volvo,XC40,,,,,,POL54454724,Generali,8/23/2027,Third Party Fire and Theft,1917.4,AWS1214,Blue,2017,110387,available,EuroDrive Innsbruck South
+car,,,Audi,Q5,,,,,,POL22823236,Vienna Insurance,6/7/2030,Full coverage with zero excess,1784.64,YUD5858,Beige,2020,25969,rented,EuroDrive Nantes Downtown
+car,,,BMW,M4,,,,,,POL72364542,HDI,2/12/2032,Comprehensive with CDW,1444.89,OEG9950,Silver,2016,15774,rented,EuroDrive Drogheda Downtown
+car,,,Kia,EV6,,,,,,POL94260499,AXA,4/3/2030,Third Party Liability only,628.2,XUK2601,Blue,2024,22850,available,EuroDrive Budapest South
+car,,,Audi,e-tron,,,,,,POL12688162,Ergo,9/13/2031,Third Party Liability only,1202.4,UXI2790,Brown,2016,41142,available,EuroDrive Edinburgh Airport
+car,,,Audi,TT,,,,,,POL22177508,PZU,7/22/2027,Comprehensive with CDW,658.88,OAT9126,Brown,2016,119233,available,EuroDrive Lodz Station
+car,,,Skoda,Octavia,,,,,,POL96635285,AXA,3/23/2030,Third Party Fire and Theft,1265.01,GVE0923,Green,2019,27852,rented,EuroDrive Vilnius East
+car,,,Skoda,Fabia,,,,,,POL84706716,Groupama,9/8/2028,Third Party Liability only,1327.31,WLA0036,White,2020,144558,available,EuroDrive Utrecht South
+car,,,Renault,Koleos,,,,,,POL66250794,PZU,3/2/2030,Full coverage with zero excess,1502.13,VCX3713,Silver,2022,92980,rented,EuroDrive Dublin East
+car,,,Mercedes,Sprinter,,,,,,POL37827473,HDI,12/13/2031,Comprehensive with CDW and theft,1062.47,GHF1477,Red,2021,146909,rented,EuroDrive Lodz OLA
+model,Electric,,Mercedes,EQC,155,TRUE,408,5,Electric,,,,,,,,,,,
+car,,,Opel,Corsa,,,,,,POL41458567,Zurich,9/7/2029,Comprehensive with CDW,1080.04,GKX5022,Green,2018,98069,available,EuroDrive Alytus West
+car,,,Ford,Transit,,,,,,POL71839630,PZU,11/29/2028,Comprehensive with CDW,1621.03,EHB5307,Brown,2018,32497,maintenance,EuroDrive Linz South
+model,Minivan,,Toyota,Sienna,105,TRUE,245,8,Hybrid,,,,,,,,,,,
+model,SUV,,Cupra,Formentor,98,TRUE,310,5,Petrol,,,,,,,,,,,
+car,,,Tesla,Model Y,,,,,,POL81169409,Allianz,4/18/2031,Third Party Liability only,1868.34,GNL2733,Red,2022,71457,available,EuroDrive Alytus West
+car,,,Volkswagen,Tiguan,,,,,,POL70552489,Groupama,2/1/2030,Comprehensive with CDW and theft,988.02,THN2053,Brown,2021,71570,available,EuroDrive Gyor North
+car,,,Volkswagen,ID.4,,,,,,POL11473309,Mapfre,9/16/2031,Third Party Fire and Theft,1282.71,JUI2112,Black,2019,70560,available,EuroDrive Nantes West
+car,,,Ford,Ranger,,,,,,POL37031585,PZU,12/27/2028,Third Party Liability only,1921.62,EFL6359,Red,2022,99016,available,EuroDrive Debrecen North
+car,,,Ford,Bronco,,,,,,POL77731180,Generali,8/24/2027,Comprehensive with CDW and theft,1674.91,THF1558,Blue,2024,122369,available,EuroDrive Ostrava South
+car,,,Land Rover,Defender,,,,,,POL34834040,Generali,1/15/2032,Third Party Fire and Theft,1311.45,EGS3901,Silver,2020,5517,available,EuroDrive Budapest Downtown
+model,Electric,,Renault,Zoe,55,TRUE,135,5,Electric,,,,,,,,,,,
+car,,,Audi,TT,,,,,,POL18774822,Generali,2/17/2028,Third Party Fire and Theft,1671.84,VRY9988,Grey,2024,99141,rented,EuroDrive Drogheda Downtown
+car,,,Mercedes,E-Class,,,,,,POL31471360,AXA,1/1/2020,Third Party Liability only,500,ANR0885,Black,2019,80000,available,EuroDrive Rijeka East
+car,,,BMW,M4,,,,,,POL39766168,Groupama,5/8/2029,Comprehensive with CDW and theft,498.16,AFW3579,Green,2016,79767,available,EuroDrive Rijeka Central
+category,SUV,Updated description for this category,,,,,,,,,,,,,,,,,,
+car,,,Volvo,XC40,,,,,,POL56819717,Ergo,6/5/2031,Comprehensive with CDW and theft,1220.87,MSH9385,Silver,2018,92239,rented,EuroDrive Gyor North
+car,,,BMW,i4,,,,,,POL96198970,PZU,6/5/2030,Third Party Fire and Theft,1731.84,JKO0179,Orange,2023,131294,available,EuroDrive Liberec East
+car,,,Opel,Corsa,,,,,,POL49557552,PZU,7/21/2027,Third Party Liability only,747.72,MDZ6632,Orange,2017,13944,available,EuroDrive Panevezys Station
+model,Jeep,,Toyota,Land Cruiser,160,TRUE,309,5,Diesel,,,,,,,,,,,
+car,,,Mercedes,G-Class,,,,,,POL27226260,Allianz,3/6/2029,Comprehensive with CDW and theft,1696.64,USF4535,Red,2021,59111,available,EuroDrive Rijeka Central
+car,,,Volkswagen,Amarok,,,,,,POL13670974,Allianz,9/27/2031,Third Party Fire and Theft,1408.25,SNJ6874,Silver,2016,105031,available,EuroDrive Krakow West
+car,,,BMW,3 Series,,,,,,POL75084661,Ergo,6/24/2028,Third Party Liability only,948.56,EPD4827,White,2018,40409,rented,EuroDrive Stuttgart North
+car,,,Toyota,Corolla,,,,,,POL84413472,AXA,1/1/2020,Third Party Liability only,500,YGW3149,Black,2019,80000,available,EuroDrive Aalborg SWO
+car,,,MINI,Cooper,,,,,,POL87304983,Generali,7/11/2030,Comprehensive with CDW,1738.28,BFI8741,Grey,2016,45468,available,EuroDrive Copenhagen Central
+car,,,Toyota,RAV4,,,,,,POL79611890,Vienna Insurance,8/24/2028,Full coverage with zero excess,717.5,UCS9756,Silver,2024,103684,rented,EuroDrive Alytus Downtown
+car,,,BMW,3 Series,,,,,,POL17293304,Groupama,6/16/2032,Third Party Fire and Theft,745.86,FGK1805,Orange,2023,46677,available,EuroDrive Eindhoven West
+car,,,Ford,Fiesta,,,,,,POL98259272,AXA,2/25/2028,Third Party Liability only,800.32,HIP8913,Beige,2019,129742,rented,EuroDrive Dublin East
+model,SUV,,Honda,CR-V,82,TRUE,193,5,Hybrid,,,,,,,,,,,
+car,,,Toyota,Corolla,,,,,,POL40509683,Generali,11/3/2029,Comprehensive with CDW,1957,VRW5895,Beige,2022,32802,rented,EuroDrive Budapest Downtown
+model,Compact,,Ford,Focus,49,TRUE,125,5,Petrol,,,,,,,,,,,
+model,Economy,,Hyundai,i20,32,FALSE,84,5,Petrol,,,,,,,,,,,
+model,SUV,,BMW,X5,150,TRUE,340,5,Diesel,,,,,,,,,,,
+car,,,Honda,CR-V,,,,,,POL69144114,Generali,6/22/2029,Third Party Fire and Theft,1543.06,EDT1602,Beige,2019,115882,rented,EuroDrive Ostrava South
+car,,,Land Rover,Defender,,,,,,POL23746292,Generali,9/8/2028,Full coverage with zero excess,753.78,VAN3439,Grey,2024,137796,rented,EuroDrive Marseille East
+car,,,Fiat,Doblo,,,,,,POL80477785,Generali,2/28/2029,Third Party Liability only,998.75,SHC8383,Black,2019,29275,available,EuroDrive Linz South
+car,,,Peugeot,Traveller,,,,,,POL86299853,Mapfre,1/9/2032,Comprehensive with CDW,807.78,BBB1406,White,2024,4264,available,EuroDrive Rijeka East
+car,,,BMW,5 Series,,,,,,POL24995099,Allianz,11/26/2027,Comprehensive with CDW and theft,1611.73,DSR3294,Black,2019,28263,available,EuroDrive Copenhagen Central
+car,,,Skoda,Enyaq,,,,,,POL50549608,PZU,6/15/2030,Comprehensive with CDW and theft,1344.86,ONK7150,Grey,2019,143641,available,EuroDrive Stuttgart North
+car,,,Toyota,Yaris,,,,,,POL23005510,Mapfre,10/7/2028,Comprehensive with CDW and theft,945.79,PRL3172,Orange,2024,137676,available,EuroDrive Liberec Station
+car,,,Cupra,Born,,,,,,POL39050434,PZU,10/13/2030,Comprehensive with CDW and theft,846.67,XPO2458,Green,2019,64967,available,EuroDrive Lodz OLA
+car,,,Hyundai,i20,,,,,,POL82583635,Zurich,1/21/2029,Third Party Liability only,1218.67,WCN3785,Blue,2024,89314,rented,EuroDrive Turin Airport
+car,,,Volkswagen,Amarok,,,,,,POL25544987,PZU,6/14/2028,Comprehensive with CDW,1456.98,CWT2936,Red,2022,33569,rented,EuroDrive Copenhagen Central
+car,,,Mazda,CX-5,,,,,,POL89743930,Zurich,2/23/2031,Full coverage with zero excess,1420.93,RJS2060,White,##,34054,available,EuroDrive Lyon South
+model,Electric,,BMW,i4,140,TRUE,340,5,Electric,,,,,,,,,,,
+car,,,Mazda,CX-5,,,,,,POL89743930,Zurich,2/23/2031,Full coverage with zero excess,1420.93,RJS2060,White,2017,34054,available,EuroDrive Lyon South
+model,Electric,,Toyota,bZ4X,95,TRUE,218,5,Electric,,,,,,,,,,,
+car,,,Ford,Transit,,,,,,POL38463020,Groupama,4/23/2028,Full coverage with zero excess,1089.36,GMN3153,Red,2016,115694,available,EuroDrive Dublin East
+car,,,Nissan,Leaf,,,,,,POL81192277,Generali,11/22/2029,Comprehensive with CDW,586.95,PGN9813,Black,2018,130865,rented,EuroDrive Budapest South
+car,,,Volvo,XC40 Recharge,,,,,,POL52984033,Groupama,4/17/2028,Comprehensive with CDW and theft,1554.15,VSB0916,Brown,2017,29665,available,EuroDrive Utrecht South
+car,,,Dacia,Spring,,,,,,POL97283256,Mapfre,8/10/2029,Comprehensive with CDW and theft,987.72,QJR7678,White,2017,21662,available,EuroDrive Drammen North
+car,,,Ford,Ranger,,,,,,POL70333053,Zurich,9/30/2030,Third Party Fire and Theft,871.73,MAE1794,Green,2016,87516,available,EuroDrive Panevezys Station
+car,,,Renault,Koleos,,,,,,POL38747971,Groupama,6/26/2027,Third Party Liability only,1185.11,DVT2189,Orange,2019,46691,available,EuroDrive Alytus West
+car,,,Peugeot,Traveller,,,,,,POL79492537,Ergo,11/22/2030,Comprehensive with CDW,1038.75,KJW1252,Black,2024,29065,available,EuroDrive Limerick Airport
+car,,,Volvo,XC40,,,,,,POL32432603,Vienna Insurance,7/7/2030,Comprehensive with CDW,1722.92,HNY5710,Blue,2020,95033,available,EuroDrive Faro Central
+car,,,Toyota,Hilux,,,,,,POL86935230,Ergo,3/4/2028,Comprehensive with CDW,968.63,NPC0758,Brown,2023,48738,available,EuroDrive Lodz Downtown
+category,SUV,Sport utility vehicles with extra space,,,,,,,,,,,,,,,,,,
+car,,,Volvo,XC40,,,,,,POL52796523,Ergo,5/19/2031,Full coverage with zero excess,567.01,LHJ5828,Red,2022,127456,available,EuroDrive Copenhagen Central
+car,,,Ford,Mustang Mach-E,,,,,,POL85464898,Vienna Insurance,10/17/2031,Comprehensive with CDW,1479.98,PRA2284,Green,2022,115854,available,EuroDrive Vienna North
+model,Small Truck,,Volkswagen,Amarok,95,TRUE,205,5,Diesel,,,,,,,,,,,
+car,,,BMW,5 Series,,,,,,POL20612203,Zurich,8/22/2031,Third Party Liability only,923.39,XMC1269,Beige,2021,72380,available,EuroDrive Linkoping South
+car,,,Nissan,Qashqai,,,,,,POL77922837,PZU,9/19/2027,Third Party Liability only,517.11,ZBC7342,Brown,2022,90087,rented,EuroDrive Amsterdam West
+car,,,Ford,Focus,,,,,,POL13922081,Vienna Insurance,5/13/2028,Comprehensive with CDW and theft,1626.09,MOG1961,Grey,2020,124859,maintenance,EuroDrive Toulouse Airport
+car,,,Toyota,RAV4,,,,,,POL44540283,HDI,5/5/2032,Full coverage with zero excess,729.85,RWY5769,Brown,2019,85003,available,EuroDrive Munich Airport
+car,,,Ford,Fiesta,,,,,,POL85493830,Ergo,9/13/2027,Third Party Liability only,667.27,ZTZ7681,White,2019,abc,available,EuroDrive Lodz Downtown
+car,,,Volkswagen,Transporter,,,,,,POL69830209,AXA,1/8/2028,Full coverage with zero excess,1390.42,DTD5961,Blue,2023,52952,available,EuroDrive Lyon South
+car,,,Jeep,Wrangler,,,,,,POL74701849,HDI,2/23/2028,Full coverage with zero excess,1896.07,LVU7509,Red,2021,79384,available,EuroDrive Dresden North
+car,,,Toyota,bZ4X,,,,,,POL86276344,Ergo,10/11/2031,Comprehensive with CDW,660.08,OYY2954,Green,2023,62449,available,EuroDrive Lyon South
+car,,,Nissan,Qashqai,,,,,,POL36184828,Ergo,5/25/2031,Comprehensive with CDW and theft,555.71,IRZ7352,Red,2016,79711,abc,EuroDrive Budapest Downtown
+model,SUV,,Volkswagen,Tiguan,85,TRUE,190,5,Diesel,,,,,,,,,,,
+car,,,BMW,5 Series,,,,,,POL94254420,Ergo,3/13/2031,Full coverage with zero excess,774.14,HTL9895,Blue,2020,36692,rented,EuroDrive Paris Central
+car,,,Porsche,911,,,,,,POL96588420,Groupama,3/6/2030,Comprehensive with CDW and theft,1369.35,LWD7690,Silver,2024,137739,available,EuroDrive Lyon PAS
+car,,,Cupra,Born,,,,,,POL47207440,AXA,3/25/2030,Full coverage with zero excess,1592.9,DRH1960,Orange,2023,148261,available,EuroDrive Alytus West
+car,,,Renault,Clio,,,,,,POL46765441,Ergo,5/20/2032,Comprehensive with CDW and theft,1979.73,TZJ7196,Beige,2018,69549,rented,EuroDrive Bordeaux Airport
+model,Compact,,Peugeot,308,50,TRUE,130,5,Petrol,,,,,,,,,,,
+car,,,Skoda,Fabia,,,,,,POL69471365,Mapfre,8/5/2031,Third Party Liability only,1785.53,URK2359,Black,2020,147074,rented,EuroDrive Milan East
+car,,,Porsche,911,,,,,,POL10496212,Zurich,1/18/2031,Third Party Fire and Theft,1146.46,QKE4702,Grey,2019,126024,rented,EuroDrive Graz South
+car,,,Kia,Sportage,,,,,,POL92571893,Zurich,2/28/2029,Full coverage with zero excess,1219.53,KKA5947,Silver,2024,148261,rented,EuroDrive Panevezys EHZ
+car,,,Peugeot,308,,,,,,POL16772091,Groupama,1/22/2028,Third Party Liability only,537.79,GBP3414,Green,2018,116873,rented,EuroDrive Bordeaux Airport
+car,,,Jeep,Wrangler,,,,,,POL34037816,HDI,8/11/2029,Comprehensive with CDW,644.38,GYA7840,Orange,2017,20058,rented,EuroDrive Setubal South
+car,,,Hyundai,IONIQ 5,,,,,,POL76652083,Zurich,4/24/2030,Comprehensive with CDW,1090.42,TYX4171,Blue,2019,5621,rented,EuroDrive Manchester Downtown
+car,,,Skoda,Kodiaq,,,,,,POL30467629,Ergo,7/22/2031,Third Party Fire and Theft,799.15,ZTL2472,White,2020,64842,rented,EuroDrive Rijeka Central
+car,,,Toyota,Hilux,,,,,,POL32532859,Generali,7/11/2031,Third Party Liability only,1065.09,IER2878,White,2021,89588,available,EuroDrive Warsaw Airport
+car,,,Audi,TT,,,,,,POL44045250,HDI,4/18/2030,Comprehensive with CDW and theft,884.01,XZY9570,Green,2021,34665,maintenance,EuroDrive Alytus West
+car,,,Peugeot,Traveller,,,,,,POL52024344,Ergo,5/1/2030,Full coverage with zero excess,1540.54,AJH1512,Grey,2022,8545,rented,EuroDrive Nyiregyhaza Central
+car,,,Trabant,601 Deluxe,,,,,,POL53176515,Allianz,8/16/2029,Comprehensive with CDW,800,RDM1441,Grey,2020,50000,available,EuroDrive Milan Central
+car,,,MINI,Cooper SE,,,,,,POL74142265,AXA,3/9/2030,Third Party Liability only,497.69,WEH3235,Black,2016,25386,available,EuroDrive Lyon South
+car,,,Volvo,XC40,,,,,,POL79700460,Allianz,7/20/2031,Third Party Fire and Theft,1965.82,SXU8951,Grey,2018,93636,available,EuroDrive Aalborg North
+car,,,Audi,e-tron,,,,,,POL97428745,Vienna Insurance,5/26/2030,Comprehensive with CDW and theft,1656.56,URT1957,Red,2020,94454,rented,EuroDrive Bergen Downtown
+car,,,Nissan,Leaf,,,,,,POL26814965,Zurich,6/25/2030,Comprehensive with CDW and theft,1678.57,BJM2728,Silver,2020,75205,available,EuroDrive Milan Central
+model,Sports Car,,Porsche,911,350,TRUE,450,4,Petrol,,,,,,,,,,,
+car,,,Tesla,Model S,,,,,,POL79885511,Allianz,12/25/2030,Comprehensive with CDW,1066.46,HYC2648,Beige,2018,124231,available,EuroDrive Drammen North
+car,,,Ford,Ranger,,,,,,POL51852500,PZU,6/10/2031,Third Party Fire and Theft,1756.49,ECF5587,White,2018,57353,rented,EuroDrive Bergen Central
+car,,,BMW,5 Series,,,,,,POL78103287,Mapfre,4/28/2029,Comprehensive with CDW and theft,1833.56,KMD4307,Orange,2018,148172,rented,EuroDrive Frankfurt South
+car,,,Kia,Sportage,,,,,,POL69622247,Groupama,8/16/2031,Comprehensive with CDW and theft,861.81,KAI3452,Green,2022,36586,rented,EuroDrive Drogheda Downtown
+model,Van,,Ford,Transit,105,FALSE,130,9,Diesel,,,,,,,,,,,
+car,,,Porsche,Taycan,,,,,,POL92520800,Vienna Insurance,2/22/2029,Comprehensive with CDW and theft,722.81,VCR3573,White,2024,56119,available,EuroDrive Ostrava South
+model,Sedan,,Mercedes,C-Class,110,TRUE,204,5,Petrol,,,,,,,,,,,
+car,,,BMW,M4,,,,,,POL89715350,Generali,5/6/2032,Third Party Liability only,635.02,TSL0154,Silver,2017,64237,available,EuroDrive Nantes Downtown
+category,Sedan,Standard four-door cars for comfortable travel,,,,,,,,,,,,,,,,,,
+car,,,Porsche,Taycan,,,,,,POL27296700,Groupama,1/13/2031,Third Party Fire and Theft,1044.99,GZF6885,Red,2024,41535,available,EuroDrive Innsbruck South
+car,,,Nissan,Micra,,,,,,POL99934747,Generali,3/3/2028,Third Party Liability only,514.79,RME3981,Black,2018,127585,rented,EuroDrive Bergen Downtown
+car,,,Honda,CR-V,,,,,,POL64370473,HDI,5/3/2032,Comprehensive with CDW and theft,884.48,WCN0114,Orange,2021,103546,rented,EuroDrive Utrecht South
+car,,,Ford,Focus,,,,,,POL31755295,Ergo,11/24/2029,Third Party Fire and Theft,537.63,DQO1462,Black,2017,53356,available,EuroDrive Nantes Downtown
+car,,,Ford,Fiesta,,,,,,POL96568973,Allianz,3/3/2031,Third Party Liability only,748.18,IKP6583,Silver,2016,38463,rented,EuroDrive Drammen North
+car,,,Nissan,Leaf,,,,,,POL26814965,Zurich,6/25/2030,Comprehensive with CDW and theft,1478.57,BJM2728,Silver,2020,75205,available,EuroDrive Milan Central
+car,,,Skoda,Fabia,,,,,,POL37634253,AXA,5/13/2031,Third Party Liability only,1954.82,FGH0586,Black,2019,3441,rented,EuroDrive Dresden North
+car,,,Ford,Mustang Mach-E,,,,,,POL41696096,AXA,6/8/2028,Full coverage with zero excess,1738.8,BFS4953,White,2023,85295,available,EuroDrive Bergen Central
+car,,,Renault,Koleos,,,,,,POL32351968,Zurich,6/21/2030,Third Party Liability only,2116.6,GSI8345,Orange,2021,33873,rented,EuroDrive Faro Central
+model,SUV,,Volvo,XC40,95,TRUE,211,5,Petrol,,,,,,,,,,,
+car,,,Mercedes,E-Class,,,,,,POL29940502,Groupama,12/25/2030,Third Party Fire and Theft,454.39,CZE0965,Grey,2022,128090,available,EuroDrive Vilnius East
+model,Electric,,Tesla,Model 3,150,TRUE,358,5,Electric,,,,,,,,,,,
+car,,,Nissan,Leaf,,,,,,POL26814965,Zurich,6/25/2030,Comprehensive with CDW and theft,1478.57,BJM2728,Silver,2020,-1,available,EuroDrive Milan Central
+category,Minivan,Spacious family vehicles with flexible seating,,,,,,,,,,,,,,,,,,
+car,,,Subaru,Forester,,,,,,POL61534222,Groupama,3/7/2030,Comprehensive with CDW,1314.28,FPZ4605,White,2021,16645,rented,EuroDrive Toulouse West
+car,,,Toyota,RAV4,,,,,,POL53352227,Groupama,11/21/2029,Comprehensive with CDW,594.75,PRW0466,Beige,2023,129911,available,EuroDrive Munich Airport
+car,,,Audi,A3,,,,,,POL38158070,Zurich,9/9/2031,Comprehensive with CDW,964.34,ZGC4959,Blue,2024,110868,available,EuroDrive Gyor North
+car,,,Ford,Bronco,,,,,,POL16141035,Vienna Insurance,12/29/2031,Comprehensive with CDW and theft,773.69,KEZ9803,Brown,2022,21330,available,EuroDrive Toulouse West
+model,Luxury,,BMW,5 Series,130,TRUE,333,5,Petrol,,,,,,,,,,,
+car,,,BMW,5 Series,,,,,,POL90621827,Vienna Insurance,10/30/2027,Comprehensive with CDW and theft,1856.27,XQM7325,Green,2024,114547,rented,EuroDrive Gyor North
+car,,,Honda,CR-V,,,,,,POL71244438,Mapfre,5/30/2029,Comprehensive with CDW and theft,1380.84,NXW4572,Silver,2022,65309,available,EuroDrive Drammen East
+car,,,Peugeot,308,,,,,,POL45136671,Allianz,1/13/2028,Third Party Fire and Theft,1006.28,FGE8211,White,2021,55112,available,EuroDrive Drammen North
+model,Electric,,Skoda,Enyaq,80,TRUE,204,5,Electric,,,,,,,,,,,
+car,,,Audi,e-tron,,,,,,POL57851319,Ergo,6/11/2031,Comprehensive with CDW and theft,1132.42,AGS4990,White,2018,32415,available,EuroDrive Dublin East
+car,,,Trabant,601 Deluxe,,,,,,POL49872333,Allianz,4/21/2029,Comprehensive with CDW,800,EMB1366,Grey,2020,50000,available,EuroDrive Utrecht South
+car,,,Toyota,Sienna,,,,,,POL60441933,HDI,5/9/2028,Comprehensive with CDW and theft,1766.13,ZBU6511,Grey,2022,121183,rented,EuroDrive Nyiregyhaza Central
+car,,,Opel,Corsa,,,,,,POL24728084,Allianz,1/26/2028,Third Party Fire and Theft,648.87,ITW5983,Beige,2016,61998,available,EuroDrive Stockholm East
+car,,,Subaru,Forester,,,,,,POL70860191,Groupama,1/6/2029,Comprehensive with CDW,811.74,UEC1260,White,2020,16354,available,EuroDrive Rijeka East
+car,,,Peugeot,208,,,,,,POL65558669,Vienna Insurance,11/3/2030,Third Party Fire and Theft,1683.43,CZE3346,Grey,2022,109749,available,EuroDrive Panevezys Station
+car,,,Audi,A3,,,,,,POL10553745,HDI,6/1/2030,Third Party Fire and Theft,1066.27,EEN2855,White,2019,130576,rented,EuroDrive Edinburgh Central
+category,Economy,Compact fuel-efficient cars for budget travelers,,,,,,,,,,,,,,,,,,
+model,SUV,,Subaru,Forester,80,TRUE,156,5,Petrol,,,,,,,,,,,
+car,,,Kia,Sportage,,,,,,POL38277083,Ergo,11/17/2029,Comprehensive with CDW,1320.22,IIE1879,Orange,2021,26074,available,EuroDrive Edinburgh Central
+car,,,Volkswagen,Polo,,,,,,POL30127592,Allianz,7/17/2028,Third Party Fire and Theft,1675.27,VGH1622,Blue,2023,127240,available,EuroDrive Leeds North
+model,Electric,,Volkswagen,ID.4,88,TRUE,204,5,Electric,,,,,,,,,,,
+model,Economy,,Fiat,500,30,FALSE,70,4,Petrol,,,,,,,,,,,
+car,,,Skoda,Kodiaq,,,,,,POL54977656,Groupama,1/22/2030,Third Party Liability only,1736.17,XUQ4685,Blue,2021,145536,available,EuroDrive Dresden North
+model,Small Truck,,Toyota,Hilux,90,TRUE,204,5,Diesel,,,,,,,,,,,
+model,Economy,,Ford,Fiesta,34,FALSE,95,5,Petrol,,,,,,,,,,,
+model,Electric,,Fiat,500e,52,TRUE,118,4,Electric,,,,,,,,,,,
+car,,,Ford,Bronco,,,,,,POL77731180,Generali,8/24/2027,Comprehensive with CDW and theft,1674.91,THF1558,Blue,2024,122369,available,EuroDrive Ostrava South
+car,,,Cupra,Formentor,,,,,,POL91339562,Allianz,8/21/2028,Third Party Fire and Theft,1974.82,VFZ9047,Green,2017,72704,available,EuroDrive Aalborg North
+car,,,Skoda,Fabia,,,,,,POL77702274,AXA,8/16/2029,Comprehensive with CDW,497.01,JVD2754,Brown,2024,106712,available,EuroDrive Utrecht South
+category,Compact,Small cars ideal for city driving,,,,,,,,,,,,,,,,,,
+car,,,BMW,i4,,,,,,POL62719526,AXA,6/26/2030,Third Party Liability only,1261.84,PAA1564,Brown,2017,92535,maintenance,EuroDrive Liberec East
+car,,,Renault,Koleos,,,,,,POL32351968,Zurich,6/21/2030,Third Party Liability only,1916.6,GSI8345,Orange,2021,33873,rented,EuroDrive Faro Central
+car,,,Mercedes,GLC,,,,,,POL14655890,Vienna Insurance,3/14/2031,Comprehensive with CDW,636.71,EDZ5432,Brown,2024,42623,available,EuroDrive Katowice West
+car,,,Honda,CR-V,,,,,,POL15082158,PZU,8/26/2030,Comprehensive with CDW,581.06,PWG5453,Brown,2017,37247,rented,EuroDrive Liberec East
+car,,,Mercedes,G-Class,,,,,,POL39815335,Groupama,1/24/2028,Third Party Liability only,1261.27,ZIJ6756,Brown,2021,37932,rented,EuroDrive Bergen Central
+model,Electric,,Ford,Mustang Mach-E,125,TRUE,351,5,Electric,,,,,,,,,,,
+car,,,Opel,Corsa,,,,,,POL99479873,Groupama,11/6/2030,Comprehensive with CDW and theft,1218.26,TTP7893,Silver,2023,28321,available,EuroDrive Brussels Airport
+car,,,Mercedes,GLC,,,,,,POL47101128,AXA,9/28/2028,Third Party Liability only,514.16,GQJ0856,Black,2024,52509,available,EuroDrive Linkoping South
+car,,,Skoda,Octavia,,,,,,POL82897088,Allianz,12/5/2028,Comprehensive with CDW,850.95,HVR2799,Red,2022,106367,rented,EuroDrive Limerick Airport
+model,Economy,,Skoda,Fabia,34,FALSE,95,5,Petrol,,,,,,,,,,,
+model,Jeep,,Land Rover,Defender,190,TRUE,300,5,Diesel,,,,,,,,,,,
+car,,,Volkswagen,Transporter,,,,,,POL29482265,Zurich,2/9/2031,Comprehensive with CDW and theft,1747.34,DEV6104,Beige,2019,22568,available,EuroDrive Stockholm East
+car,,,Opel,Corsa-e,,,,,,POL90771151,HDI,8/13/2028,Third Party Fire and Theft,695.65,BDG0677,Red,2016,23797,available,EuroDrive Liberec Station
+model,Electric,,Opel,Corsa-e,55,TRUE,136,5,Electric,,,,,,,,,,,
+car,,,Kia,EV6,,,,,,POL33620336,Allianz,1/29/2031,Comprehensive with CDW and theft,1651.57,QAE1286,Black,2017,82288,rented,EuroDrive Rijeka Central
+car,,,Toyota,Land Cruiser,,,,,,POL23596829,Mapfre,9/12/2028,Comprehensive with CDW and theft,729.13,GBC2673,Grey,2021,75495,rented,EuroDrive Bordeaux Airport
+model,Electric,,Porsche,Taycan,280,TRUE,571,5,Electric,,,,,,,,,,,
+car,,,Opel,Corsa,,,,,,POL12854636,Allianz,1/23/2029,Full coverage with zero excess,1980.73,BHD4652,Brown,2020,34356,rented,EuroDrive Setubal South
+car,,,Volkswagen,Polo,,,,,,POL49227057,HDI,12/31/2029,Comprehensive with CDW,1679.85,IMN1765,White,2019,120028,available,EuroDrive Drogheda Downtown
+car,,,Jeep,Wrangler,,,,,,POL93836675,Vienna Insurance,3/23/2029,Third Party Liability only,1491.52,JHK6645,Beige,2023,68898,rented,EuroDrive Budapest South
+car,,,Cupra,Formentor,,,,,,POL82551667,Mapfre,1/27/2031,Comprehensive with CDW and theft,1254.3,TDF7540,Brown,2016,9710,available,EuroDrive Linkoping South
+car,,,MINI,Cooper SE,,,,,,POL79423699,AXA,2/19/2029,Third Party Liability only,1197.94,WUL6851,Black,2024,86748,available,EuroDrive Rotterdam East
+car,,,Ford,Focus,,,,,,POL50876026,Vienna Insurance,11/26/2029,Third Party Liability only,1332.36,HQL2827,Orange,2024,105957,rented,EuroDrive Munich Airport
+car,,,Porsche,911,,,,,,POL75424885,AXA,1/1/2020,Third Party Liability only,500,ZFV0562,Black,2019,80000,available,EuroDrive Limerick Airport
+car,,,Peugeot,208,,,,,,POL24371585,Mapfre,4/5/2028,Comprehensive with CDW,1831.37,YQQ5145,White,2017,129563,rented,EuroDrive Lodz Station
+car,,,Volkswagen,Golf,,,,,,POL83492593,Allianz,6/23/2028,Full coverage with zero excess,1780.34,NHR3425,Orange,2023,55824,rented,EuroDrive Aalborg North
+model,SUV,,Mercedes,GLC,130,TRUE,258,5,Diesel,,,,,,,,,,,
+car,,,Hyundai,IONIQ 5,,,,,,POL80839007,Generali,11/21/2030,Comprehensive with CDW and theft,1113.9,XSW7338,Grey,2024,115905,rented,EuroDrive Ghent South
+car,,,Honda,CR-V,,,,,,POL54763940,Mapfre,10/30/2031,Third Party Fire and Theft,1790.17,CDC5063,Grey,2020,2585,available,EuroDrive Drammen East
+car,,,Nissan,Micra,,,,,,POL53659778,Allianz,6/25/2028,Third Party Liability only,876.84,HET1960,White,2021,37345,available,EuroDrive Katowice FMX
+car,,,Toyota,Sienna,,,,,,POL67244204,PZU,7/28/2031,Full coverage with zero excess,601.89,NFM8329,Brown,2020,28734,rented,EuroDrive Salzburg East
+car,,,Mazda,MX-5,,,,,,POL88479996,AXA,6/27/2030,Third Party Fire and Theft,1945.09,KSK8750,White,2018,47169,available,EuroDrive Dublin East
+car,,,BMW,M4,,,,,,POL37012825,AXA,11/14/2031,Comprehensive with CDW,702.97,GVO0396,Brown,2023,86807,rented,EuroDrive Vilnius East
+car,,,Volkswagen,Polo,,,,,,POL92939751,Allianz,2/22/2031,Third Party Fire and Theft,583.11,ETH8161,Black,2018,132833,rented,EuroDrive Linkoping South
+car,,,Mercedes,C-Class,,,,,,POL24823261,Allianz,7/28/2031,Comprehensive with CDW,815.61,AUP2779,Beige,2021,32456,available,EuroDrive Alytus Downtown
+car,,,Audi,A3,,,,,,POL60363964,Ergo,12/24/2030,Third Party Fire and Theft,1313.57,RUX3920,Green,2018,30630,rented,EuroDrive Bordeaux Airport
+car,,,Mazda,CX-5,,,,,,POL27380593,AXA,1/1/2020,Third Party Liability only,500,SGK3865,Black,2019,80000,available,EuroDrive Warsaw Airport
+car,,,Porsche,911,,,,,,POL27380587,AXA,1/1/2030,Complete,1000,ABC123,,2010,10000,available,EuroDrive Warsaw Airport
+car,,,Jeep,Wrangler,,,,,,POL37860824,Vienna Insurance,2023-06-21,Third Party Liability only,1491.52,WIM4832,Beige,2023,68898,rented,EuroDrive Budapest South
+car,,,Honda,CR-V,,,,,,POL25732098,PZU,2023-06-21,Comprehensive with CDW,581.06,WJR9212,Brown,2017,37247,rented,EuroDrive Liberec East
+car,,,Nissan,Qashqai,,,,,,POL11496325,Ergo,2023-06-21,Comprehensive with CDW and theft,555.71,PBF7538,Red,2016,79711,abc,EuroDrive Budapest Downtown
+car,,,Peugeot,208,,,,,,POL63607919,Mapfre,2025-06-20,Comprehensive with CDW,1831.37,KVN3969,White,2017,129563,rented,EuroDrive Lodz Station
+car,,,Volkswagen,Polo,,,,,,POL60062622,Vienna Insurance,2024-06-20,Third Party Liability only,1714.61,SKL6102,Beige,2019,19113,rented,EuroDrive Ostrava South
+car,,,Renault,Clio,,,,,,POL97692984,Ergo,2024-06-20,Comprehensive with CDW and theft,1979.73,SCR6143,Beige,2018,69549,rented,EuroDrive Bordeaux Airport
+car,,,Toyota,GR86,,,,,,POL43516928,AXA,2022-06-21,Comprehensive with CDW,1350.94,JLY8173,Blue,2023,86850,rented,EuroDrive Budapest Downtown
+car,,,Mercedes,GLC,,,,,,POL44388265,AXA,2022-06-21,Comprehensive with CDW,1185.35,BHR6252,Green,2020,34416,available,EuroDrive Ghent Downtown
+car,,,Toyota,Sienna,,,,,,POL81570815,Ergo,2022-06-21,Full coverage with zero excess,735.74,DXL5765,White,2016,62154,available,EuroDrive Zaragoza East
+car,,,Opel,Corsa,,,,,,POL98344447,Mapfre,2024-06-20,Full coverage with zero excess,1968.77,VEJ8209,Beige,2020,50292,rented,EuroDrive Katowice FMX
+car,,,Toyota,Hilux,,,,,,POL60979185,Generali,2023-06-21,Comprehensive with CDW,1309.19,IFA6821,Brown,2017,131185,available,EuroDrive Salzburg Downtown
+car,,,Opel,Corsa,,,,,,POL35941192,HDI,2022-06-21,Comprehensive with CDW and theft,417.63,XRU5275,Blue,2016,116517,available,EuroDrive Drogheda Downtown
+car,,,Renault,Koleos,,,,,,POL41036051,PZU,2025-06-20,Third Party Fire and Theft,971.82,KWR1059,Black,2020,94676,available,EuroDrive Alytus West
+car,,,Hyundai,i20,,,,,,POL77331161,Vienna Insurance,2022-06-21,Comprehensive with CDW,1040.55,NAI3742,Beige,2021,129451,rented,EuroDrive Prague South
+car,,,BMW,5 Series,,,,,,POL37554438,Mapfre,2023-06-21,Third Party Fire and Theft,692.92,GWK9700,Brown,2016,32067,available,EuroDrive Drogheda Downtown
+car,,,Toyota,Land Cruiser,,,,,,POL54141009,AXA,2033-06-18,Third Party Liability only,500,WCL2299,Black,2019,80000,available,EuroDrive Katowice West
+car,,,Toyota,Yaris,,,,,,POL24291043,AXA,2031-06-19,Third Party Liability only,500,HQX2990,Black,2019,80000,available,EuroDrive Liberec East
+car,,,Ford,Transit,,,,,,POL81098183,AXA,2030-06-19,Third Party Liability only,500,BVZ9699,Black,2019,80000,available,EuroDrive Gyor North
+car,,,Cupra,Formentor,,,,,,POL39415049,AXA,2029-06-19,Third Party Liability only,500,OKD7296,Black,2019,80000,available,EuroDrive Katowice West
+car,,,Volkswagen,Polo,,,,,,POL14710637,AXA,2029-06-19,Third Party Liability only,500,BQT8091,Black,2019,80000,available,EuroDrive Krakow Central
+car,,,Porsche,Taycan,,,,,,POL44365029,AXA,2032-06-18,Third Party Liability only,500,ZXR1916,Black,2019,80000,available,EuroDrive Katowice FMX
+car,,,Mercedes,E-Class,,,,,,POL97848002,AXA,2031-06-19,Third Party Liability only,500,CHC8954,Black,2019,80000,available,EuroDrive Rijeka East
+car,,,Toyota,Corolla,,,,,,POL65764546,AXA,2029-06-19,Third Party Liability only,500,OBM1437,Black,2019,80000,available,EuroDrive Aalborg SWO
+car,,,Porsche,911,,,,,,POL42199622,AXA,2032-06-18,Third Party Liability only,500,CYC7393,Black,2019,80000,available,EuroDrive Limerick Airport
+car,,,Mazda,CX-5,,,,,,POL23839425,AXA,2030-06-19,Third Party Liability only,500,WDG2408,Black,2019,80000,available,EuroDrive Warsaw Airport
+car,,,Jeep,Wrangler,,,,,,POL32045093,Vienna Insurance,2032-06-18,Third Party Liability only,1491.52,DBW9216,Beige,2023,68898,rented,EuroDrive Budapest South
+car,,,Honda,CR-V,,,,,,POL87384244,PZU,2033-06-18,Comprehensive with CDW,581.06,SPM5387,Brown,2017,37247,rented,EuroDrive Liberec East
+car,,,Nissan,Qashqai,,,,,,POL23831902,Ergo,2032-06-18,Comprehensive with CDW and theft,555.71,MKO5712,Red,2016,79711,abc,EuroDrive Budapest Downtown
+car,,,Peugeot,208,,,,,,POL35382641,Mapfre,2029-06-19,Comprehensive with CDW,1831.37,AMA3315,White,2017,129563,rented,EuroDrive Lodz Station
+car,,,Volkswagen,Polo,,,,,,POL22071653,Vienna Insurance,2032-06-18,Third Party Liability only,1714.61,RCF2361,Beige,2019,19113,rented,EuroDrive Ostrava South
+car,,,Renault,Clio,,,,,,POL32192676,Ergo,2033-06-18,Comprehensive with CDW and theft,1979.73,CRH9000,Beige,2018,69549,rented,EuroDrive Bordeaux Airport
+car,,,Toyota,GR86,,,,,,POL63989138,AXA,2031-06-19,Comprehensive with CDW,1350.94,FVL5112,Blue,2023,86850,rented,EuroDrive Budapest Downtown
+car,,,Mercedes,GLC,,,,,,POL21561490,AXA,2031-06-19,Comprehensive with CDW,1185.35,WIX5604,Green,2020,34416,available,EuroDrive Ghent Downtown
+car,,,Toyota,Sienna,,,,,,POL74165816,Ergo,2033-06-18,Full coverage with zero excess,735.74,ZTR7453,White,2016,62154,available,EuroDrive Zaragoza East
+car,,,Opel,Corsa,,,,,,POL81737652,Mapfre,2029-06-19,Full coverage with zero excess,1968.77,KWJ6065,Beige,2020,50292,rented,EuroDrive Katowice FMX
+car,,,Toyota,Hilux,,,,,,POL46812793,Generali,2030-06-19,Comprehensive with CDW,1309.19,RDJ1802,Brown,2017,131185,available,EuroDrive Salzburg Downtown
+car,,,Opel,Corsa,,,,,,POL89036102,HDI,2029-06-19,Comprehensive with CDW and theft,417.63,QPP9645,Blue,2016,116517,available,EuroDrive Drogheda Downtown
+car,,,Renault,Koleos,,,,,,POL88721444,PZU,2031-06-19,Third Party Fire and Theft,971.82,DRD3636,Black,2020,94676,available,EuroDrive Alytus West
+car,,,Hyundai,i20,,,,,,POL18117283,Vienna Insurance,2029-06-19,Comprehensive with CDW,1040.55,RTP7175,Beige,2021,129451,rented,EuroDrive Prague South
+car,,,BMW,5 Series,,,,,,POL50322343,Mapfre,2029-06-19,Third Party Fire and Theft,692.92,CLQ1083,Brown,2016,32067,available,EuroDrive Drogheda Downtown
+car,,,Toyota,Land Cruiser,,,,,,POL38099698,AXA,2032-06-18,Third Party Liability only,500,HDS7801,Black,2019,80000,available,EuroDrive Katowice West
+car,,,Toyota,Yaris,,,,,,POL88632616,AXA,2031-06-19,Third Party Liability only,500,PCV2292,Black,2019,80000,available,EuroDrive Liberec East
+car,,,Ford,Transit,,,,,,POL17524800,AXA,2030-06-19,Third Party Liability only,500,VSH5421,Black,2019,80000,available,EuroDrive Gyor North
+car,,,Cupra,Formentor,,,,,,POL21262046,AXA,2032-06-18,Third Party Liability only,500,PUM2123,Black,2019,80000,available,EuroDrive Katowice West
+car,,,Volkswagen,Polo,,,,,,POL45187953,AXA,2032-06-18,Third Party Liability only,500,ODF7931,Black,2019,80000,available,EuroDrive Krakow Central
+car,,,Porsche,Taycan,,,,,,POL89213539,AXA,2032-06-18,Third Party Liability only,500,EHZ6821,Black,2019,80000,available,EuroDrive Katowice FMX
+car,,,Mercedes,E-Class,,,,,,POL53346355,AXA,2031-06-19,Third Party Liability only,500,SOQ1582,Black,2019,80000,available,EuroDrive Rijeka East
+car,,,Toyota,Corolla,,,,,,POL99629357,AXA,2032-06-18,Third Party Liability only,500,FIN9671,Black,2019,80000,available,EuroDrive Aalborg SWO
+car,,,Porsche,911,,,,,,POL45930538,AXA,2030-06-19,Third Party Liability only,500,QFY5058,Black,2019,80000,available,EuroDrive Limerick Airport
+car,,,Mazda,CX-5,,,,,,POL82591146,AXA,2029-06-19,Third Party Liability only,500,FZI9006,Black,2019,80000,available,EuroDrive Warsaw Airport
+car,,,Jeep,Wrangler,,,,,,POL16462176,Vienna Insurance,2030-06-19,Third Party Liability only,1491.52,OPG8865,Beige,2023,68898,rented,EuroDrive Budapest South
+car,,,Honda,CR-V,,,,,,POL96234785,PZU,2030-06-19,Comprehensive with CDW,581.06,RYK5618,Brown,2017,37247,rented,EuroDrive Liberec East
+car,,,Nissan,Qashqai,,,,,,POL79020231,Ergo,2033-06-18,Comprehensive with CDW and theft,555.71,AQM8796,Red,2016,79711,abc,EuroDrive Budapest Downtown
+car,,,Peugeot,208,,,,,,POL37489671,Mapfre,2032-06-18,Comprehensive with CDW,1831.37,UAL2528,White,2017,129563,rented,EuroDrive Lodz Station
+car,,,Volkswagen,Polo,,,,,,POL57594208,Vienna Insurance,2029-06-19,Third Party Liability only,1714.61,LKW6331,Beige,2019,19113,rented,EuroDrive Ostrava South
+car,,,Renault,Clio,,,,,,POL17547370,Ergo,2033-06-18,Comprehensive with CDW and theft,1979.73,VDD2484,Beige,2018,69549,rented,EuroDrive Bordeaux Airport
+car,,,Toyota,GR86,,,,,,POL17446499,AXA,2029-06-19,Comprehensive with CDW,1350.94,RVH6960,Blue,2023,86850,rented,EuroDrive Budapest Downtown
+car,,,Mercedes,GLC,,,,,,POL96637219,AXA,2029-06-19,Comprehensive with CDW,1185.35,ZOK4965,Green,2020,34416,available,EuroDrive Ghent Downtown
+car,,,Toyota,Sienna,,,,,,POL77827269,Ergo,2032-06-18,Full coverage with zero excess,735.74,LAL1227,White,2016,62154,available,EuroDrive Zaragoza East
+car,,,Opel,Corsa,,,,,,POL77446828,Mapfre,2033-06-18,Full coverage with zero excess,1968.77,XSG3225,Beige,2020,50292,rented,EuroDrive Katowice FMX
+car,,,Toyota,Hilux,,,,,,POL92564005,Generali,2031-06-19,Comprehensive with CDW,1309.19,SOR9205,Brown,2017,131185,available,EuroDrive Salzburg Downtown
+car,,,Opel,Corsa,,,,,,POL82798273,HDI,2029-06-19,Comprehensive with CDW and theft,417.63,RKO6215,Blue,2016,116517,available,EuroDrive Drogheda Downtown
+car,,,Renault,Koleos,,,,,,POL79398085,PZU,2029-06-19,Third Party Fire and Theft,971.82,ZCP5945,Black,2020,94676,available,EuroDrive Alytus West
+car,,,Hyundai,i20,,,,,,POL41393512,Vienna Insurance,2032-06-18,Comprehensive with CDW,1040.55,XWZ2516,Beige,2021,129451,rented,EuroDrive Prague South
+car,,,BMW,5 Series,,,,,,POL69931270,Mapfre,2033-06-18,Third Party Fire and Theft,692.92,GCR2026,Brown,2016,32067,available,EuroDrive Drogheda Downtown
+car,,,Toyota,Land Cruiser,,,,,,POL73094508,AXA,2030-06-19,Third Party Liability only,500,QWG0635,Black,2019,80000,available,EuroDrive Katowice West
+car,,,Toyota,Land Cruiser,,,,,,POL50768817,AXA,2030-06-19,Third Party Liability only,500,QWG0635,Black,2019,80000,available,EuroDrive Utrecht South
+car,,,Toyota,Yaris,,,,,,POL65041158,AXA,2031-06-19,Third Party Liability only,500,PAW8750,Black,2019,80000,available,EuroDrive Liberec East
+car,,,Toyota,Yaris,,,,,,POL42905710,AXA,2032-06-18,Third Party Liability only,500,PAW8750,Black,2019,129942,available,EuroDrive Liberec East
+car,,,Ford,Transit,,,,,,POL57536209,AXA,2032-06-18,Third Party Liability only,500,WSZ9007,Black,2019,80000,available,EuroDrive Gyor North
+car,,,Cupra,Formentor,,,,,,POL80776943,AXA,2033-06-18,Third Party Liability only,500,IFN5354,Black,2019,80000,available,EuroDrive Katowice West
+car,,,Cupra,Formentor,,,,,,POL51544307,AXA,2033-06-18,Third Party Liability only,500,IFN5354,Black,2019,80000,available,EuroDrive Ghent Downtown
+car,,,Volkswagen,Polo,,,,,,POL54323877,AXA,2033-06-18,Third Party Liability only,500,YFS4931,Black,2019,80000,available,EuroDrive Krakow Central
+car,,,Volkswagen,Polo,,,,,,POL37700100,AXA,2032-06-18,Third Party Liability only,500,YFS4931,Black,2019,99893,available,EuroDrive Krakow Central
+car,,,Porsche,Taycan,,,,,,POL97579827,AXA,2030-06-19,Third Party Liability only,500,BTE4080,Black,2019,80000,available,EuroDrive Katowice FMX
+car,,,Mercedes,E-Class,,,,,,POL81351253,AXA,2030-06-19,Third Party Liability only,500,ANR0885,Black,2019,80000,available,EuroDrive Rijeka East
+car,,,Mercedes,E-Class,,,,,,POL17849728,AXA,2031-06-19,Third Party Liability only,500,ANR0885,Black,2019,80000,available,EuroDrive Munich Airport
+car,,,Toyota,Corolla,,,,,,POL94378812,AXA,2032-06-18,Third Party Liability only,500,YGW3149,Black,2019,80000,available,EuroDrive Aalborg SWO
+car,,,Toyota,Corolla,,,,,,POL26667629,AXA,2030-06-19,Third Party Liability only,500,YGW3149,Black,2019,125532,available,EuroDrive Aalborg SWO
+car,,,Porsche,911,,,,,,POL53904946,AXA,2032-06-18,Third Party Liability only,500,ZFV0562,Black,2019,80000,available,EuroDrive Limerick Airport
+car,,,Mazda,CX-5,,,,,,POL54402744,AXA,2031-06-19,Third Party Liability only,500,SGK3865,Black,2019,80000,available,EuroDrive Warsaw Airport
+car,,,Mazda,CX-5,,,,,,POL53685553,AXA,2032-06-18,Third Party Liability only,500,SGK3865,Black,2019,80000,available,EuroDrive Faro Central
+car,,,Jeep,Wrangler,,,,,,POL65617666,Vienna Insurance,2031-06-19,Third Party Liability only,1491.52,WIM4832,Beige,2023,68898,rented,EuroDrive Budapest South
+car,,,Jeep,Wrangler,,,,,,POL38730253,Vienna Insurance,2032-06-18,Third Party Liability only,1491.52,WIM4832,Beige,2023,121102,rented,EuroDrive Budapest South
+car,,,Honda,CR-V,,,,,,POL40749690,PZU,2030-06-19,Comprehensive with CDW,581.06,WJR9212,Brown,2017,37247,rented,EuroDrive Liberec East
+car,,,Nissan,Qashqai,,,,,,POL15434079,Ergo,2030-06-19,Comprehensive with CDW and theft,555.71,PBF7538,Red,2016,79711,abc,EuroDrive Budapest Downtown
+car,,,Nissan,Qashqai,,,,,,POL44746080,Ergo,2033-06-18,Comprehensive with CDW and theft,555.71,PBF7538,Red,2016,79711,abc,EuroDrive Alytus Downtown
+car,,,Peugeot,208,,,,,,POL52845501,Mapfre,2033-06-18,Comprehensive with CDW,1831.37,KVN3969,White,2017,129563,rented,EuroDrive Lodz Station
+car,,,Peugeot,208,,,,,,POL92367588,Mapfre,2029-06-19,Comprehensive with CDW,1831.37,KVN3969,White,2017,172156,rented,EuroDrive Lodz Station
+car,,,Volkswagen,Polo,,,,,,POL54443142,Vienna Insurance,2033-06-18,Third Party Liability only,1714.61,SKL6102,Beige,2019,19113,rented,EuroDrive Ostrava South
+car,,,Renault,Clio,,,,,,POL40950922,Ergo,2030-06-19,Comprehensive with CDW and theft,1979.73,SCR6143,Beige,2018,69549,rented,EuroDrive Bordeaux Airport
+car,,,Renault,Clio,,,,,,POL59084836,Ergo,2030-06-19,Comprehensive with CDW and theft,1979.73,SCR6143,Beige,2018,69549,rented,EuroDrive Paris Central
+car,,,Toyota,GR86,,,,,,POL37258598,AXA,2031-06-19,Comprehensive with CDW,1350.94,JLY8173,Blue,2023,86850,rented,EuroDrive Budapest Downtown
+car,,,Toyota,GR86,,,,,,POL89924923,AXA,2030-06-19,Comprehensive with CDW,1350.94,JLY8173,Blue,2023,134181,rented,EuroDrive Budapest Downtown
+car,,,Mercedes,GLC,,,,,,POL45156031,AXA,2032-06-18,Comprehensive with CDW,1185.35,BHR6252,Green,2020,34416,available,EuroDrive Ghent Downtown
+car,,,Toyota,Sienna,,,,,,POL93704018,Ergo,2031-06-19,Full coverage with zero excess,735.74,DXL5765,White,2016,62154,available,EuroDrive Zaragoza East
+car,,,Toyota,Sienna,,,,,,POL72406010,Ergo,2030-06-19,Full coverage with zero excess,735.74,DXL5765,White,2016,62154,available,EuroDrive Lodz Downtown
+car,,,Opel,Corsa,,,,,,POL27718066,Mapfre,2031-06-19,Full coverage with zero excess,1968.77,VEJ8209,Beige,2020,50292,rented,EuroDrive Katowice FMX
+car,,,Opel,Corsa,,,,,,POL87983314,Mapfre,2029-06-19,Full coverage with zero excess,1968.77,VEJ8209,Beige,2020,78852,rented,EuroDrive Katowice FMX
+car,,,Toyota,Hilux,,,,,,POL23152097,Generali,2030-06-19,Comprehensive with CDW,1309.19,IFA6821,Brown,2017,131185,available,EuroDrive Salzburg Downtown
+car,,,Opel,Corsa,,,,,,POL10579399,HDI,2030-06-19,Comprehensive with CDW and theft,417.63,XRU5275,Blue,2016,116517,available,EuroDrive Drogheda Downtown
+car,,,Opel,Corsa,,,,,,POL41633139,HDI,2031-06-19,Comprehensive with CDW and theft,417.63,XRU5275,Blue,2016,116517,available,EuroDrive Ostrava South
+car,,,Renault,Koleos,,,,,,POL40674768,PZU,2029-06-19,Third Party Fire and Theft,971.82,KWR1059,Black,2020,94676,available,EuroDrive Alytus West
+car,,,Renault,Koleos,,,,,,POL48150121,PZU,2030-06-19,Third Party Fire and Theft,971.82,KWR1059,Black,2020,122497,available,EuroDrive Alytus West
+car,,,Hyundai,i20,,,,,,POL71896462,Vienna Insurance,2033-06-18,Comprehensive with CDW,1040.55,NAI3742,Beige,2021,129451,rented,EuroDrive Prague South
+car,,,BMW,5 Series,,,,,,POL45383262,Mapfre,2032-06-18,Third Party Fire and Theft,692.92,GWK9700,Brown,2016,32067,available,EuroDrive Drogheda Downtown
+car,,,BMW,5 Series,,,,,,POL68521218,Mapfre,2032-06-18,Third Party Fire and Theft,692.92,GWK9700,Brown,2016,32067,available,EuroDrive Siauliai East
+car,,,BMW,X5,,,,,,POL77001234,Allianz,2021-03-15,Comprehensive with CDW,1450.00,XBM7700,Black,2021,45200,available,EuroDrive Warsaw Airport
+car,,,BMW,X5,,,,,,POL77005678,Allianz,2031-03-14,Comprehensive with CDW,1620.00,XBM7700,Black,2021,45200,available,EuroDrive Warsaw Airport
